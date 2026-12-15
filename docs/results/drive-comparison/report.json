@@ -1,0 +1,96 @@
+{
+  "device": "Raspberry Pi 3 Model B CPU, NCNN, four threads",
+  "sha256": {
+    "clip": "e0b5cd91cb532b31e4ff893be35e2227f69c925ca25b69bf9548cd159fb4ac0f",
+    "model": "527be9d40187d7ace17eb4a6affa0361d77250aabd7b7c60d753c0eb2b091c16",
+    "edge": "6597c5b806e5488f150f4e102a97ccb11ef6308bd2549ff64dbac167dd665288",
+    "detector_code": "85fa05c6668461e85b9f1459c4b65f929209eafcc9502533cdc6d80b26921251",
+    "ncnn": "fdae433a4f4a666c9f936fd5a09a0e554128bde7ba0db92a4f46131b7a2a550b",
+    "param": "1cf270bbfda4740127def420a345a6a3c7c423679e2924cf6ad7b6cefa148170"
+  },
+  "input_wh": [
+    256,
+    160
+  ],
+  "source_wh": [
+    640,
+    360
+  ],
+  "clip": "drive-pi.mp4 (Pi sample.mp4), 940 frames at 15 fps",
+  "clip_duration_s": 62.666666666666664,
+  "scored_interval_s": [
+    1.0,
+    61.666666666666664
+  ],
+  "first_run_utc": "2026-12-15T16:33:14.529817+00:00",
+  "camera_start_utc": "2026-12-15T16:43:47.681336+00:00",
+  "sync": {
+    "opening_ids": [
+      0,
+      1,
+      2,
+      3,
+      4
+    ],
+    "start_pi_s": 59695.3418348505,
+    "opening_bracket_s": 0.14995248499326408,
+    "end_pi_s": 59757.8803352745,
+    "closing_bracket_s": 0.19417546300246613,
+    "closing_ids": [
+      6,
+      7,
+      8
+    ],
+    "observed_s": 62.5385,
+    "player": {
+      "name": "Native laptop player (OpenCV and Tk)",
+      "wall_s": 62.6676398999989,
+      "dropped": 0.0,
+      "frames": 940.0
+    }
+  },
+  "method": [
+    "Direct file decoded on Pi at 10 Hz. USB camera MJPEG requested at 30 Hz.",
+    "Both paths always take the newest available frame. They sample different instants.",
+    "Direct clip time is derived from the 10 Hz frame index. Webcam time is relative to the midpoint of the opening transition observed on the Pi.",
+    "Outer second at both ends excluded. No target cards included.",
+    "Output FPS = (processed frames - 1) / elapsed Pi time between first and last results.",
+    "Processing covers letterbox, model, decoding, tracking, lead selection and drawing.",
+    "Frame-to-result starts at Pi MJPEG read and ends before JSON transfer. It excludes camera exposure, display and network latency.",
+    "Summary class columns count frames with at least one detection. Per-frame files count boxes. There is no ground-truth accuracy measurement."
+  ],
+  "results": {
+    "file": {
+      "frames": 189,
+      "output_fps": 3.115,
+      "output_span_s": 60.351,
+      "median_processing_ms": 289.0,
+      "p95_processing_ms": 405.94,
+      "median_frame_to_result_ms": 332.61,
+      "frames_with_sign": 0,
+      "frames_with_lead": 183,
+      "STOP": 0,
+      "YIELD": 0,
+      "SPEED LIMIT": 0,
+      "NO ENTRY": 0,
+      "PEDESTRIAN CROSSING": 0,
+      "VEHICLE": 189
+    },
+    "camera": {
+      "frames": 369,
+      "output_fps": 6.085,
+      "output_span_s": 60.476,
+      "median_processing_ms": 149.3,
+      "p95_processing_ms": 166.3,
+      "median_frame_to_result_ms": 168.92,
+      "frames_with_sign": 0,
+      "frames_with_lead": 66,
+      "STOP": 0,
+      "YIELD": 0,
+      "SPEED LIMIT": 0,
+      "NO ENTRY": 0,
+      "PEDESTRIAN CROSSING": 0,
+      "VEHICLE": 66
+    }
+  }
+}

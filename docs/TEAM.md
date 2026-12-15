@@ -20,6 +20,7 @@
 | Edge deployment | [Pi application](../pi/), [NCNN detector and probes](https://github.com/srijan2419/RoadSense/tree/full-demo/models/detector), [NCNN segmentation export](https://github.com/srijan2419/RoadSense/tree/full-demo/models/pi) |
 | Example photographs and source clips | [Inputs](https://github.com/srijan2419/RoadSense/tree/full-demo/data) |
 | Videos with predictions | [Five signs on Pi](https://github.com/srijan2419/RoadSense/releases/download/v1.0.0/RoadSense-Pi.mp4), [daytime drive on laptop](https://github.com/srijan2419/RoadSense/releases/download/v1.0.0/RoadSense-drive.mp4) |
+| Pi webcam vs. direct video | [Side-by-side results](results/drive-comparison/), [summary CSV](results/drive-comparison/summary.csv) |
 | Experiments and test evidence | [Training records](results/sign_training/), [seven evaluation runs](results/sign_tests/), [five full scenes](results/full_scenes/), [eight stream logs](results/stream-sessions/), [all outputs](https://github.com/srijan2419/RoadSense/tree/full-demo/output) |
 | File checks | [Export comparison](model-exports.json), [complete runtime checksums](https://github.com/srijan2419/RoadSense/blob/full-demo/docs/full-demo.sha256) |
 
@@ -34,7 +35,7 @@ The original proposal included stereo distance and time to collision. The instru
 | Explain the objective, hardware and scope | Use the proposal for the original plan and the report for the actual build. |
 | Document training, optimization and deployment | Show the class mapping, dataset split, both training runs, model export checks and measurements. The project ran locally on the laptop and Pi. |
 | Demonstrate the application and API | Use the five scenes, the drive and the live input. Show the [test plan](../README.md#test-plan), [API checks](results/checks.json) and [container test](results/container-check.json). |
-| Complete the physical demo | Point the webcam at the screen playing the unlabelled loop. Check framing and reflections, start the USB feed on the Pi and stop it afterward. |
+| Repeat the physical demo | Point the webcam at the screen playing the unlabelled loop. Check framing and reflections, start the USB feed on the Pi and stop it afterward. |
 | Discuss results and individual work | Each student should interpret the raw measurements independently and confirm their actual contributions. Keep the personal AI reflection and prompt record in the private course submission. |
 
 ## Coordinate changes
