@@ -20,7 +20,8 @@
 | Edge deployment | [Pi application](../pi/), [NCNN detector and probes](https://github.com/srijan2419/RoadSense/tree/full-demo/models/detector), [NCNN segmentation export](https://github.com/srijan2419/RoadSense/tree/full-demo/models/pi) |
 | Example photographs and source clips | [Inputs](https://github.com/srijan2419/RoadSense/tree/full-demo/data) |
 | Videos with predictions | [Five signs on Pi](https://github.com/srijan2419/RoadSense/releases/download/v1.0.0/RoadSense-Pi.mp4), [daytime drive on laptop](https://github.com/srijan2419/RoadSense/releases/download/v1.0.0/RoadSense-drive.mp4) |
-| Pi webcam vs. direct video | [Side-by-side results](results/drive-comparison/), [summary CSV](results/drive-comparison/summary.csv) |
+| Toronto webcam vs. direct video | [Video](https://raw.githubusercontent.com/srijan2419/RoadSense/full-demo/data/toronto-five.mp4), [comparison and examples](results/toronto-comparison/), [summary CSV](results/toronto-comparison/summary.csv) |
+| Earlier drive test | [Side-by-side results](results/drive-comparison/), [summary CSV](results/drive-comparison/summary.csv) |
 | Experiments and test evidence | [Training records](results/sign_training/), [seven evaluation runs](results/sign_tests/), [five full scenes](results/full_scenes/), [eight stream logs](results/stream-sessions/), [all outputs](https://github.com/srijan2419/RoadSense/tree/full-demo/output) |
 | File checks | [Export comparison](model-exports.json), [complete runtime checksums](https://github.com/srijan2419/RoadSense/blob/full-demo/docs/full-demo.sha256) |
 

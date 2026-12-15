@@ -1,0 +1,5 @@
+section,source,frames,output_fps,output_span_s,median_processing_ms,p95_processing_ms,median_frame_to_result_ms,frames_with_sign,frames_with_lead,STOP,YIELD,SPEED LIMIT,NO ENTRY,PEDESTRIAN CROSSING,VEHICLE
+street,file,167,2.867,57.907,310.2,452.9,352.63,0,106,0,0,0,0,0,135
+replay,file,102,3.67,27.521,245.5,362.44,287.98,97,6,23,21,34,15,19,23
+street,camera,332,5.715,57.92,159.45,167.99,180.94,0,12,0,0,0,0,0,12
+replay,camera,153,5.493,27.673,164.6,174.66,187.96,16,0,6,0,0,5,5,0

@@ -1,0 +1,375 @@
+{
+  "model": "527be9d40187d7ace17eb4a6affa0361d77250aabd7b7c60d753c0eb2b091c16",
+  "input_wh": [
+    640,
+    384
+  ],
+  "mode": "Individual full-frame checks without temporal tracking",
+  "frames": [
+    {
+      "frame_index": 83,
+      "time_s": 5.533333333333333,
+      "processing_ms": 630.03,
+      "regions": [
+        {
+          "kind": 5,
+          "box": [
+            312,
+            244,
+            27,
+            19
+          ],
+          "confidence": 0.8688830733299255,
+          "track": 0,
+          "hits": 1,
+          "missed": 0,
+          "lead": true,
+          "name": "VEHICLE"
+        },
+        {
+          "kind": 5,
+          "box": [
+            501,
+            211,
+            139,
+            128
+          ],
+          "confidence": 0.8539378643035889,
+          "track": 0,
+          "hits": 1,
+          "missed": 0,
+          "lead": false,
+          "name": "VEHICLE"
+        },
+        {
+          "kind": 5,
+          "box": [
+            408,
+            241,
+            112,
+            67
+          ],
+          "confidence": 0.845775842666626,
+          "track": 0,
+          "hits": 1,
+          "missed": 0,
+          "lead": false,
+          "name": "VEHICLE"
+        },
+        {
+          "kind": 4,
+          "box": [
+            537,
+            136,
+            31,
+            40
+          ],
+          "confidence": 0.8351431488990784,
+          "track": 0,
+          "hits": 1,
+          "missed": 0,
+          "lead": false,
+          "name": "PEDESTRIAN CROSSING"
+        },
+        {
+          "kind": 5,
+          "box": [
+            362,
+            241,
+            43,
+            31
+          ],
+          "confidence": 0.8351369500160217,
+          "track": 0,
+          "hits": 1,
+          "missed": 0,
+          "lead": false,
+          "name": "VEHICLE"
+        },
+        {
+          "kind": 5,
+          "box": [
+            228,
+            235,
+            50,
+            37
+          ],
+          "confidence": 0.8143008351325989,
+          "track": 0,
+          "hits": 1,
+          "missed": 0,
+          "lead": false,
+          "name": "VEHICLE"
+        },
+        {
+          "kind": 5,
+          "box": [
+            121,
+            240,
+            55,
+            36
+          ],
+          "confidence": 0.7919571399688721,
+          "track": 0,
+          "hits": 1,
+          "missed": 0,
+          "lead": false,
+          "name": "VEHICLE"
+        },
+        {
+          "kind": 5,
+          "box": [
+            170,
+            238,
+            52,
+            33
+          ],
+          "confidence": 0.5993866324424744,
+          "track": 0,
+          "hits": 1,
+          "missed": 0,
+          "lead": false,
+          "name": "VEHICLE"
+        },
+        {
+          "kind": 5,
+          "box": [
+            218,
+            239,
+            17,
+            17
+          ],
+          "confidence": 0.3666832447052002,
+          "track": 0,
+          "hits": 1,
+          "missed": 0,
+          "lead": false,
+          "name": "VEHICLE"
+        }
+      ]
+    },
+    {
+      "frame_index": 315,
+      "time_s": 21.0,
+      "processing_ms": 608.86,
+      "regions": [
+        {
+          "kind": 5,
+          "box": [
+            179,
+            230,
+            79,
+            56
+          ],
+          "confidence": 0.8637692332267761,
+          "track": 0,
+          "hits": 1,
+          "missed": 0,
+          "lead": false,
+          "name": "VEHICLE"
+        },
+        {
+          "kind": 5,
+          "box": [
+            264,
+            242,
+            20,
+            14
+          ],
+          "confidence": 0.8305217623710632,
+          "track": 0,
+          "hits": 1,
+          "missed": 0,
+          "lead": true,
+          "name": "VEHICLE"
+        },
+        {
+          "kind": 5,
+          "box": [
+            0,
+            228,
+            177,
+            100
+          ],
+          "confidence": 0.8222578763961792,
+          "track": 0,
+          "hits": 1,
+          "missed": 0,
+          "lead": false,
+          "name": "VEHICLE"
+        },
+        {
+          "kind": 2,
+          "box": [
+            508,
+            111,
+            30,
+            37
+          ],
+          "confidence": 0.5918290615081787,
+          "track": 0,
+          "hits": 1,
+          "missed": 0,
+          "lead": false,
+          "name": "SPEED LIMIT"
+        },
+        {
+          "kind": 5,
+          "box": [
+            240,
+            240,
+            26,
+            29
+          ],
+          "confidence": 0.5248824954032898,
+          "track": 0,
+          "hits": 1,
+          "missed": 0,
+          "lead": false,
+          "name": "VEHICLE"
+        }
+      ]
+    },
+    {
+      "frame_index": 480,
+      "time_s": 32.0,
+      "processing_ms": 607.99,
+      "regions": [
+        {
+          "kind": 5,
+          "box": [
+            368,
+            247,
+            51,
+            35
+          ],
+          "confidence": 0.8894804120063782,
+          "track": 0,
+          "hits": 1,
+          "missed": 0,
+          "lead": false,
+          "name": "VEHICLE"
+        },
+        {
+          "kind": 2,
+          "box": [
+            524,
+            131,
+            23,
+            28
+          ],
+          "confidence": 0.7651819586753845,
+          "track": 0,
+          "hits": 1,
+          "missed": 0,
+          "lead": false,
+          "name": "SPEED LIMIT"
+        },
+        {
+          "kind": 5,
+          "box": [
+            353,
+            245,
+            25,
+            23
+          ],
+          "confidence": 0.6838330030441284,
+          "track": 0,
+          "hits": 1,
+          "missed": 0,
+          "lead": true,
+          "name": "VEHICLE"
+        }
+      ]
+    },
+    {
+      "frame_index": 683,
+      "time_s": 45.53333333333333,
+      "processing_ms": 616.79,
+      "regions": [
+        {
+          "kind": 0,
+          "box": [
+            525,
+            144,
+            29,
+            34
+          ],
+          "confidence": 0.9565852880477905,
+          "track": 0,
+          "hits": 1,
+          "missed": 0,
+          "lead": false,
+          "name": "STOP"
+        },
+        {
+          "kind": 5,
+          "box": [
+            287,
+            238,
+            75,
+            62
+          ],
+          "confidence": 0.9189419746398926,
+          "track": 0,
+          "hits": 1,
+          "missed": 0,
+          "lead": true,
+          "name": "VEHICLE"
+        },
+        {
+          "kind": 5,
+          "box": [
+            263,
+            243,
+            26,
+            21
+          ],
+          "confidence": 0.8585970997810364,
+          "track": 0,
+          "hits": 1,
+          "missed": 0,
+          "lead": false,
+          "name": "VEHICLE"
+        },
+        {
+          "kind": 0,
+          "box": [
+            49,
+            142,
+            19,
+            29
+          ],
+          "confidence": 0.7649698257446289,
+          "track": 0,
+          "hits": 1,
+          "missed": 0,
+          "lead": false,
+          "name": "STOP"
+        }
+      ]
+    },
+    {
+      "frame_index": 870,
+      "time_s": 58.0,
+      "processing_ms": 625.26,
+      "regions": [
+        {
+          "kind": 5,
+          "box": [
+            7,
+            223,
+            25,
+            22
+          ],
+          "confidence": 0.5668679475784302,
+          "track": 0,
+          "hits": 1,
+          "missed": 0,
+          "lead": false,
+          "name": "VEHICLE"
+        }
+      ]
+    }
+  ]
+}

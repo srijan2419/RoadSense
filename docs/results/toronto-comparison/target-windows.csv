@@ -1,0 +1,6 @@
+target,start_s,end_s_exclusive,file_frames_with_target,camera_frames_with_target
+PEDESTRIAN CROSSING,61,66,18,5
+SPEED LIMIT,66,72,20,0
+NO ENTRY,72,78,15,5
+STOP,78,84,23,6
+YIELD,84,89,21,0

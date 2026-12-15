@@ -1,0 +1,183 @@
+{
+  "device": "Raspberry Pi 3 Model B CPU, NCNN, four threads",
+  "sha256": {
+    "clip": "3071835b7234e6c67f2cfe2db204052ec0d0a5f33cf3773954b69cf8b0dae940",
+    "model": "527be9d40187d7ace17eb4a6affa0361d77250aabd7b7c60d753c0eb2b091c16",
+    "edge": "a47205d40d28a93b345df9780ff790f08f04d86fceab8b4589a747f9e00b563e",
+    "detector_code": "85fa05c6668461e85b9f1459c4b65f929209eafcc9502533cdc6d80b26921251",
+    "ncnn": "fdae433a4f4a666c9f936fd5a09a0e554128bde7ba0db92a4f46131b7a2a550b",
+    "param": "1cf270bbfda4740127def420a345a6a3c7c423679e2924cf6ad7b6cefa148170"
+  },
+  "input_wh": [
+    256,
+    160
+  ],
+  "source_wh": [
+    640,
+    360
+  ],
+  "clip": "toronto-five.mp4 (Pi toronto-five.mp4), 1350 frames at 15 fps",
+  "clip_duration_s": 90.0,
+  "scored_interval_s": [
+    1.0,
+    89.0
+  ],
+  "first_run_utc": "2026-12-15T17:03:57.778109+00:00",
+  "camera_start_utc": "2026-12-15T17:05:35.403456+00:00",
+  "sync": {
+    "opening_ids": [
+      0,
+      1,
+      2,
+      3,
+      4
+    ],
+    "start_pi_s": 61022.017034748,
+    "opening_bracket_s": 0.13375912800256629,
+    "end_pi_s": 61112.022451827506,
+    "closing_bracket_s": 0.1594191510012024,
+    "closing_ids": [
+      5,
+      6,
+      7,
+      8,
+      9
+    ],
+    "observed_s": 90.0054,
+    "player": {
+      "name": "OpenCV and Tk desktop player",
+      "wall_s": 90.01378330000443,
+      "dropped": 0.0,
+      "frames": 1350.0
+    }
+  },
+  "method": [
+    "Direct file decoded on Pi at 10 Hz. USB camera MJPEG requested at 30 Hz.",
+    "Both paths always take the newest available frame. They sample different instants.",
+    "Direct clip time is derived from the 10 Hz frame index. Webcam time is relative to the midpoint of the opening transition observed on the Pi.",
+    "Outer second at both ends excluded. No target cards included.",
+    "Output FPS = (processed frames - 1) / elapsed Pi time between first and last results.",
+    "Processing covers letterbox, model, decoding, tracking, lead selection and drawing.",
+    "Frame-to-result starts at Pi MJPEG read and ends before JSON transfer. It excludes camera exposure, display and network latency.",
+    "Summary class columns count frames with at least one detection. Per-frame files count boxes. There is no ground-truth accuracy measurement."
+  ],
+  "full_run_including_section_transition": {
+    "file": {
+      "frames": 277,
+      "output_fps": 3.149,
+      "output_span_s": 87.652,
+      "median_processing_ms": 284.8,
+      "p95_processing_ms": 447.1,
+      "median_frame_to_result_ms": 327.52,
+      "frames_with_sign": 102,
+      "frames_with_lead": 112,
+      "STOP": 23,
+      "YIELD": 21,
+      "SPEED LIMIT": 34,
+      "NO ENTRY": 15,
+      "PEDESTRIAN CROSSING": 24,
+      "VEHICLE": 162
+    },
+    "camera": {
+      "frames": 496,
+      "output_fps": 5.64,
+      "output_span_s": 87.764,
+      "median_processing_ms": 161.15,
+      "p95_processing_ms": 170.9,
+      "median_frame_to_result_ms": 183.11,
+      "frames_with_sign": 16,
+      "frames_with_lead": 12,
+      "STOP": 6,
+      "YIELD": 0,
+      "SPEED LIMIT": 0,
+      "NO ENTRY": 5,
+      "PEDESTRIAN CROSSING": 5,
+      "VEHICLE": 12
+    }
+  },
+  "reported_intervals_s": {
+    "street": [
+      1,
+      59
+    ],
+    "replay": [
+      61,
+      89
+    ]
+  },
+  "separate_results": [
+    {
+      "section": "street",
+      "source": "file",
+      "frames": 167,
+      "output_fps": 2.867,
+      "output_span_s": 57.907,
+      "median_processing_ms": 310.2,
+      "p95_processing_ms": 452.9,
+      "median_frame_to_result_ms": 352.63,
+      "frames_with_sign": 0,
+      "frames_with_lead": 106,
+      "STOP": 0,
+      "YIELD": 0,
+      "SPEED LIMIT": 0,
+      "NO ENTRY": 0,
+      "PEDESTRIAN CROSSING": 0,
+      "VEHICLE": 135
+    },
+    {
+      "section": "replay",
+      "source": "file",
+      "frames": 102,
+      "output_fps": 3.67,
+      "output_span_s": 27.521,
+      "median_processing_ms": 245.5,
+      "p95_processing_ms": 362.44,
+      "median_frame_to_result_ms": 287.98,
+      "frames_with_sign": 97,
+      "frames_with_lead": 6,
+      "STOP": 23,
+      "YIELD": 21,
+      "SPEED LIMIT": 34,
+      "NO ENTRY": 15,
+      "PEDESTRIAN CROSSING": 19,
+      "VEHICLE": 23
+    },
+    {
+      "section": "street",
+      "source": "camera",
+      "frames": 332,
+      "output_fps": 5.715,
+      "output_span_s": 57.92,
+      "median_processing_ms": 159.45,
+      "p95_processing_ms": 167.99,
+      "median_frame_to_result_ms": 180.94,
+      "frames_with_sign": 0,
+      "frames_with_lead": 12,
+      "STOP": 0,
+      "YIELD": 0,
+      "SPEED LIMIT": 0,
+      "NO ENTRY": 0,
+      "PEDESTRIAN CROSSING": 0,
+      "VEHICLE": 12
+    },
+    {
+      "section": "replay",
+      "source": "camera",
+      "frames": 153,
+      "output_fps": 5.493,
+      "output_span_s": 27.673,
+      "median_processing_ms": 164.6,
+      "p95_processing_ms": 174.66,
+      "median_frame_to_result_ms": 187.96,
+      "frames_with_sign": 16,
+      "frames_with_lead": 0,
+      "STOP": 6,
+      "YIELD": 0,
+      "SPEED LIMIT": 0,
+      "NO ENTRY": 5,
+      "PEDESTRIAN CROSSING": 5,
+      "VEHICLE": 0
+    }
+  ],
+  "source": "York University PIE, Toronto, set04/video_0004.mp4"
+}
