@@ -1,0 +1,3 @@
+source,frames,output_fps,output_span_s,median_processing_ms,p95_processing_ms,median_frame_to_result_ms,frames_with_sign,frames_with_lead,STOP,YIELD,SPEED LIMIT,NO ENTRY,PEDESTRIAN CROSSING,VEHICLE
+file,189,3.115,60.351,289.0,405.94,332.61,0,183,0,0,0,0,0,189
+camera,369,6.085,60.476,149.3,166.3,168.92,0,66,0,0,0,0,0,66
