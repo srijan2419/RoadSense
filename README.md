@@ -1,8 +1,35 @@
 # RoadSense
 
-**Real-time traffic sign recognition and lead vehicle tracking**
+RoadSense recognizes **STOP**, **YIELD**, **SPEED LIMIT**, **NO ENTRY** and **PEDESTRIAN CROSSING** signs on a Raspberry Pi 3. It draws the sign boxes, displays confidence and tracks the lead vehicle in an RGB camera feed. This is a classroom project for COSC 41001 and INFT 41000.
 
-COSC 41001 and INFT 41000. Classroom demonstration on December 15, 2026.
+[Download the complete demo](https://github.com/srijan2419/RoadSense/releases/download/v1.0.0/RoadSense-demo.zip) · [Watch the Pi replay](https://github.com/srijan2419/RoadSense/releases/download/v1.0.0/RoadSense-Pi.mp4) · [Report](docs/RoadSense-report.pdf) · [Slides](docs/RoadSense-presentation.pptx)
+
+![The Raspberry Pi detects two No Entry signs and tracks a vehicle in GTSDB frame 00096](docs/results/full_scenes/frame4.jpg)
+
+*Full-resolution still from the German Traffic Sign Detection Benchmark. The Pi scanned overlapping sections for this result. Live video uses one pass per frame.*
+
+## Run a copy
+
+The [v1.0.0 release](https://github.com/srijan2419/RoadSense/releases/tag/v1.0.0) contains the trained weights, Raspberry Pi exports, sample media, recordings, code and test records. The Git checkout keeps the large runtime files separate. Use either route below.
+
+- **Download the complete demo** from the link above, extract it and enter the `RoadSense` folder. Skip the download script.
+- **Work from Git** with Git and Python 3.11 or newer. Run these commands from the parent folder.
+
+```sh
+git clone https://github.com/srijan2419/RoadSense.git
+cd RoadSense
+python tools/download_demo.py
+```
+
+The script checks [SHA-256 hashes](docs/demo-files.sha256) before installing the files. It leaves existing files intact. For an offline checkout, use `python tools/download_demo.py --archive path/to/RoadSense-demo.zip`.
+
+For a CPU demo on a computer with Docker, run `docker compose up --build` and open [RoadSense](http://127.0.0.1:8514). Select **Five signs** and switch between Scenes 1–5. Stop the container with `docker compose down`. The desktop application supports the paired Pi, webcam and laptop GPU. See [Windows setup](#install-or-rebuild).
+
+## Team workflow
+
+Check [open issues](https://github.com/srijan2419/RoadSense/issues) before starting work. Open an issue for a change or test, identify the device and input, and link the results in a [pull request](https://github.com/srijan2419/RoadSense/pulls). Contributors without write access can fork the repo and submit a pull request from their fork. Keep SSH keys, local addresses, webcam recordings and private class materials out of issues and commits.
+
+The [recorded measurements](docs/results/) are a snapshot. The Pi at 320 × 192 recorded 0.032 mAP50 and 0.019 mean recall on 313 uncropped Mapillary images. The five selected photo crops used for the demonstration are separate. The 40-frame webcam check measured 5.74 warm FPS at 256 × 160 with a stationary camera. Pointing the webcam at the second screen remains an in-person check.
 
 ## Start on the paired laptop
 
@@ -11,13 +38,13 @@ COSC 41001 and INFT 41000. Classroom demonstration on December 15, 2026.
 3. In **B Live camera**, select **Replay from Pi**, **Pi 3 CPU**, **Five sign photos** and **Start replay**. The Pi processes a 30-second loop of five real road photographs. Switch to **Daytime drive** for continuous street footage. Stop a stream before changing inputs.
 4. To demonstrate the physical camera, open the [clean sign loop](http://127.0.0.1:8114/screen) or [clean drive](http://127.0.0.1:8114/screen?signs=false) in a second window on the laptop. Move that window to the screen facing the Pi webcam. Select **Full screen**. Use **USB webcam**, **Pi 3 CPU**, **256 × 160** and **Start camera**. Move or pause the source so the audience can see the view respond. The actual screen alignment still needs an in-person check. Use **Stop camera** afterward.
 5. **A Drive video** shows a frame-by-frame replay and provides CSV downloads. **Inspect a frame** runs a new forward pass. **Pi inference** processes a single drive frame or webcam shot on the Pi. **Image upload** accepts a JPEG or PNG up to 8 MiB. For a small sign, leave **Scan overlapping tiles for small signs** on. This uses an additional high-resolution pass on each section of the image. The live stream uses a single pass per frame.
-6. For an offline backup, play the [recorded five-sign Pi run](output/RoadSense-Pi.mp4) or [continuous drive](output/RoadSense-drive.mp4). The first uses five classroom photos and preserves on-device update timing. The second uses all 940 frames of a separate daytime drive with laptop inference. Encoded playback FPS differs from throughput.
+6. For an offline backup, play the [recorded five-sign Pi run](https://github.com/srijan2419/RoadSense/releases/download/v1.0.0/RoadSense-Pi.mp4) or [continuous drive](https://github.com/srijan2419/RoadSense/releases/download/v1.0.0/RoadSense-drive.mp4). The first uses five classroom photos and preserves on-device update timing. The second uses all 940 frames of a separate daytime drive with laptop inference. Encoded playback FPS differs from throughput.
 
 ### Course materials
 
-[Presentation](output/RoadSense-presentation.pptx) · [Technical report](output/RoadSense-report.pdf) · [Editable report](output/RoadSense-report.docx). The report appendix contains the project prompts with privacy redactions. The team supplies its own interpretation, personal reflection and confirmation of individual contributions.
+[Presentation](docs/RoadSense-presentation.pptx) · [Technical report](docs/RoadSense-report.pdf) · [Editable report](docs/RoadSense-report.docx). This public edition omits the private prompt appendix and team names. The course submission and personal reflections stay with the team.
 
-[STOP](output/full_scenes/frame1.jpg) · [YIELD](output/full_scenes/frame2.jpg) · [SPEED LIMIT](output/full_scenes/frame3.jpg) · [NO ENTRY](output/full_scenes/frame4.jpg) · [PEDESTRIAN CROSSING](output/full_scenes/frame5.jpg). These are the first full GTSDB street images in filename order bearing each annotation. The Pi made the overlays from the original 1360 × 800 pixels using overlapping tiles with no ground truth passed to the model. [Timing, predictions and reference boxes](output/full_scenes/pi_examples.json) include additional detections. Each scan took 14–15.1 seconds. Keep this experiment separate from the camera timing and the photo replay.
+[STOP](docs/results/full_scenes/frame1.jpg) · [YIELD](docs/results/full_scenes/frame2.jpg) · [SPEED LIMIT](docs/results/full_scenes/frame3.jpg) · [NO ENTRY](docs/results/full_scenes/frame4.jpg) · [PEDESTRIAN CROSSING](docs/results/full_scenes/frame5.jpg). These are the first full GTSDB street images in filename order bearing each annotation. The Pi made the overlays from the original 1360 × 800 pixels using overlapping tiles with no ground truth passed to the model. [Timing, predictions and reference boxes](docs/results/full_scenes/pi_examples.json) include additional detections. Each scan took 14–15.1 seconds. Keep this experiment separate from the camera timing and the photo replay.
 
 ## Scope and model
 
@@ -37,18 +64,18 @@ YOLOv8n supplies the five sign classes plus a grouped car, bus and truck class. 
 
 ## Data preparation and experiment records
 
-The detector uses nine training shards from Mapillary and separate shards for validation and test. Original MTSD annotations identify categories by the image key and box coordinates because the mirror's standalone label dictionary uses a different ordering. [The mapping](output/sign_training/mapping.json) records evidence for each verified ID. Unmapped categories are ignored. The [scene manifest](output/sign_training/records.json) records source images and hashes. The build rejects duplicate Mapillary photo hashes. Source imagery does not establish disjoint driving sessions where sequence IDs are unavailable.
+The detector uses nine training shards from Mapillary and separate shards for validation and test. Original MTSD annotations identify categories by the image key and box coordinates because the mirror's standalone label dictionary uses a different ordering. [The mapping](docs/results/sign_training/mapping.json) records evidence for each verified ID. Unmapped categories are ignored. The [scene manifest](docs/results/sign_training/records.json) records source images and hashes. The build rejects duplicate Mapillary photo hashes. Source imagery does not establish disjoint driving sessions where sequence IDs are unavailable.
 
 The training set contains 2,383 cropped Mapillary scenes and 750 BDD100K backgrounds. In 550 training backgrounds, two real GTSRB or LISA sign crops augment each scene. COCO predictions provide auxiliary vehicle labels for Mapillary training photos. BDD100K segmentation supplies approximate vehicle boxes on its backgrounds. The 316 validation photos and 313 scored test photos contain no pasted signs. Five demonstration photos come from a third shard. The driving clip is separate from all model training. The named-sign evaluation excludes the vehicle class. The grouped vehicle labels have no independent vehicle AP measurement.
 
-- [Five-sign results on the Pi](output/sign_tests/pi320/detection.csv), [YOLOv8n on CUDA](output/sign_tests/v8_960/detection.csv), [YOLO11n on CUDA](output/sign_tests/v11_960/detection.csv), [tiled YOLOv8n on CUDA](output/sign_tests/v8_tiles/detection.csv). Each directory also contains the confusion matrix, raw detections, size and luminance subsets, and settings. The subset split uses image brightness as a proxy and does not establish recording time.
-- The German Traffic Sign Detection Benchmark supplies a separate 900-scene experiment. Its 560 relevant boxes use IDs 14 for STOP, 13 for YIELD, 0–5 and 7–8 for SPEED LIMIT, 17 for NO ENTRY and 27 for PEDESTRIAN CROSSING. The scorer uses the archive's annotations, including only three pedestrian crossing boxes. All 900 photos are evaluated on the laptop using the exported YOLOv8n at [416 × 416](output/sign_tests/gtsdb416/detection.csv), [640 × 640](output/sign_tests/gtsdb640/detection.csv) and [overlapping tiles](output/sign_tests/gtsdb_tiles/detection.csv). The primary 313-image Mapillary set remains separate. A tiled run combines a 960 × 576 frame with 640 × 640 network inputs from overlapping crops.
-- [Notebook training history](output/training/history.json), [test pixel counts](output/test_pixels.json), [component counts](output/object_results.json) and [sign detector training](output/sign_training/). These are separate tasks.
-- [Hardware checks](output/checks.json), [browser checks](output/ui-checks.json), [unit checks](output/unit-tests.txt), [NCNN checks](output/detector_deploy.json), [track log](output/detections.csv) and [timing](output/frames.csv). The course reserves interpretation for students.
+- [Five-sign results on the Pi](docs/results/sign_tests/pi320/detection.csv), [YOLOv8n on CUDA](docs/results/sign_tests/v8_960/detection.csv), [YOLO11n on CUDA](docs/results/sign_tests/v11_960/detection.csv), [tiled YOLOv8n on CUDA](docs/results/sign_tests/v8_tiles/detection.csv). Each directory also contains the confusion matrix, raw detections, size and luminance subsets, and settings. The subset split uses image brightness as a proxy and does not establish recording time.
+- The German Traffic Sign Detection Benchmark supplies a separate 900-scene experiment. Its 560 relevant boxes use IDs 14 for STOP, 13 for YIELD, 0–5 and 7–8 for SPEED LIMIT, 17 for NO ENTRY and 27 for PEDESTRIAN CROSSING. The scorer uses the archive's annotations, including only three pedestrian crossing boxes. All 900 photos are evaluated on the laptop using the exported YOLOv8n at [416 × 416](docs/results/sign_tests/gtsdb416/detection.csv), [640 × 640](docs/results/sign_tests/gtsdb640/detection.csv) and [overlapping tiles](docs/results/sign_tests/gtsdb_tiles/detection.csv). The primary 313-image Mapillary set remains separate. A tiled run combines a 960 × 576 frame with 640 × 640 network inputs from overlapping crops.
+- [Notebook training history](docs/results/training/history.json), [test pixel counts](docs/results/test_pixels.json), [component counts](docs/results/object_results.json) and [sign detector training](docs/results/sign_training/). These are separate tasks.
+- [Hardware checks](docs/results/checks.json), [browser checks](docs/results/ui-checks.json), [unit checks](docs/results/unit-tests.txt), [NCNN checks](docs/results/detector_deploy.json), [track log](docs/results/detections.csv) and [timing](docs/results/frames.csv). The course reserves interpretation for students.
 
 ## Install or rebuild
 
-Use Windows Python 3.12, FFmpeg and FFprobe on PATH, Microsoft Edge, and Windows OpenSSH. The demo archive contains the model and media. The existing launcher checks `.venv` first, then the prepared laptop environment in `%LOCALAPPDATA%\RoadSense\training-venv`.
+Use Windows Python 3.12, FFmpeg and FFprobe on PATH, Microsoft Edge, and Windows OpenSSH. First download the complete demo or restore its files using the command above. The existing launcher checks `.venv` first, then the prepared laptop environment in `%LOCALAPPDATA%\RoadSense\training-venv`.
 
 ```powershell
 py -3.12 -m venv .venv
@@ -81,7 +108,7 @@ ssh -F "$HOME\.ssh\roadsense_pi.conf" roadsense-pi "hostname && uname -m"
 
 The helper needs Windows OpenSSH and the Python 3 launcher. It creates a dedicated Ed25519 key without a passphrase in the Windows user's `.ssh` folder. Anyone with access to that private key can sign in as the selected Pi user. The helper appends its public key to the Pi's authorized keys and keeps existing entries. Use it on a trusted network. No router changes are needed.
 
-- **After a reboot** run `sudo systemctl start ssh` again if SSH was previously disabled at boot. If the address changes, rerun the launcher.
+- **After a reboot** run `sudo systemctl start ssh` again if SSH was previously disabled at boot. If the address changes, rerun Connect-RoadSense.cmd.
 - **Connection refused or timed out** check `systemctl is-active ssh`, the Wi-Fi address and whether the network isolates clients. If SSH is disabled, Raspberry Pi OS also offers **Preferences → Control Centre → Interfaces → SSH**.
 - **Permission denied (publickey)** indicates the initial login may require an existing key. Use the Pi keyboard to append the contents of the laptop's `%USERPROFILE%\.ssh\roadsense_pi_ed25519.pub` as a new line in `~/.ssh/authorized_keys` for the chosen account. Only copy the file ending in `.pub`. Rerun the launcher.
 - **To revoke access** open `nano ~/.ssh/authorized_keys` on the Pi, remove only the line matching this laptop's public key ending in `roadsense-pi`, save and close existing sessions. If SSH was started solely for the project, you can then run `sudo systemctl stop ssh` at the Pi.
@@ -163,12 +190,14 @@ Start the app and leave the camera free. The API and browser checks briefly use 
 
 ### Packaging and course records
 
-The Dockerfile packages CPU inference, API, dashboard and media for x86-64 Linux. Stop the local dashboard first. Use `docker compose config --quiet`, `docker compose up --build` and `docker compose down`. SSH credentials stay on the paired installation. The image built locally. With Docker Desktop running, use `docker compose --project-name roadsense build` and `python tools/verify_container.py` to reproduce the [offline CPU test](output/container-check.json). The test creates a temporary container with no external network, checks both services, runs each example and removes the test container. The physical USB and second-screen checks use the paired Windows installation. The repository and training are local. No GitHub publication, cloud deployment, external code review or completed team reflection is claimed.
+The Dockerfile packages CPU inference, API, dashboard and media for x86-64 Linux. Stop the local dashboard first. Use `docker compose config --quiet`, `docker compose up --build` and `docker compose down`. SSH credentials stay on the paired installation. The image built locally. With Docker Desktop running, use `docker compose --project-name roadsense build` and `python tools/verify_container.py` to reproduce the [offline CPU test](docs/results/container-check.json). The test creates a temporary container with no external network, checks both services, runs each example and removes the test container. The physical USB and second-screen checks use the paired Windows installation. Training took place locally. The [export record](docs/model-exports.json) pairs the original and published detector hashes. The public files omit machine-specific path metadata. All stored tensors matched byte for byte, and each model produced identical outputs on the five demo images in CPU checks. The original measurements retain their recorded identifiers. Pair a fresh installation with the model from the same release.
 
 ### Sources and attribution
 
+This release is for classroom study. Third-party materials retain their own terms. The sign crops and overlays adapt the Mapillary Traffic Sign Dataset for this educational demonstration. See its linked dataset notice, the [Pexels license](https://www.pexels.com/license/) for the driving clip and the [Ultralytics license](https://github.com/ultralytics/ultralytics/blob/main/LICENSE) for the detector framework.
+
 - The team's proposal, course brief and [original notebook](CaseStudy2_Traffic_Signs_Signals.ipynb).
-- [Mapillary Traffic Sign Dataset images](https://huggingface.co/datasets/ThankGod/mapillary_traffic_sign_dataset) and [original annotation mirror](https://huggingface.co/datasets/NgTMDuc/cl_dataset/tree/main/MTSD/annotations). The demo uses five cropped and resized photographs for educational use. [Source identifiers](data/examples/sources.json) and [dataset notice](https://huggingface.co/datasets/NgTMDuc/cl_dataset/blob/main/MTSD/annotations/LICENSE.txt).
+- [Mapillary Traffic Sign Dataset images](https://huggingface.co/datasets/ThankGod/mapillary_traffic_sign_dataset) and [original annotation mirror](https://huggingface.co/datasets/NgTMDuc/cl_dataset/tree/main/MTSD/annotations). The demo uses five cropped and resized photographs for educational use. [Source identifiers](docs/results/demo-sources.json) and [dataset notice](https://huggingface.co/datasets/NgTMDuc/cl_dataset/blob/main/MTSD/annotations/LICENSE.txt).
 - S. Houben et al. (2013), [German Traffic Sign Detection Benchmark](https://sid.erda.dk/public/archives/ff17dc924eba88d5d01a807357d6614c/published-archive.html). The full-scene overlays preserve the original image extents.
 - [GTSRB](https://benchmark.ini.rub.de/gtsrb_dataset.html), [GTSRB mirror](https://huggingface.co/datasets/bazyl/GTSRB), [LISA-C](https://www.kaggle.com/datasets/mmontiel/lisac-traffic-sign-classification-dataset) and [BDD100K](https://huggingface.co/datasets/dronefreak/BDD100K-Semantic-Segmentation).
 - [Ultralytics release weights](https://github.com/ultralytics/assets/releases/tag/v8.3.0). [Daytime driving video by German Korb on Pexels](https://www.pexels.com/video/dash-cam-footage-in-city-driving-4644521/).

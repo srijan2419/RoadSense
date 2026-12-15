@@ -1,0 +1,25 @@
+{
+  "weights": "15c636fe543293322ee854581e007b5eea204e136028d6f81e4205a78f3e30e8",
+  "device": "CUDA",
+  "input_wh": [
+    960,
+    576
+  ],
+  "images": 313,
+  "confidence": 0.36,
+  "match_iou": 0.5,
+  "ap_iou": [
+    0.5,
+    0.95,
+    0.05
+  ],
+  "ap_confidence_floor": 0.001,
+  "average_precision": "101 point interpolated",
+  "ignored": "vehicle",
+  "low_luminance": "mean gray level < 75 on 0-255",
+  "size_px2": [
+    1024,
+    9216
+  ],
+  "median_ms": 16.00000000325963
+}

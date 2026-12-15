@@ -1,0 +1,415 @@
+[
+  {
+    "file": "frame1.ppm",
+    "model": "527be9d40187d7ace17eb4a6affa0361d77250aabd7b7c60d753c0eb2b091c16",
+    "seconds": 14.87253381499977,
+    "regions": [
+      {
+        "kind": 0,
+        "box": [
+          928,
+          376,
+          56,
+          56
+        ],
+        "confidence": 0.9716182351112366,
+        "track": 0,
+        "hits": 1,
+        "missed": 0,
+        "lead": false,
+        "name": "STOP"
+      },
+      {
+        "kind": 0,
+        "box": [
+          437,
+          401,
+          53,
+          53
+        ],
+        "confidence": 0.9368917942047119,
+        "track": 0,
+        "hits": 1,
+        "missed": 0,
+        "lead": false,
+        "name": "STOP"
+      }
+    ],
+    "source": "00074.ppm",
+    "truth": [
+      [
+        0,
+        [
+          439,
+          401,
+          49,
+          51
+        ]
+      ],
+      [
+        0,
+        [
+          929,
+          378,
+          52,
+          53
+        ]
+      ]
+    ]
+  },
+  {
+    "file": "frame2.ppm",
+    "model": "527be9d40187d7ace17eb4a6affa0361d77250aabd7b7c60d753c0eb2b091c16",
+    "seconds": 14.03490164499999,
+    "regions": [
+      {
+        "kind": 4,
+        "box": [
+          1030,
+          314,
+          60,
+          59
+        ],
+        "confidence": 0.9349929690361023,
+        "track": 0,
+        "hits": 1,
+        "missed": 0,
+        "lead": false,
+        "name": "PEDESTRIAN CROSSING"
+      },
+      {
+        "kind": 5,
+        "box": [
+          724,
+          502,
+          164,
+          127
+        ],
+        "confidence": 0.9280824661254883,
+        "track": 0,
+        "hits": 1,
+        "missed": 0,
+        "lead": true,
+        "name": "VEHICLE"
+      },
+      {
+        "kind": 1,
+        "box": [
+          971,
+          335,
+          62,
+          55
+        ],
+        "confidence": 0.9110472798347473,
+        "track": 0,
+        "hits": 1,
+        "missed": 0,
+        "lead": false,
+        "name": "YIELD"
+      },
+      {
+        "kind": 5,
+        "box": [
+          882,
+          512,
+          155,
+          80
+        ],
+        "confidence": 0.7317811846733093,
+        "track": 0,
+        "hits": 1,
+        "missed": 0,
+        "lead": false,
+        "name": "VEHICLE"
+      },
+      {
+        "kind": 4,
+        "box": [
+          387,
+          475,
+          15,
+          19
+        ],
+        "confidence": 0.7135464549064636,
+        "track": 0,
+        "hits": 1,
+        "missed": 0,
+        "lead": false,
+        "name": "PEDESTRIAN CROSSING"
+      }
+    ],
+    "source": "00001.ppm",
+    "truth": [
+      [
+        1,
+        [
+          973,
+          335,
+          58,
+          55
+        ]
+      ]
+    ]
+  },
+  {
+    "file": "frame3.ppm",
+    "model": "527be9d40187d7ace17eb4a6affa0361d77250aabd7b7c60d753c0eb2b091c16",
+    "seconds": 14.0367320080004,
+    "regions": [
+      {
+        "kind": 5,
+        "box": [
+          178,
+          493,
+          249,
+          167
+        ],
+        "confidence": 0.9416428208351135,
+        "track": 0,
+        "hits": 1,
+        "missed": 0,
+        "lead": false,
+        "name": "VEHICLE"
+      },
+      {
+        "kind": 2,
+        "box": [
+          742,
+          443,
+          23,
+          24
+        ],
+        "confidence": 0.9112126231193542,
+        "track": 0,
+        "hits": 1,
+        "missed": 0,
+        "lead": false,
+        "name": "SPEED LIMIT"
+      },
+      {
+        "kind": 5,
+        "box": [
+          634,
+          524,
+          24,
+          21
+        ],
+        "confidence": 0.47388648986816406,
+        "track": 0,
+        "hits": 1,
+        "missed": 0,
+        "lead": false,
+        "name": "VEHICLE"
+      }
+    ],
+    "source": "00003.ppm",
+    "truth": [
+      [
+        2,
+        [
+          742,
+          443,
+          23,
+          23
+        ]
+      ]
+    ]
+  },
+  {
+    "file": "frame4.ppm",
+    "model": "527be9d40187d7ace17eb4a6affa0361d77250aabd7b7c60d753c0eb2b091c16",
+    "seconds": 15.057987833999505,
+    "regions": [
+      {
+        "kind": 3,
+        "box": [
+          1139,
+          420,
+          37,
+          38
+        ],
+        "confidence": 0.9472511410713196,
+        "track": 0,
+        "hits": 1,
+        "missed": 0,
+        "lead": false,
+        "name": "NO ENTRY"
+      },
+      {
+        "kind": 3,
+        "box": [
+          698,
+          395,
+          41,
+          42
+        ],
+        "confidence": 0.9461039304733276,
+        "track": 0,
+        "hits": 1,
+        "missed": 0,
+        "lead": false,
+        "name": "NO ENTRY"
+      },
+      {
+        "kind": 5,
+        "box": [
+          907,
+          462,
+          251,
+          121
+        ],
+        "confidence": 0.8987343907356262,
+        "track": 0,
+        "hits": 1,
+        "missed": 0,
+        "lead": false,
+        "name": "VEHICLE"
+      },
+      {
+        "kind": 5,
+        "box": [
+          639,
+          488,
+          92,
+          72
+        ],
+        "confidence": 0.8921343088150024,
+        "track": 0,
+        "hits": 1,
+        "missed": 0,
+        "lead": true,
+        "name": "VEHICLE"
+      },
+      {
+        "kind": 5,
+        "box": [
+          1287,
+          472,
+          71,
+          131
+        ],
+        "confidence": 0.7957614660263062,
+        "track": 0,
+        "hits": 1,
+        "missed": 0,
+        "lead": false,
+        "name": "VEHICLE"
+      },
+      {
+        "kind": 5,
+        "box": [
+          1123,
+          490,
+          101,
+          61
+        ],
+        "confidence": 0.5461210608482361,
+        "track": 0,
+        "hits": 1,
+        "missed": 0,
+        "lead": false,
+        "name": "VEHICLE"
+      },
+      {
+        "kind": 5,
+        "box": [
+          876,
+          503,
+          45,
+          41
+        ],
+        "confidence": 0.4923221468925476,
+        "track": 0,
+        "hits": 1,
+        "missed": 0,
+        "lead": false,
+        "name": "VEHICLE"
+      }
+    ],
+    "source": "00096.ppm",
+    "truth": [
+      [
+        3,
+        [
+          699,
+          396,
+          39,
+          39
+        ]
+      ],
+      [
+        3,
+        [
+          1140,
+          420,
+          36,
+          38
+        ]
+      ]
+    ]
+  },
+  {
+    "file": "frame5.ppm",
+    "model": "527be9d40187d7ace17eb4a6affa0361d77250aabd7b7c60d753c0eb2b091c16",
+    "seconds": 14.820177281000724,
+    "regions": [
+      {
+        "kind": 4,
+        "box": [
+          824,
+          386,
+          55,
+          51
+        ],
+        "confidence": 0.9115521907806396,
+        "track": 0,
+        "hits": 1,
+        "missed": 0,
+        "lead": false,
+        "name": "PEDESTRIAN CROSSING"
+      },
+      {
+        "kind": 5,
+        "box": [
+          1053,
+          454,
+          178,
+          114
+        ],
+        "confidence": 0.872865617275238,
+        "track": 0,
+        "hits": 1,
+        "missed": 0,
+        "lead": false,
+        "name": "VEHICLE"
+      },
+      {
+        "kind": 5,
+        "box": [
+          673,
+          513,
+          47,
+          39
+        ],
+        "confidence": 0.436535507440567,
+        "track": 0,
+        "hits": 1,
+        "missed": 0,
+        "lead": true,
+        "name": "VEHICLE"
+      }
+    ],
+    "source": "00021.ppm",
+    "truth": [
+      [
+        4,
+        [
+          825,
+          388,
+          52,
+          49
+        ]
+      ]
+    ]
+  }
+]

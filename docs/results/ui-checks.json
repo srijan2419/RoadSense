@@ -1,0 +1,17 @@
+{
+  "model": "527be9d40187d7ace17eb4a6affa0361d77250aabd7b7c60d753c0eb2b091c16",
+  "five_sign_names": true,
+  "pi_sign": true,
+  "playback": true,
+  "inspect": true,
+  "source": true,
+  "pi_recording": true,
+  "pi_single_frame": true,
+  "second_screen": true,
+  "camera": true,
+  "camera_released": true,
+  "pi_stream": true,
+  "image_upload": true,
+  "mobile_width": true,
+  "completed": true
+}

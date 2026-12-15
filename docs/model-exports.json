@@ -1,0 +1,23 @@
+{
+  "roadsigns.ts": {
+    "recorded_sha256": "527be9d40187d7ace17eb4a6affa0361d77250aabd7b7c60d753c0eb2b091c16",
+    "published_sha256": "ec3ab4f07237c1ad62426cb89cea3e70374c474d535df033e20712ab0877efa9",
+    "identical_storage_entries": 126,
+    "metadata_entries_edited": 85,
+    "exact_output_matches_on_five_images": 5
+  },
+  "roadsense-yolov8n.pt": {
+    "recorded_sha256": "9403813e3e2cf3f566ba6ac10bd5cfab55580916389bfa2649396daac4f2ad6a",
+    "published_sha256": "6d7615254409805911b4635bd8f51850e2ab7fcf13c72616efa2e23a9b230cc1",
+    "identical_storage_entries": 359,
+    "metadata_entries_edited": 1,
+    "exact_output_matches_on_five_images": 5
+  },
+  "comparison-yolo11n.pt": {
+    "recorded_sha256": "15c636fe543293322ee854581e007b5eea204e136028d6f81e4205a78f3e30e8",
+    "published_sha256": "9350af7466e0196f47dfb14a9de7a9f20dc1aaabeee26188316c77a894d3d2f4",
+    "identical_storage_entries": 503,
+    "metadata_entries_edited": 1,
+    "exact_output_matches_on_five_images": 5
+  }
+}

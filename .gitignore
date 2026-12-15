@@ -23,3 +23,6 @@ data/
 AI_ASSISTANCE.md
 *.ts
 *.pptx
+!docs/RoadSense-report.docx
+!docs/RoadSense-report.pdf
+!docs/RoadSense-presentation.pptx

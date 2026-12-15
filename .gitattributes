@@ -2,3 +2,10 @@
 *.py text eol=lf
 *.cmd text eol=crlf
 *.md text eol=lf
+docs/results/** text=auto eol=lf
+*.jpg binary
+*.png binary
+docs/demo-files.sha256 text eol=lf
+*.docx binary
+*.pptx binary
+*.pdf binary

@@ -191,7 +191,7 @@ try:
             record = OUT / "replay.json"
             if video.exists() and record.exists():
                 report = json.loads(record.read_text())
-                if report["model_sha256"] != health["model"]:
+                if health["model"] not in (report["model_sha256"], report.get("distribution_sha256")):
                     st.warning("This recorded video uses a different checkpoint from the live model.")
                 st.video(str(video))
                 st.caption(
@@ -305,7 +305,7 @@ try:
         )
         if (OUT / "RoadSense-Pi.mp4").exists() and (OUT / "pi-replay.json").exists():
             proof = json.loads((OUT / "pi-replay.json").read_text())
-            if proof["model_sha256"] == health["model"]:
+            if health["model"] in (proof["model_sha256"], proof.get("distribution_sha256")):
                 with st.expander("Watch the recorded Pi run"):
                     st.video(str(OUT / "RoadSense-Pi.mp4"))
                     st.caption(

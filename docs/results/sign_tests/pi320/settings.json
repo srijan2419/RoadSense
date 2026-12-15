@@ -1,0 +1,25 @@
+{
+  "weights": "9403813e3e2cf3f566ba6ac10bd5cfab55580916389bfa2649396daac4f2ad6a",
+  "device": "Pi 3 NCNN",
+  "input_wh": [
+    320,
+    192
+  ],
+  "images": 313,
+  "confidence": 0.36,
+  "match_iou": 0.5,
+  "ap_iou": [
+    0.5,
+    0.95,
+    0.05
+  ],
+  "ap_confidence_floor": 0.001,
+  "average_precision": "101 point interpolated",
+  "ignored": "vehicle",
+  "low_luminance": "mean gray level < 75 on 0-255",
+  "size_px2": [
+    1024,
+    9216
+  ],
+  "median_ms": 209.86942299987277
+}

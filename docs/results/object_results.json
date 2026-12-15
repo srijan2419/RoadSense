@@ -1,0 +1,52 @@
+{
+  "model_sha256": "d5d0750d540221fc500eab6dfb9b590baf4215515bc121681c99128cd81710f6",
+  "count": 500,
+  "excluded": [],
+  "horizontal_flip_tta": false,
+  "pair_order": [
+    "hits",
+    "total"
+  ],
+  "classes": {
+    "traffic light": {
+      "recall_by_size": {
+        "small 40-200 px": [
+          130,
+          397
+        ],
+        "medium 200-1000 px": [
+          320,
+          507
+        ],
+        "large >1000 px": [
+          119,
+          152
+        ]
+      },
+      "precision": [
+        561,
+        979
+      ]
+    },
+    "traffic sign": {
+      "recall_by_size": {
+        "small 40-200 px": [
+          41,
+          479
+        ],
+        "medium 200-1000 px": [
+          197,
+          565
+        ],
+        "large >1000 px": [
+          201,
+          257
+        ]
+      },
+      "precision": [
+        444,
+        1248
+      ]
+    }
+  }
+}

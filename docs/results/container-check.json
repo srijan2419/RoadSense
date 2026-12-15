@@ -1,0 +1,31 @@
+{
+  "api": {
+    "ready": true,
+    "scene": "d5d0750d540221fc500eab6dfb9b590baf4215515bc121681c99128cd81710f6",
+    "device": "cpu",
+    "model": "527be9d40187d7ace17eb4a6affa0361d77250aabd7b7c60d753c0eb2b091c16",
+    "ssh_config": false,
+    "camera_active": false
+  },
+  "streamlit": "ok",
+  "examples": [
+    [
+      "STOP"
+    ],
+    [
+      "YIELD"
+    ],
+    [
+      "SPEED LIMIT"
+    ],
+    [
+      "NO ENTRY"
+    ],
+    [
+      "PEDESTRIAN CROSSING"
+    ]
+  ],
+  "image": "sha256:18f7a2e6d43bf8b8fbb424b0eaca741774484dee445d48feaed759d5c5cb3fc7",
+  "network": "none",
+  "status": "running healthy"
+}
