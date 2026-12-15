@@ -1,37 +1,54 @@
 # RoadSense
 
-RoadSense segments street scenes using the 19-class DeepLabV3+ model in [the supplied notebook](CaseStudy2_Traffic_Signs_Signals.ipynb). The Raspberry Pi can run the network on its own CPU, or send images from its USB camera to the laptop for GPU inference. The dashboard identifies the selected processor.
+**Real-time traffic sign recognition and lead vehicle tracking**
 
-## Start the demonstration
+COSC 41001 and INFT 41000. Classroom demonstration on December 15, 2026.
 
-1. On the paired laptop, double-click **Run-RoadSense.cmd**. Keep its window open. [Open the dashboard](http://127.0.0.1:8514) if it is already running.
-2. Under **A Drive video**, play the [recorded comparison](output/RoadSense-drive.mp4). Use **Inspect a frame** to change the timestamp and run a new prediction on the laptop. The recorded comparison processes all 940 frames at 1280 × 720 and preserves 15 fps playback. This playback rate describes the video file.
-3. Open **Pi inference** and press **Run on Pi** for a new 320 × 192 prediction. The Pi returns the original image, class mask and overlay. The [Pi recording](output/RoadSense-Pi.mp4) shows the on-device run at 160 × 96. Each result stays visible until the next Pi prediction, with a one-second hold at the end.
-4. Under **B Live camera**, choose **Replay from Pi** to exercise the video pipeline without moving the webcam. Choose **Pi 3 CPU** for inference on the assigned hardware. Choose **Laptop GPU** to use the Pi as the capture device. Select **Start replay**. Stop it before changing modes.
-5. For the physical screen test, open the [clean looping video](http://127.0.0.1:8114/screen) on a second display attached to the laptop and select **Full screen**. Point the EMEET camera at the screen so the road fills the view. Choose **USB webcam** and **Start camera**. Pause the clean video and resume to demonstrate that the camera input is live. The physical alignment and view through the screen remain to be checked in person.
-6. Select **Stop camera** before leaving. Double-click **Stop-RoadSense.cmd** to shut down the app. On a normal foreground launch, Ctrl+C in the launcher also works. Offline recordings play without the Pi, Python or a GPU.
+## Start on the paired laptop
 
-The dashboard also accepts JPEG and PNG images up to 8 MiB. The app stays on this computer. A second computer cannot open its loopback links. For a display on another computer, play a local copy of `data/drive.mp4` there.
+1. Double-click **Run-RoadSense.cmd** or [open the running app](http://127.0.0.1:8514). The laptop loads both local checkpoints. **Stop-RoadSense.cmd** closes the services.
+2. Open **Five signs**, choose **Pi 3 CPU** and click through Scenes 1–5. The Pi reads a frame, runs YOLOv8n through NCNN and returns the sign name, confidence and box. The same photos run on **Laptop GPU** with the notebook's DeepLabV3+ assisting vehicle detection. Each button selects an image. The network receives pixels, and the detector determines the label.
+3. In **B Live camera**, select **Replay from Pi**, **Pi 3 CPU**, **Five sign photos** and **Start replay**. The Pi processes a 30-second loop of five real road photographs. Switch to **Daytime drive** for continuous street footage. Stop a stream before changing inputs.
+4. To demonstrate the physical camera, open the [clean sign loop](http://127.0.0.1:8114/screen) or [clean drive](http://127.0.0.1:8114/screen?signs=false) in a second window on the laptop. Move that window to the screen facing the Pi webcam. Select **Full screen**. Use **USB webcam**, **Pi 3 CPU**, **256 × 160** and **Start camera**. Move or pause the source so the audience can see the view respond. The actual screen alignment still needs an in-person check. Use **Stop camera** afterward.
+5. **A Drive video** shows a frame-by-frame replay and provides CSV downloads. **Inspect a frame** runs a new forward pass. **Pi inference** processes a single drive frame or webcam shot on the Pi. **Image upload** accepts a JPEG or PNG up to 8 MiB. For a small sign, leave **Scan overlapping tiles for small signs** on. This uses an additional high-resolution pass on each section of the image. The live stream uses a single pass per frame.
+6. For an offline backup, play the [recorded five-sign Pi run](output/RoadSense-Pi.mp4) or [continuous drive](output/RoadSense-drive.mp4). The first uses five classroom photos and preserves on-device update timing. The second uses all 940 frames of a separate daytime drive with laptop inference. Encoded playback FPS differs from throughput.
 
-**Scope.** Gold identifies traffic signs, green identifies traffic lights, blue marks vehicles and road, and pink marks pedestrians and riders. The network has one class for signs and one for lights. It does not read speed limits, name sign subtypes or determine signal state. Track numbers come from region overlap across frames. They are local to a session and can change after occlusion. The Pi shows pixel counts, while the laptop video shows confirmed region tracks. The instructor removed depth sensing from scope. Use this prototype for classroom demonstrations only.
+### Course materials
 
-## How it runs
+[Presentation](output/RoadSense-presentation.pptx) · [Technical report](output/RoadSense-report.pdf) · [Editable report](output/RoadSense-report.docx). The report appendix contains the project prompts with privacy redactions. The team supplies its own interpretation, personal reflection and confirmation of individual contributions.
 
-| Component | Implementation |
+[STOP](output/full_scenes/frame1.jpg) · [YIELD](output/full_scenes/frame2.jpg) · [SPEED LIMIT](output/full_scenes/frame3.jpg) · [NO ENTRY](output/full_scenes/frame4.jpg) · [PEDESTRIAN CROSSING](output/full_scenes/frame5.jpg). These are the first full GTSDB street images in filename order bearing each annotation. The Pi made the overlays from the original 1360 × 800 pixels using overlapping tiles with no ground truth passed to the model. [Timing, predictions and reference boxes](output/full_scenes/pi_examples.json) include additional detections. Each scan took 14–15.1 seconds. Keep this experiment separate from the camera timing and the photo replay.
+
+## Scope and model
+
+The core classes are STOP, YIELD, SPEED LIMIT and NO ENTRY. The proposal's fifth class is PEDESTRIAN CROSSING. SPEED LIMIT groups numeric values. The USB camera supplies RGB only. No range, closing speed or time to collision is inferred. This is a supervised classroom prototype.
+
+YOLOv8n supplies the five sign classes plus a grouped car, bus and truck class. The laptop also runs the original DeepLabV3+ notebook model to add vehicle regions. Only the supervised detector can supply a sign name. Confidence is the detector score. Each stream matches same-class boxes by overlap, confirms new tracks after two observations unless their first score reaches 0.64, and retains missed tracks for three frames. A central forward region selects at most one lead vehicle. The CSV records all visible tracked vehicles and the lead flag. The lead label describes image position and carries no claim about physical distance.
+
+| Component | Configuration |
 | --- | --- |
-| Training | A new local run using the notebook's DeepLabV3+, ImageNet ResNet-34 encoder, weighted cross-entropy and Dice loss, AdamW, mixed precision and one encoder warm-up epoch. GPU hardware and parameters are in [config.json](output/training/config.json). |
-| Data | BDD100K semantic segmentation, 7,000 training pairs. Shuffle the official validation split with seed 42, use 500 for validation and reserve 500 for test. The test data does not select checkpoints. |
-| Checkpoint | Save the state dictionary with the highest notebook validation score, calculated as 0.5 × mean IoU + 0.25 × traffic sign IoU + 0.25 × traffic light IoU. The checkpoint in `models/` belongs to this run. The original notebook output cells refer to an earlier experiment. |
-| Laptop | PyTorch, RGB normalization, aspect-preserving resize, bottom and right padding. Still images and the recorded replay use a 1280 × 736 input box. Live processing uses a 960 × 544 box. The laptop groups connected regions and confirms a track after two matches at intersection over union of at least 0.30. It tolerates four absent frames. |
-| Edge | Raspberry Pi 3 Model B Rev 1.2, 32-bit Raspbian Bookworm, 920 MiB visible RAM, Python 3.11.2 and NCNN 1.0.20260526 with four CPU threads. The EMEET SmartCam Nova 4K uses `/dev/video0`. The Pi decodes 640 × 360 locally or streams 1280 × 720 MJPEG to the laptop. Each consumer takes the latest available frame. |
-| Export | PNNX converts a batch of one to NCNN with FP16 weight storage. A fixed 256 × 1 × 1 reshape and nearest replication of the single pooled value avoid a dynamic reshape failure and nonfinite interpolation. Other interpolation steps are preserved. Test sampled logits on synthetic inputs at both shapes before switching the Pi to the new files. |
-| Interface | Streamlit calls [FastAPI](http://127.0.0.1:8114/docs) locally. The laptop reaches the Pi through SSH. The camera stream stays in memory, releases on stop or inactivity and has a 905-second upper limit. A replay session can be restarted. |
+| Edge | Raspberry Pi 3 Model B Rev 1.2, 32-bit Raspbian Bookworm, 920 MiB visible RAM, Python 3.11.2 and NCNN 1.0.20260526. EMEET SmartCam Nova 4K at `/dev/video0`. |
+| Training | Laptop RTX 4090, PyTorch 2.5.0+cu121, CUDA torchvision 0.20.0, Ultralytics 8.3.135. Fine-tune YOLOv8n and YOLO11n for 18 epochs each at 448 pixels. The proposal baseline YOLOv8n is the deployed model. |
+| Detector | PNNX export with FP16 weight storage, four ARM threads and three output scales. Decode the six classes and distance distributions in shared code. Suppress overlapping boxes. Check sampled PyTorch logits on the Pi at four input sizes before deployment. |
+| Segmentation | The unchanged notebook supplies the DeepLabV3+ architecture and training functions. A six-epoch run uses an ImageNet ResNet-34 encoder, weighted cross entropy plus Dice loss, mixed precision and one frozen encoder epoch. The original BDD100K split has 7,000 training, 500 validation and 500 reserved test images. |
+| Interface | Streamlit connects to [FastAPI](http://127.0.0.1:8114/docs) on loopback. POST requests require the `X-RoadSense` header set to 1. SSH transports camera data and Pi commands. The Pi exposes no additional service port. |
 
-The app checks the Pi checkpoint identity against the local SHA-256. The Pi also verifies the exported weights and graph. Missing devices, a busy camera and a stale checkpoint have distinct recovery paths. Check that the Pi is powered, on the same network and paired. Close other camera sessions. Redeploy when the checkpoint changes.
+**Privacy and recovery.** The app stores time-stamped event rows in `output/sessions/`. It does not save live webcam images. Idle sessions release their camera. A capture process stops after at most 905 seconds and can be restarted. For a busy camera, close earlier sessions. For SSH errors, check power, Wi-Fi and the pairing below. A different checkpoint hash requires redeployment.
 
-## Installation on another Windows machine
+## Data preparation and experiment records
 
-Use Python 3.12, FFmpeg and FFprobe on PATH, Windows OpenSSH, and the demo files. Run the commands from the project root in PowerShell. A fresh source checkout needs the model and media described below. The demo archive includes these files.
+The detector uses nine training shards from Mapillary and separate shards for validation and test. Original MTSD annotations identify categories by the image key and box coordinates because the mirror's standalone label dictionary uses a different ordering. [The mapping](output/sign_training/mapping.json) records evidence for each verified ID. Unmapped categories are ignored. The [scene manifest](output/sign_training/records.json) records source images and hashes. The build rejects duplicate Mapillary photo hashes. Source imagery does not establish disjoint driving sessions where sequence IDs are unavailable.
+
+The training set contains 2,383 cropped Mapillary scenes and 750 BDD100K backgrounds. In 550 training backgrounds, two real GTSRB or LISA sign crops augment each scene. COCO predictions provide auxiliary vehicle labels for Mapillary training photos. BDD100K segmentation supplies approximate vehicle boxes on its backgrounds. The 316 validation photos and 313 scored test photos contain no pasted signs. Five demonstration photos come from a third shard. The driving clip is separate from all model training. The named-sign evaluation excludes the vehicle class. The grouped vehicle labels have no independent vehicle AP measurement.
+
+- [Five-sign results on the Pi](output/sign_tests/pi320/detection.csv), [YOLOv8n on CUDA](output/sign_tests/v8_960/detection.csv), [YOLO11n on CUDA](output/sign_tests/v11_960/detection.csv), [tiled YOLOv8n on CUDA](output/sign_tests/v8_tiles/detection.csv). Each directory also contains the confusion matrix, raw detections, size and luminance subsets, and settings. The subset split uses image brightness as a proxy and does not establish recording time.
+- The German Traffic Sign Detection Benchmark supplies a separate 900-scene experiment. Its 560 relevant boxes use IDs 14 for STOP, 13 for YIELD, 0–5 and 7–8 for SPEED LIMIT, 17 for NO ENTRY and 27 for PEDESTRIAN CROSSING. The scorer uses the archive's annotations, including only three pedestrian crossing boxes. All 900 photos are evaluated on the laptop using the exported YOLOv8n at [416 × 416](output/sign_tests/gtsdb416/detection.csv), [640 × 640](output/sign_tests/gtsdb640/detection.csv) and [overlapping tiles](output/sign_tests/gtsdb_tiles/detection.csv). The primary 313-image Mapillary set remains separate. A tiled run combines a 960 × 576 frame with 640 × 640 network inputs from overlapping crops.
+- [Notebook training history](output/training/history.json), [test pixel counts](output/test_pixels.json), [component counts](output/object_results.json) and [sign detector training](output/sign_training/). These are separate tasks.
+- [Hardware checks](output/checks.json), [browser checks](output/ui-checks.json), [unit checks](output/unit-tests.txt), [NCNN checks](output/detector_deploy.json), [track log](output/detections.csv) and [timing](output/frames.csv). The course reserves interpretation for students.
+
+## Install or rebuild
+
+Use Windows Python 3.12, FFmpeg and FFprobe on PATH, Microsoft Edge, and Windows OpenSSH. The demo archive contains the model and media. The existing launcher checks `.venv` first, then the prepared laptop environment in `%LOCALAPPDATA%\RoadSense\training-venv`.
 
 ```powershell
 py -3.12 -m venv .venv
@@ -40,8 +57,6 @@ $py = ".\.venv\Scripts\python.exe"
 & $py -m pip install -r requirements-training.txt
 .\Run-RoadSense.cmd
 ```
-
-Use the PyTorch CPU index in place of `cu121` for CPU-only playback and inference. The launcher's first choice is the project virtual environment. On the prepared laptop it also recognizes the existing `%LOCALAPPDATA%\RoadSense\training-venv` environment. The browser test uses installed Microsoft Edge.
 
 ### Pair a different Pi or update a changed address
 
@@ -73,38 +88,61 @@ The helper needs Windows OpenSSH and the Python 3 launcher. It creates a dedicat
 
 See the [Raspberry Pi remote access guide](https://www.raspberrypi.com/documentation/computers/remote-access.html) and [Windows OpenSSH key management guide](https://learn.microsoft.com/en-us/windows-server/administration/openssh/openssh_keymanagement).
 
-### Reproduce training and deploy
+### Deploy the packaged weights
 
-The launcher uses `models/scene_deeplabv3plus.pt` and `scene_meta.json`. Preserve the selected weights and reports before replacing a release. Use a fresh workspace and stop any earlier instance first. The trainer checks the original notebook and archive hashes before executing reviewed cells. It adapts archive access and prefetching for Windows. Thread-local augmentation and seeded shuffling keep the run repeatable. GPU execution may vary between runs.
+The paired Pi already has the runtime. For a fresh 32-bit Bookworm Pi, install Python 3.11, pip, NumPy, Pillow and FFmpeg, then verify camera access. Run from the project directory.
 
 ```powershell
-$py = ".\.venv\Scripts\python.exe"
-$cache = "$env:LOCALAPPDATA\RoadSense"
-$run = "$cache\run02"
-$archive = "$cache\bdd100k_seg_2018.zip"
-& $py tools/fetch.py --training
-& $py -u tools/train.py $archive $run
-New-Item -ItemType Directory -Force models,output | Out-Null
-Copy-Item "$run\scene_deeplabv3plus.pt" models
-Copy-Item "$run\scene_meta.json" .
-& $py -u tools/measure.py $archive $run
-& $py -u render.py
-& $py -u tools/deploy_pi.py "$cache\pi-build" --prepare
-& $py -u tools/record_pi.py
+& $py tools/deploy_pi.py models/pi --reuse --prepare
+& $py tools/install_signs.py models/detector
 ```
 
-Use `--resume` on the same training command after interruption. The full optimizer state stays in `last.pt` in the run directory. Keep that file private to the training machine. The run records both the selected weights and the latest epoch. The original notebook must retain its exact bytes, including line endings. The external extended evaluation script from the notebook was absent. The measurement script reproduces its built-in pixel and component procedures.
-
-A fresh Pi needs Python 3.11, pip, NumPy, Pillow, FFmpeg, camera access and the armv7l Bookworm runtime. `--prepare` stages the NCNN wheel in a project-specific folder and creates the downscaled clip. Omit the flag when replacing a model on the prepared Pi. The demo archive also supports `& $py tools/deploy_pi.py models/pi --reuse --prepare` to install the included export on a newly paired Pi. No Pi service listens on a new network port. To test a single prediction from the Pi terminal, run
+The first command installs NCNN into an isolated Pi folder and prepares the drive clip and segmentation reference. The second checks the detector against PyTorch and installs the Pi application. Run these commands in this order. A standalone Pi terminal check is available without the dashboard.
 
 ```bash
 cd ~/roadsense/demo
-PYTHONPATH=../bench/runtime OPENBLAS_NUM_THREADS=1 OMP_NUM_THREADS=4 python3 edge.py --second 17
+PYTHONPATH=../bench/runtime OPENBLAS_NUM_THREADS=1 OMP_NUM_THREADS=4 python3 edge.py --signs --second 2 --width 320
 ```
 
-### Test plan and evidence
+### Reproduce the experiments
 
-Run unit checks from the project root. For the API and browser suites, leave the app running with no other live session. Both suites open the USB camera briefly. Camera images are excluded from the evidence files.
+Use a clean workspace and fresh cache for a new experiment. Keep the release weights unchanged. The trainer checks the notebook and archive hashes. The supplied notebook's original output cells refer to another run. The new scripts reuse the reviewed model and loss cells and adapt archive reading and prefetching for Windows. Use `--resume` for the notebook trainer after interruption.
+
+```powershell
+$cache = "$env:LOCALAPPDATA\RoadSense"
+$d = "$cache\signs"
+$run = "$cache\run01"
+$archive = "$cache\bdd100k_seg_2018.zip"
+New-Item -ItemType Directory -Force models,output | Out-Null
+& $py tools/fetch.py --training
+& $py tools/train.py $archive $run
+Copy-Item "$run\scene_deeplabv3plus.pt" models
+Copy-Item "$run\scene_meta.json" .
+& $py tools/measure.py $archive $run
+& $py tools/fetch_signs.py --train 9 --val 2
+& $py tools/map_signs.py
+& $py tools/sign_data.py
+& $py tools/fetch_signs.py --train 9 --val 3
+& $py tools/demo_photos.py 4 4 0 0 3
+& $py tools/train_signs.py --teacher --name rs8 --epochs 18
+& $py tools/train_signs.py --model yolo11n --name rs11 --epochs 18
+& $py tools/export_signs.py "$d\runs\rs8\weights\best.pt" "$d\export-final"
+& $py tools/deploy_pi.py "$cache\edge-build-final" --prepare
+& $py tools/install_signs.py "$d\export-final"
+& $py render.py
+& $py tools/record_pi.py
+& $py pi/score_signs.py "$d\scenes" output/sign_tests/v8_960 --width 960 --weights "$d\runs\rs8\weights\best.pt"
+& $py pi/score_signs.py "$d\scenes" output/sign_tests/v11_960 --width 960 --weights "$d\runs\rs11\weights\best.pt"
+& $py pi/score_signs.py "$d\scenes" output/sign_tests/v8_tiles --width 960 --weights "$d\runs\rs8\weights\best.pt" --tiles
+& $py tools/gtsdb.py
+& $py tools/pi_examples.py
+```
+
+For the native test, transfer `scenes/images/test` and `scenes/labels/test` to the matching directories in `~/roadsense/eval`. From the Pi demo directory run `PYTHONPATH=../bench/runtime OPENBLAS_NUM_THREADS=1 OMP_NUM_THREADS=4 python3 score_signs.py ../eval ../eval/pi320`. Hold the operating confidence at 0.36 and match at IoU 0.50. The AP sweep starts at confidence 0.001 and uses 101-point interpolation from IoU 0.50 through 0.95.
+
+### Test plan
+
+Start the app and leave the camera free. The API and browser checks briefly use the Pi webcam. Unit tests use controlled arrays and mocked failure cases.
 
 ```powershell
 & $py -B -m pytest tests -q -p no:cacheprovider
@@ -112,27 +150,25 @@ Run unit checks from the project root. For the API and browser suites, leave the
 & $py -B tools/verify_ui.py
 ```
 
-| Test | Input and expected behavior | Evidence |
-| --- | --- | --- |
-| Unit | Verify class order, RGB, padding, masks, threshold counts, track expiry and frame parsing. | [Unit test log](output/unit-tests.txt) |
-| Functional | Upload a valid JPEG, select a video timestamp, view matched source and overlay. | [Frame inspection](output/Inspect.png) |
-| Integration | Check the API, active checkpoint, camera release, live Pi stream and browser controls. | [Browser checks](output/ui-checks.json) |
-| System | Launch the app, send a clip and USB frame to the Pi, verify that the Pi reports the same model as the laptop. | [Deployment](output/deployment.json) and [Pi screen](output/Pi-inference.png) |
-| Error handling | Reject invalid inputs and stale sessions. Simulate camera unavailability, release it and retry. | [Tests](tests/test_pipeline.py) and [API checks](output/checks.json) |
-| Regression | Compare both exported shapes to PyTorch, require finite outputs and relative mean error at most 0.03 on sampled logits. Compare repeated overlay digests. | [Export checks](output/deployment.json) |
-| Performance | Record inference times and warm client rates, distinguish inference, request and encoded playback times. | [Frame log](output/frames.csv) and [Pi timing](output/pi-replay.json) |
-| Bounded load | Send 16 requests with concurrency four. Verify every response, continue streaming and close the session. | [Checks](output/checks.json) |
+| Test | Expected behavior |
+| --- | --- |
+| Unit | Decode the right class, preserve RGB and padding, select one forward vehicle, expire old tracks. |
+| Functional | Five separate road photos return the expected named signs with bounded scores. A JPEG upload yields an overlay. |
+| System | Start the paired services and run USB and video on the Pi. Verify camera release. |
+| Integration | Exercise Streamlit, FastAPI, SSH, NCNN and model identity. |
+| Error handling | Reject malformed or oversized images, invalid times, stale sessions and a busy camera. |
+| Regression | Compare exported samples and repeated overlay digests. |
+| Performance | Log processing time, request latency, frame sequence and warm FPS for each mode. |
+| Bounded load | Complete 16 requests at concurrency four and continue to process frames. |
 
-[Training history](output/training/history.json), [data split](output/training/split.json), [pixel measurements](output/test_pixels.csv), [confusion counts](output/test_pixels.json), [component counts](output/object_results.json) and [track log](output/detections.csv) are raw records. Pixel evaluation uses flip averaging, ignores ID 255 and resizes misaligned masks. Component counts omit mismatched pairs and use a single forward pass. These are segmentation measures. Detection mAP requires a separate detection evaluation. Students must perform all interpretation independently.
+### Packaging and course records
 
-### Packaging and project records
+The Dockerfile packages CPU inference, API, dashboard and media for x86-64 Linux. Stop the local dashboard first. Use `docker compose config --quiet`, `docker compose up --build` and `docker compose down`. SSH credentials stay on the paired installation. The image built locally. With Docker Desktop running, use `docker compose --project-name roadsense build` and `python tools/verify_container.py` to reproduce the [offline CPU test](output/container-check.json). The test creates a temporary container with no external network, checks both services, runs each example and removes the test container. The physical USB and second-screen checks use the paired Windows installation. The repository and training are local. No GitHub publication, cloud deployment, external code review or completed team reflection is claimed.
 
-The Dockerfile packages a CPU dashboard, model, local API and recordings for an x86-64 Linux container. Stop the Windows dashboard before using the same port. Run `docker compose config --quiet`, `docker compose up --build` and then `docker compose down`. The image excludes SSH keys. Camera and native Pi sessions use the paired laptop installation. The Docker daemon was unavailable during setup, so the image build and container launch are unverified.
+### Sources and attribution
 
-Git tracks source, tests, the unchanged notebook and configuration. Checkpoint, video, logs, private keys and personal materials stay outside source control. The release is local. No cloud service or GitHub publication is configured. Keep human contribution records, code reviews and the team's AI Assistance Reflection with the course submission. The private prompt log is in `AI_ASSISTANCE.md` on the project laptop. The physical screen test, team analysis and any instructor-required external deployment remain separate.
-
-### Sources
-
-- [Original training and video notebook](CaseStudy2_Traffic_Signs_Signals.ipynb) supplied by the team.
-- [BDD100K semantic segmentation archive](https://huggingface.co/datasets/dronefreak/BDD100K-Semantic-Segmentation/tree/233ec2560094bc5fa8f3b52c05becee98a1cbbd0/legacy). The training archive stays outside the release.
-- [Dash Cam Footage in City Driving by German Korb on Pexels](https://www.pexels.com/video/dash-cam-footage-in-city-driving-4644521/). The demo uses a silent, resized copy for repeatable playback.
+- The team's proposal, course brief and [original notebook](CaseStudy2_Traffic_Signs_Signals.ipynb).
+- [Mapillary Traffic Sign Dataset images](https://huggingface.co/datasets/ThankGod/mapillary_traffic_sign_dataset) and [original annotation mirror](https://huggingface.co/datasets/NgTMDuc/cl_dataset/tree/main/MTSD/annotations). The demo uses five cropped and resized photographs for educational use. [Source identifiers](data/examples/sources.json) and [dataset notice](https://huggingface.co/datasets/NgTMDuc/cl_dataset/blob/main/MTSD/annotations/LICENSE.txt).
+- S. Houben et al. (2013), [German Traffic Sign Detection Benchmark](https://sid.erda.dk/public/archives/ff17dc924eba88d5d01a807357d6614c/published-archive.html). The full-scene overlays preserve the original image extents.
+- [GTSRB](https://benchmark.ini.rub.de/gtsrb_dataset.html), [GTSRB mirror](https://huggingface.co/datasets/bazyl/GTSRB), [LISA-C](https://www.kaggle.com/datasets/mmontiel/lisac-traffic-sign-classification-dataset) and [BDD100K](https://huggingface.co/datasets/dronefreak/BDD100K-Semantic-Segmentation).
+- [Ultralytics release weights](https://github.com/ultralytics/assets/releases/tag/v8.3.0). [Daytime driving video by German Korb on Pexels](https://www.pexels.com/video/dash-cam-footage-in-city-driving-4644521/).

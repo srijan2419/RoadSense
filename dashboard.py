@@ -59,26 +59,28 @@ def stop():
             pass
 
 
+LABELS = ["STOP", "YIELD", "SPEED LIMIT", "NO ENTRY", "PEDESTRIAN CROSSING"]
+
+
 def legend():
-    entries = [
-        ("#ffc53f", "Traffic sign"),
-        ("#4cf0b6", "Traffic light"),
-        ("#81c6ff", "Vehicle"),
-        ("#fb7ab2", "Person / rider"),
-        ("#447cf8", "Road"),
-    ]
-    st.markdown(
-        '<div class="keys">'
-        + "".join(f'<span><i style="background:{c}"></i>{label}</span>' for c, label in entries)
-        + "</div>",
-        unsafe_allow_html=True,
+    st.caption(
+        "Five sign classes and one forward vehicle. Speed limits are grouped regardless of the number."
     )
 
 
+def readout(r):
+    names = [a for a in r["regions"] if a["kind"] < 5 or a["lead"]]
+    line = "   ·   ".join(
+        ("LEAD VEHICLE" if a["lead"] else a["name"]) + f"  {a['confidence']:.0%}" for a in names
+    )
+    st.subheader(line or "No target confirmed")
+
+
 def compare(r):
+    readout(r)
     a, b = st.columns(2)
     a.image(base64.b64decode(r["original"]), caption="Source", width="stretch")
-    b.image(base64.b64decode(r["overlay"]), caption="Segmentation", width="stretch")
+    b.image(base64.b64decode(r["overlay"]), caption="Model prediction", width="stretch")
     legend()
     device = {"cuda": "Laptop GPU", "cpu": "Laptop CPU"}.get(r["device"], r["device"])
     st.caption(f"{device}  ·  {r['inference_ms']:,.1f} ms inference  ·  Checkpoint {r['model'][:12]}")
@@ -97,20 +99,20 @@ st.markdown(
 <span class="status">● &nbsp;{backend} ready &nbsp; / &nbsp; {html.escape(health["model"][:12])}</span></div>""",
     unsafe_allow_html=True,
 )
-pages = ["A   Drive video", "B   Live camera", "Pi inference", "Image upload"]
+pages = ["A   Drive video", "B   Live camera", "Pi inference", "Image upload", "Five signs"]
 page = st.segmented_control(
     "Source",
-    pages,
-    default=pages[0],
+    [pages[4], *pages[:4]],
+    default=pages[4],
     selection_mode="single",
     label_visibility="collapsed",
     on_change=stop,
     key="nav",
 )
-page = page or pages[0]
+page = page or pages[4]
 
 
-@st.fragment(run_every=0.65 if st.session_state.get("on_pi", False) else 0.09)
+@st.fragment(run_every=0.14 if st.session_state.get("on_pi", False) else 0.09)
 def live():
     if "camera" not in st.session_state:
         return
@@ -125,12 +127,15 @@ def live():
         display.image(r.content, width="stretch")
         pi = st.session_state.on_pi
         source = "Video from Pi" if st.session_state.from_clip else "Pi webcam"
-        lab = ("Sign pixels", "Light pixels") if pi else ("Sign tracks", "Light tracks")
+        lab = ("Signs", "Lead vehicle")
+        names = json.loads(r.headers["X-Labels"])
+        for label, score in names[:4]:
+            stats.markdown(f"**{label}**  {score:.0%}")
         for key, val in zip(
             (*lab, "Inference", "Display rate"),
             (
                 r.headers["X-Signs"],
-                r.headers["X-Lights"],
+                "Yes" if r.headers["X-Lead"] == "1" else "No",
                 r.headers["X-Milliseconds"] + " ms",
                 f"{rate:.1f} fps",
             ),
@@ -146,7 +151,35 @@ def live():
 
 
 try:
-    if page == pages[0]:
+    if page == pages[4]:
+        st.subheader("Traffic sign recognition")
+        st.caption(
+            "Choose a road photo to run a fresh prediction. Use the Pi to demonstrate inference on the assigned hardware."
+        )
+        c1, c2 = st.columns([2.7, 1])
+        index = c1.radio(
+            "Road photo", list(range(1, 6)), format_func=lambda n: f"Scene {n}", horizontal=True
+        )
+        device = c2.radio(
+            "Run on", [backend, "Pi 3 CPU"] if health["ssh_config"] else [backend], horizontal=True
+        )
+        if device == "Pi 3 CPU":
+            with st.spinner("Processing the selected frame on Raspberry Pi..."):
+                result = post(
+                    "/edge", dict(camera=False, second=(index - 1) * 6 + 2, width=416, signs=True)
+                ).json()
+        else:
+            result = post("/example", dict(index=index)).json()
+        compare(result)
+        st.caption(
+            "Cropped Mapillary Traffic Sign Dataset photographs. The image selector sends no class labels to the detector."
+        )
+        l, r = st.columns(2)
+        l.link_button("Play clean photos for the webcam", API + "/screen", width="stretch")
+        if (OUT / "RoadSense-Pi.mp4").exists():
+            with st.expander("Watch all five on the Pi"):
+                st.video(str(OUT / "RoadSense-Pi.mp4"))
+    elif page == pages[0]:
         mode = st.radio(
             "Playback",
             ["Comparison replay", "Inspect a frame", "Clean source"],
@@ -178,14 +211,15 @@ try:
                 st.video(str(ROOT / "data/drive.mp4"))
         elif mode == "Inspect a frame":
             t = st.slider("Video time (seconds)", 0.0, 62.5, 14.0, 0.1)
-            r = post("/clip", {"second": t}).json()
+            detail = st.checkbox("Scan overlapping tiles for small signs", value=True)
+            r = post("/clip", {"second": t, "detail": detail}).json()
             compare(r)
             with st.expander("Regions in this frame"):
                 st.dataframe(
                     [
                         {
-                            "Class": "Traffic sign" if x["kind"] == 7 else "Traffic light",
-                            "Mean pixel probability": round(x["confidence"], 3),
+                            "Class": x["name"],
+                            "Confidence": round(x["confidence"], 3),
                             "Box (x, y, w, h)": str(x["box"]),
                         }
                         for x in r["regions"]
@@ -220,29 +254,33 @@ try:
                     )
                     == "Pi 3 CPU"
                 )
-                resolution = 160
+                resolution = 256
                 if pi:
                     resolution = st.radio(
                         "Network input",
-                        [160, 320],
-                        format_func=lambda w: "320 × 192" if w == 320 else "160 × 96",
+                        [256, 320, 416],
+                        format_func=lambda w: {256: "256 × 160", 320: "320 × 192", 416: "416 × 256"}[w],
                         horizontal=True,
                     )
                     st.caption(
                         "The Pi processes the newest available frame. The larger size updates more slowly."
                     )
+                signs = False
                 if clip:
-                    st.info(
-                        "The Pi plays the saved drive video directly. This mode does not use the webcam."
+                    signs = (
+                        st.radio("Replay", ["Five sign photos", "Daytime drive"], horizontal=True)
+                        == "Five sign photos"
                     )
+                    st.caption("The Pi reads these frames from disk. The USB camera stays closed.")
                 else:
                     st.write(
-                        "Aim the EMEET webcam at the clean drive video on another display. Fill the view and avoid reflections."
+                        "Aim the EMEET webcam at the five sign photos on another display. Fill the view and avoid reflections."
                     )
                     st.link_button("Open clean video for a second screen", API + "/screen")
+                    st.link_button("Open daytime drive", API + "/screen?signs=false")
                 if st.button("Start replay" if clip else "Start camera", type="primary"):
                     st.session_state.camera = post(
-                        "/live/open", {"clip": clip, "on_pi": pi, "width": resolution}
+                        "/live/open", {"clip": clip, "on_pi": pi, "width": resolution, "signs": signs}
                     ).json()["token"]
                     st.session_state.n = 0
                     st.session_state.on_pi = pi
@@ -263,7 +301,7 @@ try:
     elif page == pages[2]:
         st.subheader("Run on Raspberry Pi")
         st.caption(
-            "The Pi 3 CPU runs the exported model and returns the mask and overlay. The laptop displays the result."
+            "The Pi runs YOLOv8n locally and returns named detections. The laptop displays the result."
         )
         if (OUT / "RoadSense-Pi.mp4").exists() and (OUT / "pi-replay.json").exists():
             proof = json.loads((OUT / "pi-replay.json").read_text())
@@ -271,7 +309,7 @@ try:
                 with st.expander("Watch the recorded Pi run"):
                     st.video(str(OUT / "RoadSense-Pi.mp4"))
                     st.caption(
-                        "Daytime video replayed on the Pi at 160 × 96. Each image holds until the next prediction arrives. Footage by German Korb on Pexels."
+                        "Five road photos played on the Pi at 320 × 192. The recording preserves the actual interval between predictions."
                     )
         if not health["ssh_config"]:
             st.info("Pi inference requires the paired laptop.")
@@ -280,24 +318,25 @@ try:
             cam = source.radio("Source", ["Drive video", "USB webcam"], horizontal=True) == "USB webcam"
             w = size.radio(
                 "Input resolution",
-                [320, 160],
-                format_func=lambda w: "320 × 192" if w == 320 else "160 × 96",
+                [320, 416, 256],
+                format_func=lambda w: {256: "256 × 160", 320: "320 × 192", 416: "416 × 256"}[w],
                 horizontal=True,
             )
             sec = 14.0 if cam else st.slider("Video time (seconds)", 0.0, 62.5, 14.0, 0.1, key="pi_sec")
             if st.button("Run on Pi", type="primary"):
-                with st.spinner("Running DeepLabV3+ on the Pi CPU..."):
+                with st.spinner("Running YOLOv8n on the Pi CPU..."):
                     compare(post("/edge", {"camera": cam, "second": sec, "width": w}).json())
     else:
         st.subheader("Try a road scene")
+        detail = st.checkbox("Scan overlapping tiles for small signs", value=True, key="upload-detail")
         f = st.file_uploader("JPEG or PNG, up to 8 MiB", type=["jpg", "jpeg", "png"])
         if f:
-            compare(post("/predict", data=f.getvalue()).json())
+            compare(post("/predict", params={"detail": detail}, data=f.getvalue()).json())
         else:
             legend()
     st.divider()
     st.caption(
-        "DeepLabV3+  /  ResNet-34  ·  Sign and light labels mark regions. Track numbers identify the same region across frames. Classroom demonstration only."
+        "YOLOv8n detects signs on both devices. The laptop also runs the notebook’s DeepLabV3+ vehicle segmentation. Classroom demonstration only."
     )
 except (RuntimeError, requests.RequestException) as exc:
     st.error(str(exc))

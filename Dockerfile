@@ -7,9 +7,12 @@ RUN python -m pip install --no-cache-dir --index-url https://download.pytorch.or
     && python -m pip install --no-cache-dir -r requirements.txt
 RUN useradd -m road
 COPY .streamlit/ .streamlit/
-COPY api.py camera.py dashboard.py launch.py vision.py render.py scene_meta.json ./
-COPY data/drive.mp4 data/
+COPY api.py camera.py dashboard.py launch.py vision.py render.py perception.py scene_meta.json ./
+COPY pi/roadsigns.py pi/
+COPY data/drive.mp4 data/signs.mp4 data/
+COPY data/examples/ data/examples/
 COPY models/scene_deeplabv3plus.pt models/
+COPY models/detector/roadsigns.ts models/detector/
 COPY output/RoadSense-drive.mp4 output/replay.json output/frames.csv output/detections.csv output/
 COPY output/RoadSense-Pi.mp4 output/pi-replay.json output/
 USER road

@@ -109,14 +109,18 @@ if args.prepare:
     )
     send([build / "sample.mp4"], "demo")
 files = ["scene.param", "scene.bin", "edge.json", "ref160.npz", "ref320.npz"]
-send([*(build / n for n in files), root / "pi" / "edge.py"], "staging")
+send([*(build / n for n in files), root / "pi" / "scene_backend.py"], "staging")
 prefix = "export PYTHONPATH=../bench/runtime OPENBLAS_NUM_THREADS=1 OMP_NUM_THREADS=4 && "
-check = json.loads(remote("cd ~/roadsense/staging && " + prefix + "python3 edge.py --verify", True))
+check = json.loads(
+    remote("cd ~/roadsense/staging && " + prefix + "python3 scene_backend.py --verify", True)
+)
 assert len(check) == 2 and all(v["finite"] for v in check)
 remote(
-    "cd ~/roadsense/staging && cp scene.param scene.bin edge.json ref160.npz ref320.npz edge.py ../demo/"
+    "cd ~/roadsense/staging && cp scene.param scene.bin edge.json ref160.npz ref320.npz scene_backend.py ../demo/"
 )
-result = json.loads(remote("cd ~/roadsense/demo && " + prefix + "python3 edge.py --second 17", True))
+result = json.loads(
+    remote("cd ~/roadsense/demo && " + prefix + "python3 scene_backend.py --second 17", True)
+)
 with model.open("rb") as f:
     assert result["model"] == file_digest(f, "sha256").hexdigest()
 subprocess.run(

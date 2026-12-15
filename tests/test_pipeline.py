@@ -9,6 +9,34 @@ from camera import jpegs
 from vision import fit, objects, Tracker, Region, overlap, paint, META
 
 
+def test_named_signs_and_lead_selection():
+    from pi.roadsigns import CLASSES, choose_lead, Detection, Tracks
+
+    assert CLASSES == ("STOP", "YIELD", "SPEED LIMIT", "NO ENTRY", "PEDESTRIAN CROSSING", "VEHICLE")
+    vehicles = [
+        Detection(5, (10, 190, 170, 135), 0.9),
+        Detection(5, (261, 150, 88, 70), 0.82),
+        Detection(5, (244, 200, 144, 112), 0.86),
+    ]
+    choose_lead(vehicles, (640, 360))
+    assert [v.lead for v in vehicles] == [False, False, True]
+    t = Tracks()
+    assert not t.update([Detection(0, (6, 6, 22, 22), 0.55)])
+    assert t.update([Detection(0, (8, 6, 22, 22), 0.59)])[0].track == 1
+    assert t.update([Detection(1, (8, 6, 22, 22), 0.90)])[0].track == 2
+    assert not t.update([])
+
+
+def test_no_detection_on_empty_logits_and_class_assignment():
+    from pi.roadsigns import decode
+
+    heads = [np.full((70, h, w), -12, dtype=np.float32) for h, w in [(20, 32), (10, 16), (5, 8)]]
+    assert decode(heads, (256, 160), (0, 0, 1)) == []
+    heads[0][67, 10, 16] = 6
+    r = decode(heads, (256, 160), (0, 0, 1))
+    assert len(r) == 1 and r[0].name == "NO ENTRY" and r[0].confidence > 0.9
+
+
 def test_notebook_label_contract():
     assert META["names"][6:8] == ["traffic light", "traffic sign"]
     assert META["classes"] == len(META["names"]) == 19

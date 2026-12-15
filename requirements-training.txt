@@ -6,3 +6,5 @@ pnnx==20261020
 pytest==8.2.1
 httpx==0.28.1
 playwright==1.49.1
+ultralytics==8.3.135
+pyarrow==21.0.0

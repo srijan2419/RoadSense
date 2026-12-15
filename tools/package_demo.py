@@ -26,7 +26,7 @@ def info(path):
     return json.loads(path.read_text())
 
 
-def check_video(path, frames):
+def check_video(path, frames, rate="15/1"):
     raw = subprocess.check_output(
         [
             "ffprobe",
@@ -44,7 +44,7 @@ def check_video(path, frames):
     )
     video = json.loads(raw)["streams"][0]
     assert int(video["nb_read_frames"]) == frames and video["codec_name"] == "h264"
-    assert video["r_frame_rate"] == "15/1"
+    assert video["r_frame_rate"] == rate
     print(path.name, video["width"], video["height"], frames, flush=True)
 
 
@@ -73,15 +73,68 @@ objects = info(out / "object_results.json")
 assert pixel["count"] == 500 and objects["count"] + len(objects["excluded"]) == 500
 assert pixel["split_sha256"] == sha(args.run / "split.json")
 assert {
-    a["model_sha256"],
-    b["model_sha256"],
+    a["scene_sha256"],
+    checks["health"]["scene"],
     deployment["export"]["checkpoint"],
-    ui["model"],
     deployment["probe"]["model"],
-    checks["health"]["model"],
     pixel["model_sha256"],
     objects["model_sha256"],
 } == {fingerprint}
+detector = root / "models/detector"
+deploy = info(out / "detector_deploy.json")
+meta = info(detector / "detector.json")
+identity = sha(detector / "roadsigns.ts")
+assert {
+    a["model_sha256"],
+    b["model_sha256"],
+    ui["model"],
+    checks["health"]["model"],
+    deploy["model"],
+    meta["model"],
+} == {identity}
+assert len(deploy["checks"]) == 4 and all(max(c["relative_mean_error"]) < 0.01 for c in deploy["checks"])
+assert meta["checkpoint"] == sha(detector / "roadsense-yolov8n.pt")
+comparison = sha(detector / "comparison-yolo11n.pt")
+for suffix in ("param", "bin"):
+    assert sha(detector / ("detector." + suffix)) == meta[suffix]
+labels = ["STOP", "YIELD", "SPEED LIMIT", "NO ENTRY", "PEDESTRIAN CROSSING"]
+assert meta["names"] == labels + ["VEHICLE"] and ui["five_sign_names"] and ui["pi_sign"]
+photos = info(root / "data/examples/sources.json")
+assert [p["target"] for p in photos] == labels
+for j, p in enumerate(photos, 1):
+    assert p["file"] == f"scene-{j}.jpg" and sha(root / "data/examples" / p["file"]) == p["sha256"]
+for device in ("pi", "laptop"):
+    results = checks["photos_" + device]
+    assert [item["expected"] for item in results] == labels
+    for item in results:
+        assert any(
+            r["name"] == item["expected"] and 0.36 <= r["confidence"] <= 1 for r in item["regions"]
+        )
+for i, label in enumerate(labels):
+    assert any(
+        any(r["name"] == label for r in u["regions"])
+        for u in b["updates"]
+        if 60 * i + 5 <= u["n"] <= 60 * i + 55
+    )
+eval_files = []
+for k in ("pi320", "v8_960", "v11_960", "v8_tiles", "gtsdb416", "gtsdb640", "gtsdb_tiles"):
+    d = out / "sign_tests" / k
+    conf = info(d / "settings.json")
+    assert conf["images"] == len(info(d / "raw.json")) == (900 if k.startswith("gtsdb") else 313)
+    if k.startswith("gtsdb"):
+        assert conf["model"] == identity
+    else:
+        assert conf["weights"] == (comparison if k == "v11_960" else meta["checkpoint"])
+    with (d / "detection.csv").open(newline="") as table:
+        assert [item["class"] for item in csv.DictReader(table)] == labels + ["macro"]
+    eval_files.extend(
+        d / name
+        for name in ("detection.csv", "confusion.csv", "subsets.csv", "raw.json", "settings.json")
+    )
+for n in ("rs8", "rs11"):
+    with (out / "sign_training" / (n + ".csv")).open() as table:
+        assert len(list(csv.DictReader(table))) == 18
+check_video(root / "data/signs.mp4", 300, "10/1")
 assert info(args.build / "edge.json") == deployment["export"]
 for suffix in ("param", "bin"):
     assert sha(args.build / ("scene." + suffix)) == deployment["export"][suffix]
@@ -117,11 +170,29 @@ source_list = [
     "launch.py",
     "render.py",
     "vision.py",
+    "perception.py",
     "pi/edge.py",
+    "pi/roadsigns.py",
+    "pi/score_signs.py",
+    "pi/check_signs.py",
+    "pi/scene_backend.py",
+    "data/signs.mp4",
+    "data/examples/sources.json",
+    *[f"data/examples/scene-{j}.jpg" for j in range(1, 6)],
     "tests/test_pipeline.py",
     *[
         f"tools/{name}.py"
         for name in (
+            "demo_photos",
+            "export_signs",
+            "fetch_signs",
+            "install_signs",
+            "map_signs",
+            "sign_data",
+            "train_signs",
+            "gtsdb",
+            "pi_examples",
+            "verify_container",
             "connect_pi",
             "deploy_pi",
             "export_pi",
@@ -184,6 +255,55 @@ files.extend(
         *[f"frame-{i:04d}.jpg" for i in (12, 180, 345, 735, 825)],
     ]
 )
+files.extend(eval_files)
+files.extend(
+    detector / n
+    for n in (
+        "comparison-yolo11n.pt",
+        "detector.bin",
+        "detector.json",
+        "detector.param",
+        "roadsense-yolov8n.pt",
+        "roadsigns.ts",
+        *[f"probe{j}.npz" for j in (256, 320, 416, 512)],
+    )
+)
+files.extend(
+    out / "sign_training" / n
+    for n in ("records.json", "mapping.json", "rs11.csv", "rs11.yaml", "rs8.csv", "rs8.yaml")
+)
+files.extend(
+    out / n
+    for n in (
+        "RoadSense-report.docx",
+        "RoadSense-presentation.pptx",
+        "detector_deploy.json",
+        "Five-signs.png",
+        "Five-signs-Pi.png",
+        *[f"Pi-sign-{i}.jpg" for i in range(1, 6)],
+    )
+)
+assert len(files) == len(set(files))
+assert all(p.is_file() and p.resolve().is_relative_to(root) for p in files)
+container = info(out / "container-check.json")
+assert container["status"] == "running healthy" and container["api"]["model"] == identity
+assert len(container["examples"]) == 5 and all(
+    n in found for n, found in zip(labels, container["examples"])
+)
+examples = info(out / "full_scenes/pi_examples.json")
+assert len(examples) == 5
+for i, item in enumerate(examples):
+    assert item["model"] == identity and any(k == i for k, box in item["truth"])
+    assert any(r["name"] == labels[i] for r in item["regions"])
+files.extend(
+    [
+        out / "full_scenes/pi_examples.json",
+        out / "container-check.json",
+        out / "RoadSense-report.pdf",
+        *[out / f"full_scenes/frame{i}.jpg" for i in range(1, 6)],
+    ]
+)
+assert len(files) == len(set(files))
 manifest = out / "SHA256SUMS.txt"
 manifest.write_text(
     "".join(f"{sha(path)}  {path.relative_to(root).as_posix()}\n" for path in files), encoding="ascii"

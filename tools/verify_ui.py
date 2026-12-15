@@ -52,6 +52,26 @@ with sync_playwright() as pw:
             "body"
         ).inner_text()[-350:]
 
+    wait("STOP")
+    clean()
+    page.screenshot(path=str(p / "Five-signs.png"))
+    for index, label in enumerate(
+        ["STOP", "YIELD", "SPEED LIMIT", "NO ENTRY", "PEDESTRIAN CROSSING"], 1
+    ):
+        click(f"Scene {index}")
+        wait(label)
+        clean()
+    check("five_sign_names", True)
+    click("Pi 3 CPU")
+    wait("Pi 3 CPU  ·")
+    wait("PEDESTRIAN CROSSING")
+    page.wait_for_timeout(500)
+    clean()
+    check("pi_sign", True)
+    page.screenshot(path=str(p / "Five-signs-Pi.png"))
+    click("A Drive video")
+    wait("Comparison replay")
+    page.wait_for_timeout(700)
     video = page.locator("video").first
     video.evaluate("(e)=>e.currentTime=11.8")
     video.evaluate("(e)=>e.play()")
@@ -75,7 +95,7 @@ with sync_playwright() as pw:
     page.wait_for_timeout(600)
     page.locator("video").first.evaluate("(e)=>e.play()")
     page.wait_for_timeout(1000)
-    check("pi_recording", page.locator("video").first.evaluate("(e)=>e.currentTime>0 && e.duration>55"))
+    check("pi_recording", page.locator("video").first.evaluate("(e)=>e.currentTime>0 && e.duration>27"))
     page.locator("video").first.evaluate("(e)=>e.pause()")
     click("Watch the recorded Pi run")
     click("Run on Pi")
@@ -127,13 +147,13 @@ with sync_playwright() as pw:
     page.locator("input[type=file]").first.set_input_files(
         {"name": "drive.jpg", "mimeType": "image/jpeg", "buffer": cv2.imencode(".jpg", img)[1].tobytes()}
     )
-    wait("Segmentation")
+    wait("Model prediction")
     page.wait_for_timeout(400)
     clean()
     check("image_upload", True)
     page.set_viewport_size({"width": 390, "height": 844})
-    click("A Drive video")
-    page.wait_for_timeout(950)
+    click("Five signs")
+    page.wait_for_timeout(1200)
     clean()
     check("mobile_width", page.evaluate("document.documentElement.scrollWidth<=window.innerWidth"))
     page.screenshot(path=str(p / "Mobile.png"))

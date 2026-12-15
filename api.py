@@ -2,7 +2,6 @@
 
 import base64
 from contextlib import asynccontextmanager
-from dataclasses import asdict
 import io
 import os
 from pathlib import Path
@@ -18,7 +17,11 @@ from PIL import Image, ImageOps
 from starlette.concurrency import run_in_threadpool
 
 from camera import Camera, pi_frame, CONFIG
-from vision import ROOT, Segmenter, process, Tracker
+from vision import ROOT, process
+from perception import RoadModel
+from pi.roadsigns import Tracks
+import csv, time, json
+from datetime import datetime, timezone
 
 CHECKPOINT = Path(os.getenv("ROADSENSE_MODEL", ROOT / "models" / "scene_deeplabv3plus.pt"))
 VIDEO = ROOT / "data" / "drive.mp4"
@@ -34,7 +37,7 @@ def release():
 
 @asynccontextmanager
 async def lifespan(app):
-    app.state.net = Segmenter(CHECKPOINT)
+    app.state.net = RoadModel(CHECKPOINT)
     yield
     with lock:
         release()
@@ -61,16 +64,16 @@ def jpeg(rgb):
     ].tobytes()
 
 
-def snapshot(rgb):
+def snapshot(rgb, detail=False):
     net = app.state.net
-    drawn, regions, ms = process(net, rgb)
+    drawn, regions, ms = net.run(rgb, detail=detail) if hasattr(net, "run") else process(net, rgb)
     return dict(
         model=net.sha,
         device=net.device,
         inference_ms=round(ms, 1),
         original=base64.b64encode(jpeg(rgb)).decode(),
         overlay=base64.b64encode(jpeg(drawn)).decode(),
-        regions=[asdict(r) for r in regions],
+        regions=[r.public() for r in regions],
     )
 
 
@@ -79,6 +82,7 @@ def health():
     net = app.state.net
     return dict(
         ready=True,
+        scene=net.scene.sha,
         device=net.device,
         model=net.sha,
         ssh_config=CONFIG.is_file(),
@@ -87,14 +91,16 @@ def health():
 
 
 @app.get("/source")
-def source():
+def source(signs: bool = False):
+    if signs:
+        return FileResponse(ROOT / "data/signs.mp4", media_type="video/mp4")
     if not VIDEO.exists():
         raise HTTPException(404, "Missing drive video")
     return FileResponse(VIDEO, media_type="video/mp4")
 
 
 @app.get("/screen", response_class=HTMLResponse)
-def screen():
+def screen(signs: bool = True):
     """A clean, looping source that stays open when the dashboard switches to the webcam."""
     return """<!doctype html><html lang="en"><meta charset="utf-8">
     <meta name="viewport" content="width=device-width,initial-scale=1">
@@ -110,11 +116,16 @@ def screen():
     document.querySelector("button").onclick=async()=>{
       await v.requestFullscreen();
       await v.play();
-    };</script></html>"""
+    };</script></html>""".replace(
+        'src="/source"', 'src="/source?signs=true"' if signs else 'src="/source"'
+    ).replace(
+        "Unannotated drive by German Korb on Pexels",
+        "Mapillary sign test photos" if signs else "Unannotated drive by German Korb on Pexels",
+    )
 
 
 @app.post("/predict")
-async def predict(req: Request):
+async def predict(req: Request, detail: bool = False):
     buf = bytearray()
     async for block in req.stream():
         if len(buf) + len(block) > 8 * 1024 * 1024:
@@ -129,11 +140,19 @@ async def predict(req: Request):
             rgb = np.array(f.convert("RGB"))
     except (OSError, ValueError, Image.DecompressionBombError):
         raise HTTPException(422, "Provide a valid JPEG or PNG with supported dimensions.")
-    return await run_in_threadpool(snapshot, rgb)
+    return await run_in_threadpool(snapshot, rgb, detail)
+
+
+@app.post("/example")
+def example(index: int):
+    if not 1 <= index <= 5:
+        raise HTTPException(422, "Select one of five road photos")
+    with Image.open(ROOT / f"data/examples/scene-{index}.jpg") as im:
+        return snapshot(np.array(im.convert("RGB")))
 
 
 @app.post("/clip")
-def clip(second: float = 14):
+def clip(second: float = 14, detail: bool = False):
     if not 0 <= second <= 62.5:
         raise HTTPException(422, "Choose a time from 0 to 62.5 seconds")
     cap = cv2.VideoCapture(str(VIDEO))
@@ -142,20 +161,20 @@ def clip(second: float = 14):
         ok, bgr = cap.read()
         if not ok:
             raise HTTPException(503, "Source video unavailable")
-        return snapshot(cv2.cvtColor(bgr, cv2.COLOR_BGR2RGB))
+        return snapshot(cv2.cvtColor(bgr, cv2.COLOR_BGR2RGB), detail=detail)
     finally:
         cap.release()
 
 
 @app.post("/edge")
-def edge(camera: bool = False, second: float = 14, width: int = 320):
-    if width not in (160, 320) or not 0 <= second <= 62.5:
+def edge(camera: bool = False, second: float = 14, width: int = 320, signs: bool = False):
+    if width not in (256, 320, 416, 512) or not 0 <= second <= 62.5:
         raise HTTPException(422, "Invalid Pi input")
     with lock:
         if camera and session and not session["capture"].done:
             raise HTTPException(409, "Stop the live camera before using it on the Pi.")
         try:
-            result = pi_frame(camera, second, width)
+            result = pi_frame(camera, second, width, signs)
         except (OSError, ValueError, RuntimeError, subprocess.TimeoutExpired):
             raise HTTPException(503, "Pi unavailable. Check SSH, deployed weights and webcam.")
         if result.get("model") != app.state.net.sha:
@@ -164,8 +183,8 @@ def edge(camera: bool = False, second: float = 14, width: int = 320):
 
 
 @app.post("/live/open")
-def open_live(on_pi: bool = False, clip: bool = False, width: int = 160):
-    if width not in (160, 320):
+def open_live(on_pi: bool = False, clip: bool = False, width: int = 256, signs: bool = False):
+    if width not in (256, 320, 416, 512):
         raise HTTPException(422, "Invalid input size")
     with lock:
         if session and not session["capture"].done:
@@ -174,8 +193,12 @@ def open_live(on_pi: bool = False, clip: bool = False, width: int = 160):
         try:
             session.update(
                 token=secrets.token_hex(16),
-                capture=Camera(on_pi, clip, width),
-                tracker=Tracker(),
+                capture=Camera(on_pi, clip, width, signs),
+                tracker=Tracks(),
+                opened=time.monotonic(),
+                count=0,
+                source="webcam" if not clip else "photos" if signs else "drive",
+                started=datetime.now(timezone.utc).strftime("%Y%m%d_%H%M%S_%f"),
                 last=0,
             )
         except OSError:
@@ -206,24 +229,68 @@ def next_frame(token: str):
             if rgb["model"] != app.state.net.sha:
                 release()
                 raise HTTPException(409, "Pi checkpoint mismatch")
-            return Response(
-                base64.b64decode(rgb["jpeg"]),
-                media_type="image/jpeg",
-                headers={
-                    "X-Milliseconds": str(rgb["ms"]),
-                    "X-Sequence": str(rgb["n"]),
-                    "X-Signs": str(rgb["sign_px"]),
-                    "X-Lights": str(rgb["light_px"]),
-                },
-            )
-        drawn, regions, ms = process(app.state.net, rgb, session["tracker"], size=(960, 544))
+            encoded = base64.b64decode(rgb["jpeg"])
+            rows = rgb["regions"]
+            seq, ms = rgb["n"], rgb["ms"]
+        else:
+            drawn, detections, ms = app.state.net.run(rgb, session["tracker"], live=True)
+            rows = [r.public() for r in detections]
+            encoded = jpeg(drawn)
+        if not session["count"]:
+            session["first"] = time.monotonic()
+        rate = session["count"] / max(0.001, time.monotonic() - session["first"])
+        session["count"] += 1
+        folder = ROOT / "output" / "sessions"
+        folder.mkdir(exist_ok=True, parents=True)
+        with (folder / (session["started"] + ".csv")).open("a", newline="", encoding="utf-8") as f:
+            writer = csv.writer(f)
+            if session["count"] == 1:
+                writer.writerow(
+                    [
+                        "utc",
+                        "source",
+                        "device",
+                        "frame",
+                        "name",
+                        "confidence",
+                        "track",
+                        "lead",
+                        "x",
+                        "y",
+                        "w",
+                        "h",
+                        "inference_ms",
+                        "processed_fps",
+                        "detector_sha256",
+                    ]
+                )
+            now = datetime.now(timezone.utc).isoformat()
+            for r in rows or [{}]:
+                writer.writerow(
+                    [
+                        now,
+                        session["source"],
+                        "Pi" if session["capture"].edge else app.state.net.device,
+                        seq,
+                        r.get("name", ""),
+                        r.get("confidence", ""),
+                        r.get("track", ""),
+                        r.get("lead", ""),
+                        *r.get("box", [""] * 4),
+                        round(ms, 2),
+                        round(rate, 2),
+                        app.state.net.sha,
+                    ]
+                )
+        signals = [r for r in rows if r["kind"] < 5 or r["lead"]]
         return Response(
-            jpeg(drawn),
+            encoded,
             media_type="image/jpeg",
             headers={
                 "X-Milliseconds": str(round(ms, 1)),
                 "X-Sequence": str(seq),
-                "X-Signs": str(sum(r.kind == 7 for r in regions)),
-                "X-Lights": str(sum(r.kind == 6 for r in regions)),
+                "X-Signs": str(sum(r["kind"] < 5 for r in signals)),
+                "X-Lead": str(int(any(r["lead"] for r in signals))),
+                "X-Labels": json.dumps([[r["name"], round(r["confidence"], 3)] for r in signals[:12]]),
             },
         )

@@ -7,6 +7,11 @@
 !dashboard.py
 !launch.py
 !vision.py
+!perception.py
+!pi/roadsigns.py
+!data/signs.mp4
+!data/examples/*
+!models/detector/roadsigns.ts
 !render.py
 !scene_meta.json
 !data/

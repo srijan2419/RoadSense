@@ -23,17 +23,17 @@ def decode(raw):
 def main():
     out = ROOT / "output"
     out.mkdir(exist_ok=True)
-    model = digest(ROOT / "models/scene_deeplabv3plus.pt")
+    model = digest(ROOT / "models/detector/roadsigns.ts")
     cmd = (
         "cd ~/roadsense/demo && OPENBLAS_NUM_THREADS=1 OMP_NUM_THREADS=4 "
-        "PYTHONPATH=../bench/runtime timeout 110 python3 edge.py --stream --record --width 160"
+        "PYTHONPATH=../bench/runtime timeout 110 python3 edge.py --stream --record --signs --width 320"
     )
     print("Capturing Pi replay...", flush=True)
     data = subprocess.run([*BASE, cmd], check=True, stdout=subprocess.PIPE, timeout=125).stdout
     rows = [json.loads(line) for line in data.splitlines()]
     assert len(rows) > 1 and all(r["model"] == model for r in rows)
     assert all(a["n"] < b["n"] and a["ready"] < b["ready"] for a, b in zip(rows, rows[1:]))
-    assert rows[-1]["n"] == 188, "Incomplete 3 Hz sample stream"
+    assert rows[-1]["n"] == 300, "Incomplete 10 Hz photo stream"
     start = rows[0]["ready"]
     fps = 15
     for row in rows:
@@ -85,6 +85,11 @@ def main():
             for i in range(count, stop):
                 frame = compose(base, original, overlay, [], i, total, fps, pi_result=row)
                 encoder.stdin.write(memoryview(frame))
+            for n in range(5):
+                if count <= int((3 + n * 6) * fps) < stop:
+                    cv2.imwrite(
+                        str(out / f"Pi-sign-{n + 1}.jpg"), cv2.cvtColor(frame, cv2.COLOR_RGB2BGR)
+                    )
             count = stop
     finally:
         encoder.stdin.close()
@@ -96,9 +101,9 @@ def main():
         model_sha256=model,
         device="Raspberry Pi 3 Model B CPU",
         runtime="NCNN",
-        input_wh=[160, 96],
-        source="sample.mp4",
-        source_sample_hz=3,
+        input_wh=[320, 192],
+        source="signs.mp4",
+        source_sample_hz=10,
         outputs=len(rows),
         updates=rows,
         timing_origin="first completed inference",

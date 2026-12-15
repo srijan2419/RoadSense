@@ -49,9 +49,27 @@ def check(label, data):
 
 state = health()
 assert state["ready"] and not state["camera_active"]
-with (root / "models/scene_deeplabv3plus.pt").open("rb") as f:
+with (root / "models/detector/roadsigns.ts").open("rb") as f:
     assert file_digest(f, "sha256").hexdigest() == state["model"]
 check("health", state)
+expected = ["STOP", "YIELD", "SPEED LIMIT", "NO ENTRY", "PEDESTRIAN CROSSING"]
+for pi in [False, True] if args.pi else [False]:
+    observations = []
+    for i, label in enumerate(expected):
+        d = (
+            call("/edge", params={"signs": True, "second": i * 6 + 2, "width": 416})
+            if pi
+            else call("/example", params={"index": i + 1})
+        ).json()
+        assert d["model"] == state["model"]
+        actual = [r["name"] for r in d["regions"] if r["kind"] < 5]
+        assert label in actual, (i, label, actual)
+        assert all(0 <= r["confidence"] <= 1 for r in d["regions"])
+        assert sum(r["lead"] for r in d["regions"]) <= 1
+        if pi and i == 0:
+            (root / "output/pi-clip.jpg").write_bytes(base64.b64decode(d["overlay"]))
+        observations.append(dict(scene=i + 1, expected=label, regions=d["regions"]))
+    check("photos_pi" if pi else "photos_laptop", observations)
 screen = requests.get(base + "/screen", timeout=5)
 assert screen.status_code == 200 and "autoplay muted loop" in screen.text
 src = requests.get(base + "/source", headers={"Range": "bytes=0-63"}, timeout=5)
@@ -94,12 +112,17 @@ if args.pi:
     for camera in (False, True):
         data = call("/edge", params={"camera": camera, "width": 320, "second": 16}).json()
         assert data["model"] == state["model"]
-        for field in ("mask", "original", "overlay"):
+        for field in ("original", "overlay"):
             assert dimensions(base64.b64decode(data.pop(field))) == (640, 360)
         check("native_" + data["source"], data)
-    for on_pi, clip, count in [(False, True, 26), (True, True, 5), (True, False, 4), (False, False, 40)]:
+    for on_pi, clip, count in [
+        (False, True, 26),
+        (True, True, 30),
+        (True, False, 40),
+        (False, False, 40),
+    ]:
         label = ("pi" if on_pi else "gpu") + ("_replay" if clip else "_webcam")
-        token = call("/live/open", params=dict(on_pi=on_pi, clip=clip, width=160)).json()["token"]
+        token = call("/live/open", params=dict(on_pi=on_pi, clip=clip, width=256)).json()["token"]
         seq = []
         ms = []
         request_ms = []

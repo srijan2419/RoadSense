@@ -30,8 +30,8 @@ LIVE = (
 )
 
 
-def pi_frame(camera, second, width):
-    if width not in (160, 320) or not 0 <= second <= 62.5:
+def pi_frame(camera, second, width, signs=False):
+    if width not in (256, 320, 416, 512) or not 0 <= second <= 62.5:
         raise ValueError("Invalid size or timestamp")
     args = (
         "cd ~/roadsense/demo && OPENBLAS_NUM_THREADS=1 OMP_NUM_THREADS=4 "
@@ -40,6 +40,8 @@ def pi_frame(camera, second, width):
     )
     if camera:
         args += " --camera"
+    elif signs:
+        args += " --signs"
     res = subprocess.run([*BASE, args], stdout=subprocess.PIPE, stderr=subprocess.PIPE, timeout=45)
     if res.returncode:
         raise RuntimeError(
@@ -68,20 +70,20 @@ def jpegs(stream):
 class Camera:
     """Keep the newest frame only. An idle browser releases the camera automatically."""
 
-    def __init__(self, edge=False, clip=False, width=160):
+    def __init__(self, edge=False, clip=False, width=256, signs=False):
         self.edge = edge
-        if width not in (160, 320):
+        if width not in (256, 320, 416, 512):
             raise ValueError("Invalid input dimensions")
         if edge:
             remote = (
                 "cd ~/roadsense/demo && OPENBLAS_NUM_THREADS=1 OMP_NUM_THREADS=4 "
                 f"PYTHONPATH=../bench/runtime timeout 905 python3 edge.py --stream --width {int(width)}"
-                + ("" if clip else " --camera")
+                + (" --signs" if signs and clip else "" if clip else " --camera")
             )
         elif clip:
             remote = (
                 "cd ~/roadsense/demo && timeout 905 ffmpeg -v error -nostdin -re -stream_loop -1 "
-                "-i sample.mp4 -vf fps=10 -threads 2 -q:v 3 -c:v mjpeg -f mjpeg pipe:1"
+                f"-i {'signs.mp4' if signs else 'sample.mp4'} -vf fps=10 -threads 2 -q:v 3 -c:v mjpeg -f mjpeg pipe:1"
             )
         else:
             remote = LIVE
