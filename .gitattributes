@@ -9,3 +9,8 @@ docs/demo-files.sha256 text eol=lf
 *.docx binary
 *.pptx binary
 *.pdf binary
+# Preserve the bytes of the verified demo files on every OS.
+models/** binary
+data/** binary
+output/** -text whitespace=cr-at-eol
+docs/full-demo.sha256 text eol=lf

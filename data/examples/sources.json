@@ -1,0 +1,92 @@
+[
+  {
+    "file": "scene-1.jpg",
+    "source": "Jc76zMW_PIfAiqt1iDpxVA.jpg",
+    "target": "STOP",
+    "source_crop": [
+      272,
+      1209,
+      748,
+      421
+    ],
+    "box": [
+      695,
+      234,
+      172,
+      168
+    ],
+    "sha256": "0aaea304e0186f8c6e859bca2b3bc1da48fa3443cd8d15e8948c860a65b99470"
+  },
+  {
+    "file": "scene-2.jpg",
+    "source": "uY3bz-TXMwYZ2n8a2XEkIg.jpg",
+    "target": "YIELD",
+    "source_crop": [
+      3549,
+      1698,
+      812,
+      457
+    ],
+    "box": [
+      696,
+      238,
+      172,
+      160
+    ],
+    "sha256": "483674b21a2882e6bfed213bd8c79bd04f390da97fd97e36697bee65fa63cda9"
+  },
+  {
+    "file": "scene-3.jpg",
+    "source": "KsX_rq9-FWhYI1-Q_U-mqQ.jpg",
+    "target": "SPEED LIMIT",
+    "source_crop": [
+      1641,
+      800,
+      1623,
+      913
+    ],
+    "box": [
+      699,
+      238,
+      172,
+      158
+    ],
+    "sha256": "6dad80f0fd75b3cddc35038d917b934fa324417acde25c3a6bd113de93dac241"
+  },
+  {
+    "file": "scene-4.jpg",
+    "source": "D3_m7hJi41wivF5w0AzUWw.jpg",
+    "target": "NO ENTRY",
+    "source_crop": [
+      1727,
+      1272,
+      508,
+      286
+    ],
+    "box": [
+      702,
+      231,
+      161,
+      172
+    ],
+    "sha256": "74eea03bfed3359cf98112f036e92e36cc928b2a7c2dc3c9f6cca38d5d1d4212"
+  },
+  {
+    "file": "scene-5.jpg",
+    "source": "VJl9jWATKNtCPLR3J4Pm9Q.jpg",
+    "target": "PEDESTRIAN CROSSING",
+    "source_crop": [
+      0,
+      195,
+      2839,
+      1597
+    ],
+    "box": [
+      362,
+      234,
+      171,
+      167
+    ],
+    "sha256": "63d0492e74d48673932cfa2570cf9c9d5e430f276ee66f949e946d4e8eacf04c"
+  }
+]

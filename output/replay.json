@@ -1,0 +1,15 @@
+{
+  "frames": 940,
+  "source_fps": 15.0,
+  "duration_s": 62.666666666666664,
+  "source_sha256": "d4998d3449769cc02484ac40df1ba45f57aea6fb9e634ecdedabbf3ba35b6af2",
+  "model_sha256": "527be9d40187d7ace17eb4a6affa0361d77250aabd7b7c60d753c0eb2b091c16",
+  "scene_sha256": "d5d0750d540221fc500eab6dfb9b590baf4215515bc121681c99128cd81710f6",
+  "device": "RTX 4090 Laptop GPU",
+  "elapsed_s": 46.25,
+  "warmup_excluded": 1,
+  "median_inference_ms": 31.000000017229468,
+  "p95_inference_ms": 63.000000023748726,
+  "video_sha256": "97f508dd4c7605a24b2d2a1dff451daca5906f2ebc03f9b4677045e5b58d2860",
+  "distribution_sha256": "ec3ab4f07237c1ad62426cb89cea3e70374c474d535df033e20712ab0877efa9"
+}

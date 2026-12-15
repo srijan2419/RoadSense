@@ -1,0 +1,42 @@
+{
+  "archive_sha256": "45faf2894b9fc455d14ecaa7942e976992b55ca54ee7184a2fbaf2cfef9e4c7b",
+  "model": "527be9d40187d7ace17eb4a6affa0361d77250aabd7b7c60d753c0eb2b091c16",
+  "dataset": "GTSDB, full 900 scenes, supplementary only",
+  "device": "CUDA TorchScript",
+  "class_map": {
+    "14": 0,
+    "13": 1,
+    "17": 3,
+    "27": 4,
+    "0": 2,
+    "1": 2,
+    "2": 2,
+    "3": 2,
+    "4": 2,
+    "5": 2,
+    "7": 2,
+    "8": 2
+  },
+  "input_wh": [
+    416,
+    416
+  ],
+  "tiles": false,
+  "images": 900,
+  "confidence": 0.36,
+  "match_iou": 0.5,
+  "ap_iou": [
+    0.5,
+    0.95,
+    0.05
+  ],
+  "ap_confidence_floor": 0.001,
+  "average_precision": "101 point interpolated",
+  "ignored": "vehicle",
+  "low_luminance": "mean gray level < 75 on 0-255",
+  "size_px2": [
+    1024,
+    9216
+  ],
+  "median_ms": 15.000000013969839
+}

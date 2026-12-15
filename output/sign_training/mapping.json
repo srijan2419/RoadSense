@@ -1,0 +1,2728 @@
+{
+ "154": {
+  "label": "regulatory--stop--g1",
+  "evidence": [
+   "Hcpm7LZjBhI4HE5qDVP9mA",
+   "uQEBpxfRlXLJyjeFM-GpkA",
+   "grT4KUJNjCkpWMyupFRGQg",
+   "3OldDMCA0hXBTyPsTrar1w",
+   "HK4aWWLZqH1acb_hy2mrTg",
+   "BBP5QkBqPfZHslwMBKVGSA",
+   "vWYOHx4MFlBGICsodNjFGg",
+   "B4It6Q3HQAtJH03RpFEA3g",
+   "VlOnzJVUmQltrMob38i8gw",
+   "Rwjf55oKZ0hM0U8OkU8OOA",
+   "i9_n-nilMNrT9zwwhOpiXQ",
+   "zDLfP14QYut5-bVPkBgqnA",
+   "X-OzAsqoT78S1tzWUq3Bpw",
+   "eu41Q3GwQVpJrJXCCZxAwg",
+   "kBVg8XIdz505xShZNrTJWw",
+   "TGoqii8gRewDLM8ZgpCBnQ",
+   "mnZRM39jvRtal9jNXWPZlw",
+   "Vpm0yiQ0r-NMROvgTApv2A"
+  ]
+ },
+ "219": {
+  "label": "regulatory--maximum-speed-limit-20--g1",
+  "evidence": [
+   "Hcpm7LZjBhI4HE5qDVP9mA",
+   "UvcNMQnXNLimAQZYUr9JQg"
+  ]
+ },
+ "362": {
+  "label": "information--tram-bus-stop--g2",
+  "evidence": [
+   "Hcpm7LZjBhI4HE5qDVP9mA",
+   "ea6mVdfUzGqsjDJB5mr8Kg",
+   "fYxxTI6Dq6XFTSRt_-ZGkg"
+  ]
+ },
+ "172": {
+  "label": "regulatory--keep-right--g1",
+  "evidence": [
+   "Hcpm7LZjBhI4HE5qDVP9mA",
+   "cvVk5WpToHOjxqtIZeMc7Q",
+   "Q_gRc3WeJzMd7MEuUgD-wQ",
+   "5Y6ej1v7C8sFyVSiuZ-ESg",
+   "5okOvDwSmslZKHIwog89rw",
+   "Ef6V8_uQY0p7vydLRYLsSA",
+   "7p-MAtkZpguxPkHnSSFP2g",
+   "NnDVsUzV5-my4OzEPr5hqQ",
+   "w9Pi6_rHZFuHw4Z4Z8nH0Q",
+   "kDluEgGaTeY0pUarwexEog",
+   "05bV-y1qKJVHUiHUbNYqng",
+   "STsYzHAYzOBdeDvm6VWSmA",
+   "okt6OJTTyzpuWTyba1nW-w",
+   "1XCl12PVgq5T4uNPghr7Bg",
+   "P4fZ_8wzlsjROVcO1TpsqA",
+   "ecbb9I_-mH-Nr1KCd71V3g"
+  ]
+ },
+ "336": {
+  "label": "regulatory--go-straight--g1",
+  "evidence": [
+   "Hcpm7LZjBhI4HE5qDVP9mA",
+   "cvVk5WpToHOjxqtIZeMc7Q",
+   "QxyIM6jBEXjxPa4ecjcKXw",
+   "qZWgZhDzJHSPs4AS2R7xuQ",
+   "Oi4U2dKWJIQVMhBjXiBGpw",
+   "e7c0rMWk4bEJeO_Bmb_Oag",
+   "yEIIZyVp1ydBign4S-51sQ"
+  ]
+ },
+ "78": {
+  "label": "regulatory--yield--g1",
+  "evidence": [
+   "Hcpm7LZjBhI4HE5qDVP9mA",
+   "cvVk5WpToHOjxqtIZeMc7Q",
+   "QxyIM6jBEXjxPa4ecjcKXw",
+   "5Y6ej1v7C8sFyVSiuZ-ESg",
+   "qZWgZhDzJHSPs4AS2R7xuQ",
+   "2xFRcMsx2grj07ATXUqs3Q",
+   "-3vUvRIrj_BvNn9mBS9gHg",
+   "S80ugJqDeLcxaYBpUX4-dQ",
+   "ea6mVdfUzGqsjDJB5mr8Kg",
+   "3OldDMCA0hXBTyPsTrar1w",
+   "e7c0rMWk4bEJeO_Bmb_Oag",
+   "l9u_ieO9UrdrC7sQM5gaUQ",
+   "85vI3_44lxSucromgf9K6Q",
+   "4NXMwIZ8ekP4PCT-5cBiiA",
+   "-p22WRuoxLLtw-8UW8rJMQ",
+   "lfEnqAbtKwz6W8fOM67P8A",
+   "jbIiemmKiB3B9MU0Pkm4-g",
+   "kDluEgGaTeY0pUarwexEog",
+   "05bV-y1qKJVHUiHUbNYqng",
+   "6kSr4DMHtd9bN1CI7NjVLA",
+   "NqIRKd1yUSmuVr_Q8xa3Jw",
+   "UvcNMQnXNLimAQZYUr9JQg",
+   "T1oUmczUqvX4ougJukIqsg",
+   "_4k5T-etCvv0YHrTKDPWkA",
+   "5EQRRn03_jzmkwc3QSggDQ",
+   "xPQ9t33w7gtvCvw_NjES-g",
+   "SKcW2OTDpm9U65oPb63irw",
+   "O8_vXtkrVg3Y_ysXhpFYcQ",
+   "RraSBQQdQldFdWwduSZL4w",
+   "SpmVUciv-zMqCAUxihb1NQ",
+   "-QEGPeARa9gN_OKKboqYwQ",
+   "eV_8Ul79nGytAOKSafe5xg",
+   "r41kCam07qb8X4U_gHv5cA",
+   "Yoc4sFeMJjEbVvRKe9_RQg",
+   "ecbb9I_-mH-Nr1KCd71V3g",
+   "6ruEi2QO1hESXRYN32XcFg",
+   "cSqp-Ag_2vB0YxTLWiwtwQ"
+  ]
+ },
+ "106": {
+  "label": "information--pedestrians-crossing--g1",
+  "evidence": [
+   "Hcpm7LZjBhI4HE5qDVP9mA",
+   "Q_gRc3WeJzMd7MEuUgD-wQ",
+   "5Y6ej1v7C8sFyVSiuZ-ESg",
+   "2xFRcMsx2grj07ATXUqs3Q",
+   "zKj9lBelFqeLqDnz82jlmg",
+   "xXZRs6k21GX0591lp9QKvg",
+   "ea6mVdfUzGqsjDJB5mr8Kg",
+   "l9u_ieO9UrdrC7sQM5gaUQ",
+   "-p22WRuoxLLtw-8UW8rJMQ",
+   "QD59pSgakGJW971DAyczYQ",
+   "hrqoOjVfGti6tlJy2ItBBA",
+   "3QVD-S1_0RtZ2CS13hkH8A",
+   "8JuzmHt--oio_MurUB7euA",
+   "mnZRM39jvRtal9jNXWPZlw"
+  ]
+ },
+ "327": {
+  "label": "regulatory--no-motor-vehicles-except-motorcycles--g1",
+  "evidence": [
+   "Hcpm7LZjBhI4HE5qDVP9mA",
+   "1EprX2fFk_sDELPhctCgyQ"
+  ]
+ },
+ "240": {
+  "label": "regulatory--no-entry--g1",
+  "evidence": [
+   "Hcpm7LZjBhI4HE5qDVP9mA",
+   "RceS0j-SBXHlWlFVVmdPPw",
+   "QxyIM6jBEXjxPa4ecjcKXw",
+   "K0X0VqfMT0NmClctqojBPA",
+   "qZWgZhDzJHSPs4AS2R7xuQ",
+   "uQEBpxfRlXLJyjeFM-GpkA",
+   "2xFRcMsx2grj07ATXUqs3Q",
+   "hvd0HbsMdo83IqnJ_T-VJg",
+   "ZnKHzwdBdFx88HbuBwaJ1Q",
+   "-3vUvRIrj_BvNn9mBS9gHg",
+   "NnDVsUzV5-my4OzEPr5hqQ",
+   "-p22WRuoxLLtw-8UW8rJMQ",
+   "BBP5QkBqPfZHslwMBKVGSA",
+   "VgOWEqOwzuZUSm78coBQ7Q",
+   "STsYzHAYzOBdeDvm6VWSmA",
+   "NqIRKd1yUSmuVr_Q8xa3Jw",
+   "msAhXXCA6glEan61bTodVA",
+   "pmavaw1IR8TXNsoMiDHVaQ",
+   "xBR6-ofMY-i0BU7rcO4Iwg",
+   "xR1I_6IrKs9SvwGNofo0_w",
+   "Xruc7IhjE42Facs0E5-8Fg",
+   "TtvkiedsWlvs38PpJ8_GKA",
+   "mnZRM39jvRtal9jNXWPZlw",
+   "_kCIkKTWrJZLNpew_n51Aw"
+  ]
+ },
+ "235": {
+  "label": "regulatory--road-closed-to-vehicles--g3",
+  "evidence": [
+   "Hcpm7LZjBhI4HE5qDVP9mA",
+   "5okOvDwSmslZKHIwog89rw",
+   "S80ugJqDeLcxaYBpUX4-dQ",
+   "msAhXXCA6glEan61bTodVA",
+   "8JuzmHt--oio_MurUB7euA"
+  ]
+ },
+ "88": {
+  "label": "regulatory--width-limit--g1",
+  "evidence": [
+   "Hcpm7LZjBhI4HE5qDVP9mA",
+   "ilOUxuy9DN0ci1pC1B_HFg"
+  ]
+ },
+ "330": {
+  "label": "regulatory--turn-left--g2",
+  "evidence": [
+   "RceS0j-SBXHlWlFVVmdPPw",
+   "GTFnBnkx8_ozyxP4LNNubw",
+   "vF7prubhsTd2TH4hkhue9A",
+   "ZF2CvU1Ywndz58iNRF6avg"
+  ]
+ },
+ "56": {
+  "label": "complementary--go-left--g1",
+  "evidence": [
+   "RceS0j-SBXHlWlFVVmdPPw",
+   "jbIiemmKiB3B9MU0Pkm4-g",
+   "ZeQiNei74mJfCgeYZhaj_Q"
+  ]
+ },
+ "249": {
+  "label": "regulatory--one-way-straight--g1",
+  "evidence": [
+   "RceS0j-SBXHlWlFVVmdPPw",
+   "K0X0VqfMT0NmClctqojBPA",
+   "jbIiemmKiB3B9MU0Pkm4-g",
+   "-T-QH1EPfwEkJqW2EnPzFA",
+   "LwvFFaviw1j2fGFjrqA5Qw",
+   "lMC-joCZ-5tfoTUiAVKmHg",
+   "kF0dJOroLxcRNiABi8bHWg"
+  ]
+ },
+ "295": {
+  "label": "regulatory--one-way-left--g1",
+  "evidence": [
+   "RceS0j-SBXHlWlFVVmdPPw",
+   "Ef6V8_uQY0p7vydLRYLsSA",
+   "weqBAWnmBPjPwivfps13ow",
+   "QVOPokCQ7PLaaYuRAn3c6w",
+   "vWYOHx4MFlBGICsodNjFGg",
+   "lw9aZz-8aC8mY29n3iV7WA",
+   "MRmxSdtzKHEw4lgHbFHBMg",
+   "ICDO5cCqgi069G-IZevDrQ"
+  ]
+ },
+ "338": {
+  "label": "regulatory--one-way-right--g3",
+  "evidence": [
+   "RceS0j-SBXHlWlFVVmdPPw",
+   "ZnKHzwdBdFx88HbuBwaJ1Q",
+   "vF7prubhsTd2TH4hkhue9A",
+   "TXEH_OzeKG5cWIfXCAjpuw",
+   "EHj2Jsgp6uHabLz7hFugNg"
+  ]
+ },
+ "345": {
+  "label": "regulatory--keep-right--g4",
+  "evidence": [
+   "RceS0j-SBXHlWlFVVmdPPw",
+   "GTFnBnkx8_ozyxP4LNNubw",
+   "4NXMwIZ8ekP4PCT-5cBiiA",
+   "VgOWEqOwzuZUSm78coBQ7Q",
+   "W5pt_B4b_rh8fEpB-MPYbg",
+   "xR1I_6IrKs9SvwGNofo0_w",
+   "Pl68vbyHgNiXFZVvuPxtGQ"
+  ]
+ },
+ "376": {
+  "label": "regulatory--one-way-left--g3",
+  "evidence": [
+   "RceS0j-SBXHlWlFVVmdPPw",
+   "hvd0HbsMdo83IqnJ_T-VJg",
+   "ZnKHzwdBdFx88HbuBwaJ1Q",
+   "HK4aWWLZqH1acb_hy2mrTg",
+   "ObSvR0NoqqJGzYlipzN6fg",
+   "vF7prubhsTd2TH4hkhue9A",
+   "MRmxSdtzKHEw4lgHbFHBMg",
+   "Nib0aEaSwWNMHnZbdhW07Q",
+   "hqyrZBcNyVPstdpMivb_0A"
+  ]
+ },
+ "143": {
+  "label": "warning--added-lane-right--g1",
+  "evidence": [
+   "RceS0j-SBXHlWlFVVmdPPw",
+   "aVuSPwmImhhe01o_hJm7IA",
+   "kF0dJOroLxcRNiABi8bHWg",
+   "EHj2Jsgp6uHabLz7hFugNg"
+  ]
+ },
+ "185": {
+  "label": "regulatory--turn-right--g3",
+  "evidence": [
+   "RceS0j-SBXHlWlFVVmdPPw",
+   "GTFnBnkx8_ozyxP4LNNubw",
+   "zNQtmfJq8TIOU1uFKv86og"
+  ]
+ },
+ "355": {
+  "label": "regulatory--keep-left--g1",
+  "evidence": [
+   "cvVk5WpToHOjxqtIZeMc7Q",
+   "STsYzHAYzOBdeDvm6VWSmA",
+   "NqIRKd1yUSmuVr_Q8xa3Jw",
+   "xPQ9t33w7gtvCvw_NjES-g",
+   "pvIAqH_FRcz6J_U2ShY14w"
+  ]
+ },
+ "366": {
+  "label": "regulatory--maximum-speed-limit-30--g1",
+  "evidence": [
+   "cvVk5WpToHOjxqtIZeMc7Q",
+   "Q_gRc3WeJzMd7MEuUgD-wQ",
+   "Oi4U2dKWJIQVMhBjXiBGpw",
+   "weqBAWnmBPjPwivfps13ow",
+   "EUBm1j-sqCSC-aYA9P3W7g",
+   "GEDwEL5v9Ero1AQZ1NkwdQ",
+   "5EQRRn03_jzmkwc3QSggDQ",
+   "pX7EA-6-mRtUDiSsRihwJA",
+   "w67Ea5rdd0sO-sMOiw8vwg",
+   "8NXN21n9ClVZnRQ25L0u4A",
+   "JDUGwxF3FA0LOG5cukTzXA"
+  ]
+ },
+ "339": {
+  "label": "warning--roadworks--g1",
+  "evidence": [
+   "cvVk5WpToHOjxqtIZeMc7Q",
+   "zKj9lBelFqeLqDnz82jlmg",
+   "ilOUxuy9DN0ci1pC1B_HFg",
+   "GEDwEL5v9Ero1AQZ1NkwdQ",
+   "XoMKxX2YujTqXPLcSTB6-Q",
+   "1EprX2fFk_sDELPhctCgyQ"
+  ]
+ },
+ "155": {
+  "label": "warning--road-narrows-left--g1",
+  "evidence": [
+   "cvVk5WpToHOjxqtIZeMc7Q",
+   "XoMKxX2YujTqXPLcSTB6-Q"
+  ]
+ },
+ "131": {
+  "label": "complementary--chevron-right--g3",
+  "evidence": [
+   "cvVk5WpToHOjxqtIZeMc7Q",
+   "AyFgP79d7ctTkBu3Ww_DDw"
+  ]
+ },
+ "239": {
+  "label": "warning--road-bump--g1",
+  "evidence": [
+   "2zvBzNI6gwy-eP4VYNPm1w",
+   "pX7EA-6-mRtUDiSsRihwJA",
+   "dqkOomxPmxgbWMom5t_8qA"
+  ]
+ },
+ "90": {
+  "label": "regulatory--stop-signals--g1",
+  "evidence": [
+   "2zvBzNI6gwy-eP4VYNPm1w"
+  ]
+ },
+ "188": {
+  "label": "regulatory--go-straight-or-turn-right--g1",
+  "evidence": [
+   "2zvBzNI6gwy-eP4VYNPm1w",
+   "qZWgZhDzJHSPs4AS2R7xuQ",
+   "5okOvDwSmslZKHIwog89rw",
+   "qrye9_BkJtadIpA-gwV9Fw"
+  ]
+ },
+ "8": {
+  "label": "regulatory--maximum-speed-limit-10--g1",
+  "evidence": [
+   "2zvBzNI6gwy-eP4VYNPm1w"
+  ]
+ },
+ "319": {
+  "label": "regulatory--maximum-speed-limit-5--g1",
+  "evidence": [
+   "2zvBzNI6gwy-eP4VYNPm1w",
+   "qrye9_BkJtadIpA-gwV9Fw",
+   "p2WO4HUjzEtir_r89Wvi3w",
+   "PesuZ84mPpwhWWosEu2Njw",
+   "cmPPtyBT_mlbazwRnkmIxQ",
+   "C0P2uRY3s0Y2sMSh3eCP9Q",
+   "os243QER4KZJpvtVkAShMA",
+   "dqkOomxPmxgbWMom5t_8qA"
+  ]
+ },
+ "300": {
+  "label": "regulatory--pass-on-either-side--g1",
+  "evidence": [
+   "2zvBzNI6gwy-eP4VYNPm1w",
+   "Oi4U2dKWJIQVMhBjXiBGpw",
+   "NnDVsUzV5-my4OzEPr5hqQ",
+   "2PGxMGj3khquZwlIeWicEA"
+  ]
+ },
+ "115": {
+  "label": "complementary--buses--g1",
+  "evidence": [
+   "2zvBzNI6gwy-eP4VYNPm1w",
+   "4KXEPB-rT2e8wbBmgTS88w"
+  ]
+ },
+ "87": {
+  "label": "warning--traffic-signals--g1",
+  "evidence": [
+   "2zvBzNI6gwy-eP4VYNPm1w",
+   "e7c0rMWk4bEJeO_Bmb_Oag",
+   "1wEniZQpn6bBPNpmT3Aoxg",
+   "IeJ-xPUn1HcznwopSMwL_w",
+   "mKrs6GIir7VWGzxRb8wvBg",
+   "pjuGGQLEjML1zdvL0k-DNQ"
+  ]
+ },
+ "136": {
+  "label": "regulatory--go-straight-or-turn-left--g2",
+  "evidence": [
+   "GTFnBnkx8_ozyxP4LNNubw",
+   "7Gu9NHm77fIQZlVTylOV5g"
+  ]
+ },
+ "369": {
+  "label": "regulatory--one-way-right--g1",
+  "evidence": [
+   "GTFnBnkx8_ozyxP4LNNubw",
+   "hvd0HbsMdo83IqnJ_T-VJg",
+   "Zl2QRNe9uhCFYuev62EhlA",
+   "r41kCam07qb8X4U_gHv5cA",
+   "mnZRM39jvRtal9jNXWPZlw"
+  ]
+ },
+ "395": {
+  "label": "information--interstate-route--g1",
+  "evidence": [
+   "GTFnBnkx8_ozyxP4LNNubw",
+   "-T-QH1EPfwEkJqW2EnPzFA"
+  ]
+ },
+ "269": {
+  "label": "regulatory--lane-control--g1",
+  "evidence": [
+   "GTFnBnkx8_ozyxP4LNNubw",
+   "VlOnzJVUmQltrMob38i8gw"
+  ]
+ },
+ "147": {
+  "label": "regulatory--no-heavy-goods-vehicles--g1",
+  "evidence": [
+   "QxyIM6jBEXjxPa4ecjcKXw",
+   "UvcNMQnXNLimAQZYUr9JQg",
+   "n9YuPOXaOALxjpIENL5VKA",
+   "zVcb1WetJykREBdGceH3Eg",
+   "eYe1UTUD1pByQPpyw362eg",
+   "G4Ht_uxMHuQlKzNFVR4Mnw"
+  ]
+ },
+ "265": {
+  "label": "regulatory--turn-left-ahead--g1",
+  "evidence": [
+   "QxyIM6jBEXjxPa4ecjcKXw",
+   "K0X0VqfMT0NmClctqojBPA",
+   "msAhXXCA6glEan61bTodVA"
+  ]
+ },
+ "193": {
+  "label": "regulatory--go-straight-or-turn-left--g1",
+  "evidence": [
+   "QxyIM6jBEXjxPa4ecjcKXw",
+   "okt6OJTTyzpuWTyba1nW-w"
+  ]
+ },
+ "162": {
+  "label": "regulatory--bicycles-only--g1",
+  "evidence": [
+   "QxyIM6jBEXjxPa4ecjcKXw",
+   "Q_gRc3WeJzMd7MEuUgD-wQ",
+   "Ef6V8_uQY0p7vydLRYLsSA",
+   "7p-MAtkZpguxPkHnSSFP2g",
+   "n9YuPOXaOALxjpIENL5VKA",
+   "1EprX2fFk_sDELPhctCgyQ"
+  ]
+ },
+ "202": {
+  "label": "regulatory--no-u-turn--g1",
+  "evidence": [
+   "K0X0VqfMT0NmClctqojBPA",
+   "hvd0HbsMdo83IqnJ_T-VJg",
+   "4NXMwIZ8ekP4PCT-5cBiiA",
+   "JBX_i0qsnM_IE5Ej3J-eUg",
+   "lw9aZz-8aC8mY29n3iV7WA",
+   "xBR6-ofMY-i0BU7rcO4Iwg",
+   "bPMQph18mm3Y1RFaON6RlA"
+  ]
+ },
+ "384": {
+  "label": "complementary--go-right--g2",
+  "evidence": [
+   "K0X0VqfMT0NmClctqojBPA",
+   "HK4aWWLZqH1acb_hy2mrTg",
+   "kF0dJOroLxcRNiABi8bHWg"
+  ]
+ },
+ "315": {
+  "label": "complementary--turn-left--g2",
+  "evidence": [
+   "K0X0VqfMT0NmClctqojBPA",
+   "ZnKHzwdBdFx88HbuBwaJ1Q",
+   "-plT-QlD2MdIIbEnN0RnNg",
+   "vWYOHx4MFlBGICsodNjFGg",
+   "kF0dJOroLxcRNiABi8bHWg"
+  ]
+ },
+ "130": {
+  "label": "regulatory--one-way-right--g2",
+  "evidence": [
+   "K0X0VqfMT0NmClctqojBPA",
+   "hqyrZBcNyVPstdpMivb_0A"
+  ]
+ },
+ "98": {
+  "label": "regulatory--no-parking--g1",
+  "evidence": [
+   "Q_gRc3WeJzMd7MEuUgD-wQ",
+   "5Y6ej1v7C8sFyVSiuZ-ESg",
+   "5okOvDwSmslZKHIwog89rw",
+   "5gak-Nw7quDIPHVGURBV_A",
+   "6kSr4DMHtd9bN1CI7NjVLA",
+   "bp-7mg9UTFcEAdoNToJ-hw",
+   "pmavaw1IR8TXNsoMiDHVaQ",
+   "keyhs1BEIbv95p4KA22NOQ",
+   "rqdqHsHQbeRxcSeHwrBmeA",
+   "4KT5w4vaRjw__633P9jG1w"
+  ]
+ },
+ "334": {
+  "label": "regulatory--no-heavy-goods-vehicles--g2",
+  "evidence": [
+   "Q_gRc3WeJzMd7MEuUgD-wQ",
+   "QK_h095ny1FzAe3kSXMRjw",
+   "7p-MAtkZpguxPkHnSSFP2g",
+   "SlXLdmE-tR0N0ic2N_qYtQ"
+  ]
+ },
+ "222": {
+  "label": "regulatory--maximum-speed-limit-50--g1",
+  "evidence": [
+   "Q_gRc3WeJzMd7MEuUgD-wQ",
+   "qZWgZhDzJHSPs4AS2R7xuQ",
+   "DGapqLI88e4S3PhabAITcw",
+   "5gak-Nw7quDIPHVGURBV_A",
+   "E6Rh5BUxb1Dc249D6FBu4Q",
+   "tyzzbUbmUhe0DNZl3bGwNA",
+   "8NVYED-0LVuJtgLjTT34cg"
+  ]
+ },
+ "113": {
+  "label": "warning--crossroads--g1",
+  "evidence": [
+   "5Y6ej1v7C8sFyVSiuZ-ESg",
+   "qZWgZhDzJHSPs4AS2R7xuQ"
+  ]
+ },
+ "79": {
+  "label": "information--parking--g5",
+  "evidence": [
+   "5Y6ej1v7C8sFyVSiuZ-ESg",
+   "BBP5QkBqPfZHslwMBKVGSA",
+   "oJ1IC-tB_cyrT85xtM-W5g",
+   "QuAzllRjzBmDU_eqh_M2pw"
+  ]
+ },
+ "313": {
+  "label": "information--parking--g2",
+  "evidence": [
+   "5Y6ej1v7C8sFyVSiuZ-ESg",
+   "zsK-ebAUdv1nDg7mrKtG4g"
+  ]
+ },
+ "11": {
+  "label": "information--parking--g1",
+  "evidence": [
+   "qZWgZhDzJHSPs4AS2R7xuQ",
+   "5okOvDwSmslZKHIwog89rw",
+   "zKj9lBelFqeLqDnz82jlmg",
+   "-3vUvRIrj_BvNn9mBS9gHg",
+   "_VN5K3fdBURuhWp4FcwE8w",
+   "EUBm1j-sqCSC-aYA9P3W7g",
+   "ObSvR0NoqqJGzYlipzN6fg",
+   "w9Pi6_rHZFuHw4Z4Z8nH0Q",
+   "zsK-ebAUdv1nDg7mrKtG4g",
+   "J3YyZyk18FmEiuZjSw0vhA",
+   "mnZRM39jvRtal9jNXWPZlw"
+  ]
+ },
+ "262": {
+  "label": "regulatory--pedestrians-only--g2",
+  "evidence": [
+   "5okOvDwSmslZKHIwog89rw",
+   "-0c_X2o4E_Q38fWHFWAvqg"
+  ]
+ },
+ "114": {
+  "label": "information--telephone--g2",
+  "evidence": [
+   "5okOvDwSmslZKHIwog89rw",
+   "KrQb_uFS2xTdKLaycpWqRQ"
+  ]
+ },
+ "361": {
+  "label": "regulatory--roundabout--g1",
+  "evidence": [
+   "Ef6V8_uQY0p7vydLRYLsSA",
+   "S80ugJqDeLcxaYBpUX4-dQ",
+   "kDluEgGaTeY0pUarwexEog",
+   "dJEhLNHhuDiCunoqRcn4PA"
+  ]
+ },
+ "14": {
+  "label": "regulatory--end-of-priority-road--g1",
+  "evidence": [
+   "Ef6V8_uQY0p7vydLRYLsSA",
+   "SKcW2OTDpm9U65oPb63irw"
+  ]
+ },
+ "297": {
+  "label": "regulatory--pedestrians-only--g1",
+  "evidence": [
+   "Ef6V8_uQY0p7vydLRYLsSA",
+   "-3vUvRIrj_BvNn9mBS9gHg",
+   "krLEQ44x2fhXXBX73I0q-g"
+  ]
+ },
+ "286": {
+  "label": "regulatory--weight-limit--g1",
+  "evidence": [
+   "qrye9_BkJtadIpA-gwV9Fw",
+   "p2WO4HUjzEtir_r89Wvi3w",
+   "l9u_ieO9UrdrC7sQM5gaUQ",
+   "E6Rh5BUxb1Dc249D6FBu4Q",
+   "PesuZ84mPpwhWWosEu2Njw"
+  ]
+ },
+ "272": {
+  "label": "regulatory--no-left-turn--g1",
+  "evidence": [
+   "qrye9_BkJtadIpA-gwV9Fw",
+   "JBX_i0qsnM_IE5Ej3J-eUg",
+   "R5y9ZwvSpK6LiS2bvBmvGw",
+   "kBVg8XIdz505xShZNrTJWw",
+   "8JuzmHt--oio_MurUB7euA",
+   "hqyrZBcNyVPstdpMivb_0A"
+  ]
+ },
+ "267": {
+  "label": "regulatory--no-stopping--g15",
+  "evidence": [
+   "qrye9_BkJtadIpA-gwV9Fw",
+   "weqBAWnmBPjPwivfps13ow",
+   "zKj9lBelFqeLqDnz82jlmg",
+   "ea6mVdfUzGqsjDJB5mr8Kg",
+   "7p-MAtkZpguxPkHnSSFP2g",
+   "_VN5K3fdBURuhWp4FcwE8w",
+   "DGapqLI88e4S3PhabAITcw",
+   "6kSr4DMHtd9bN1CI7NjVLA",
+   "Ebr3VvM3DDYgwpJjcTENnA",
+   "QD59pSgakGJW971DAyczYQ",
+   "keyhs1BEIbv95p4KA22NOQ"
+  ]
+ },
+ "104": {
+  "label": "regulatory--priority-road--g4",
+  "evidence": [
+   "qrye9_BkJtadIpA-gwV9Fw",
+   "QK_h095ny1FzAe3kSXMRjw",
+   "_VN5K3fdBURuhWp4FcwE8w",
+   "QVOPokCQ7PLaaYuRAn3c6w",
+   "-plT-QlD2MdIIbEnN0RnNg",
+   "w9Pi6_rHZFuHw4Z4Z8nH0Q",
+   "krLEQ44x2fhXXBX73I0q-g",
+   "u8DkdaQH03MFMUI16HMKNA",
+   "pjh5_WdUQHEcEFA-Q5YEIg",
+   "4FOBsRTOHSYxlM9mjAmUHw",
+   "CpRew4r2no9DQXySBSzvUw",
+   "r41kCam07qb8X4U_gHv5cA",
+   "E4Fy3L5-MtBG3cXqDtpx6A",
+   "eYe1UTUD1pByQPpyw362eg"
+  ]
+ },
+ "332": {
+  "label": "warning--height-restriction--g2",
+  "evidence": [
+   "uQEBpxfRlXLJyjeFM-GpkA",
+   "-QEGPeARa9gN_OKKboqYwQ"
+  ]
+ },
+ "15": {
+  "label": "regulatory--maximum-speed-limit-40--g3",
+  "evidence": [
+   "uQEBpxfRlXLJyjeFM-GpkA",
+   "mRL795pkktPBYclIVzj6hw"
+  ]
+ },
+ "75": {
+  "label": "warning--traffic-merges-right--g1",
+  "evidence": [
+   "uQEBpxfRlXLJyjeFM-GpkA",
+   "zaZHSuNp_Rwyhx_OzQe6Ow",
+   "aVuSPwmImhhe01o_hJm7IA"
+  ]
+ },
+ "108": {
+  "label": "regulatory--wrong-way--g1",
+  "evidence": [
+   "uQEBpxfRlXLJyjeFM-GpkA",
+   "kazYrJbBh1aompYD5TVbJw",
+   "E4Fy3L5-MtBG3cXqDtpx6A"
+  ]
+ },
+ "317": {
+  "label": "warning--traffic-merges-right--g2",
+  "evidence": [
+   "Oi4U2dKWJIQVMhBjXiBGpw",
+   "3OldDMCA0hXBTyPsTrar1w",
+   "yEIIZyVp1ydBign4S-51sQ"
+  ]
+ },
+ "9": {
+  "label": "warning--other-danger--g1",
+  "evidence": [
+   "Oi4U2dKWJIQVMhBjXiBGpw",
+   "weqBAWnmBPjPwivfps13ow",
+   "NnDVsUzV5-my4OzEPr5hqQ",
+   "Ebr3VvM3DDYgwpJjcTENnA",
+   "SlEL2jxMjRKyaPnAievtqQ"
+  ]
+ },
+ "258": {
+  "label": "regulatory--maximum-speed-limit-15--g1",
+  "evidence": [
+   "Oi4U2dKWJIQVMhBjXiBGpw",
+   "SzRcKKr-gZHxGZQWRJbnkQ"
+  ]
+ },
+ "251": {
+  "label": "complementary--distance--g2",
+  "evidence": [
+   "weqBAWnmBPjPwivfps13ow",
+   "zVcb1WetJykREBdGceH3Eg",
+   "ecbb9I_-mH-Nr1KCd71V3g",
+   "kF0dJOroLxcRNiABi8bHWg"
+  ]
+ },
+ "388": {
+  "label": "warning--children--g1",
+  "evidence": [
+   "weqBAWnmBPjPwivfps13ow",
+   "-plT-QlD2MdIIbEnN0RnNg",
+   "B4It6Q3HQAtJH03RpFEA3g",
+   "bp-7mg9UTFcEAdoNToJ-hw",
+   "qa9mDfhNVuWxNnORc2lVNQ"
+  ]
+ },
+ "116": {
+  "label": "information--dead-end--g1",
+  "evidence": [
+   "2xFRcMsx2grj07ATXUqs3Q",
+   "X0IkHf4hyDyWv9jdL25uXQ"
+  ]
+ },
+ "325": {
+  "label": "regulatory--turn-right--g1",
+  "evidence": [
+   "2xFRcMsx2grj07ATXUqs3Q",
+   "-3vUvRIrj_BvNn9mBS9gHg",
+   "ea6mVdfUzGqsjDJB5mr8Kg",
+   "O8_vXtkrVg3Y_ysXhpFYcQ"
+  ]
+ },
+ "64": {
+  "label": "information--motorway--g1",
+  "evidence": [
+   "2xFRcMsx2grj07ATXUqs3Q",
+   "e7c0rMWk4bEJeO_Bmb_Oag"
+  ]
+ },
+ "378": {
+  "label": "regulatory--passing-lane-ahead--g1",
+  "evidence": [
+   "QK_h095ny1FzAe3kSXMRjw",
+   "kF0dJOroLxcRNiABi8bHWg"
+  ]
+ },
+ "164": {
+  "label": "complementary--chevron-left--g1",
+  "evidence": [
+   "QK_h095ny1FzAe3kSXMRjw",
+   "1wEniZQpn6bBPNpmT3Aoxg",
+   "_5qMgv0KV9yJj_cxTGUcvA",
+   "MpWCclLaacvZNo6u3Tg97g",
+   "1vzkPzPheD6Lz4pOHmMt_Q",
+   "Et7LdSzGRb22VXlWWD1Bog",
+   "Krw9J_xtMijTguGt97jRAA",
+   "vze6Eanz9oyh1_inoSmX8A",
+   "I4Ahh3JT0XDaq6JWFkYi-w"
+  ]
+ },
+ "55": {
+  "label": "warning--pass-left-or-right--g2",
+  "evidence": [
+   "QK_h095ny1FzAe3kSXMRjw",
+   "4NXMwIZ8ekP4PCT-5cBiiA"
+  ]
+ },
+ "148": {
+  "label": "warning--stop-ahead--g9",
+  "evidence": [
+   "QK_h095ny1FzAe3kSXMRjw",
+   "grT4KUJNjCkpWMyupFRGQg"
+  ]
+ },
+ "231": {
+  "label": "regulatory--maximum-speed-limit-35--g2",
+  "evidence": [
+   "hvd0HbsMdo83IqnJ_T-VJg",
+   "W5pt_B4b_rh8fEpB-MPYbg",
+   "Yoc4sFeMJjEbVvRKe9_RQg"
+  ]
+ },
+ "318": {
+  "label": "warning--wild-animals--g4",
+  "evidence": [
+   "hvd0HbsMdo83IqnJ_T-VJg"
+  ]
+ },
+ "35": {
+  "label": "regulatory--no-buses--g3",
+  "evidence": [
+   "gJaQKrO6YcF2PmzHDTwjIw",
+   "varmu9BAJbLFfMzDLsbuKg"
+  ]
+ },
+ "81": {
+  "label": "regulatory--no-heavy-goods-vehicles--g4",
+  "evidence": [
+   "gJaQKrO6YcF2PmzHDTwjIw",
+   "varmu9BAJbLFfMzDLsbuKg",
+   "4XBvYtD-aLkc2VTgh9ru7Q"
+  ]
+ },
+ "145": {
+  "label": "complementary--chevron-right-unsure--g6",
+  "evidence": [
+   "gJaQKrO6YcF2PmzHDTwjIw",
+   "7yqz8KpXRo4vayxrWRPFaA"
+  ]
+ },
+ "214": {
+  "label": "complementary--chevron-right--g5",
+  "evidence": [
+   "gJaQKrO6YcF2PmzHDTwjIw",
+   "3OldDMCA0hXBTyPsTrar1w",
+   "JtSmemMyWi2ZrOLgI4Fqcg"
+  ]
+ },
+ "349": {
+  "label": "complementary--chevron-right--g1",
+  "evidence": [
+   "gJaQKrO6YcF2PmzHDTwjIw",
+   "1wEniZQpn6bBPNpmT3Aoxg",
+   "SbqucsyKmv1qjfm6MkLN9Q",
+   "VmBsqaKQ_5uOciD3dNIsbw",
+   "LuTJIzDYgbXC-Q5MEBZ7zw"
+  ]
+ },
+ "111": {
+  "label": "regulatory--no-turn-on-red--g3",
+  "evidence": [
+   "MymBRnoOVg1AAlo4EO2_tA",
+   "bnNnyDS3rBNoLlVB2I7Y0A"
+  ]
+ },
+ "26": {
+  "label": "regulatory--no-parking-or-no-stopping--g2",
+  "evidence": [
+   "MymBRnoOVg1AAlo4EO2_tA",
+   "_5qMgv0KV9yJj_cxTGUcvA"
+  ]
+ },
+ "301": {
+  "label": "regulatory--stop-here-on-red-or-flashing-light--g2",
+  "evidence": [
+   "MymBRnoOVg1AAlo4EO2_tA",
+   "Cz6i0mJemOsHvZoUBOBxPw"
+  ]
+ },
+ "51": {
+  "label": "regulatory--no-parking--g2",
+  "evidence": [
+   "MymBRnoOVg1AAlo4EO2_tA",
+   "mpGFGdR5TKRxCssELA-mWg",
+   "RoElinr-LF0e9WOWRmJxTw"
+  ]
+ },
+ "273": {
+  "label": "regulatory--maximum-speed-limit-25--g2",
+  "evidence": [
+   "MymBRnoOVg1AAlo4EO2_tA",
+   "3bE0sIS6DP-Y4Lo9SThVbA",
+   "6ruEi2QO1hESXRYN32XcFg"
+  ]
+ },
+ "18": {
+  "label": "complementary--trucks--g1",
+  "evidence": [
+   "zKj9lBelFqeLqDnz82jlmg",
+   "tyzzbUbmUhe0DNZl3bGwNA",
+   "zoUMSZg6ygzt649q3GM_5Q",
+   "-rl1GJIbQtCoL46KeX1WcQ"
+  ]
+ },
+ "66": {
+  "label": "regulatory--triple-lanes-turn-left-center-lane--g1",
+  "evidence": [
+   "ZnKHzwdBdFx88HbuBwaJ1Q",
+   "cSqp-Ag_2vB0YxTLWiwtwQ"
+  ]
+ },
+ "210": {
+  "label": "regulatory--dual-lanes-go-straight-on-left--g1",
+  "evidence": [
+   "grT4KUJNjCkpWMyupFRGQg"
+  ]
+ },
+ "393": {
+  "label": "warning--two-way-traffic--g2",
+  "evidence": [
+   "grT4KUJNjCkpWMyupFRGQg",
+   "1XCl12PVgq5T4uNPghr7Bg",
+   "hqyrZBcNyVPstdpMivb_0A"
+  ]
+ },
+ "304": {
+  "label": "regulatory--no-parking-or-no-stopping--g3",
+  "evidence": [
+   "grT4KUJNjCkpWMyupFRGQg",
+   "gVSv2rGBR8qkP3Ow9FEzRw"
+  ]
+ },
+ "206": {
+  "label": "warning--bicycles-crossing--g1",
+  "evidence": [
+   "S80ugJqDeLcxaYBpUX4-dQ",
+   "XODZEmopocrWxC8thyY1IA"
+  ]
+ },
+ "390": {
+  "label": "regulatory--mopeds-and-bicycles-only--g1",
+  "evidence": [
+   "S80ugJqDeLcxaYBpUX4-dQ",
+   "w9Pi6_rHZFuHw4Z4Z8nH0Q"
+  ]
+ },
+ "197": {
+  "label": "warning--curve-left--g1",
+  "evidence": [
+   "xXZRs6k21GX0591lp9QKvg",
+   "tyzzbUbmUhe0DNZl3bGwNA"
+  ]
+ },
+ "337": {
+  "label": "warning--road-narrows--g1",
+  "evidence": [
+   "xXZRs6k21GX0591lp9QKvg",
+   "n9YuPOXaOALxjpIENL5VKA"
+  ]
+ },
+ "10": {
+  "label": "warning--pedestrians-crossing--g1",
+  "evidence": [
+   "xXZRs6k21GX0591lp9QKvg",
+   "msAhXXCA6glEan61bTodVA"
+  ]
+ },
+ "60": {
+  "label": "regulatory--road-closed--g2",
+  "evidence": [
+   "xXZRs6k21GX0591lp9QKvg",
+   "0cgh7Qt3MQ3EFd_pRUYikA"
+  ]
+ },
+ "324": {
+  "label": "regulatory--no-motor-vehicle-trailers--g1",
+  "evidence": [
+   "p2WO4HUjzEtir_r89Wvi3w"
+  ]
+ },
+ "343": {
+  "label": "regulatory--height-limit--g1",
+  "evidence": [
+   "p2WO4HUjzEtir_r89Wvi3w",
+   "1wEniZQpn6bBPNpmT3Aoxg",
+   "ilOUxuy9DN0ci1pC1B_HFg",
+   "cmPPtyBT_mlbazwRnkmIxQ",
+   "eu41Q3GwQVpJrJXCCZxAwg",
+   "P4fZ_8wzlsjROVcO1TpsqA",
+   "dqkOomxPmxgbWMom5t_8qA",
+   "Vpm0yiQ0r-NMROvgTApv2A"
+  ]
+ },
+ "127": {
+  "label": "regulatory--no-pedestrians--g1",
+  "evidence": [
+   "p2WO4HUjzEtir_r89Wvi3w",
+   "P02jsURVQYo6cK5bAgm1Ng"
+  ]
+ },
+ "230": {
+  "label": "complementary--obstacle-delineator--g2",
+  "evidence": [
+   "3OldDMCA0hXBTyPsTrar1w",
+   "SlXLdmE-tR0N0ic2N_qYtQ",
+   "2PGxMGj3khquZwlIeWicEA",
+   "JBX_i0qsnM_IE5Ej3J-eUg",
+   "Rwjf55oKZ0hM0U8OkU8OOA",
+   "uADYvI04o1sM26D9QhC6QA",
+   "E4Fy3L5-MtBG3cXqDtpx6A",
+   "pvIAqH_FRcz6J_U2ShY14w"
+  ]
+ },
+ "163": {
+  "label": "information--limited-access-road--g1",
+  "evidence": [
+   "7p-MAtkZpguxPkHnSSFP2g",
+   "DGapqLI88e4S3PhabAITcw"
+  ]
+ },
+ "312": {
+  "label": "complementary--accident-area--g3",
+  "evidence": [
+   "NnDVsUzV5-my4OzEPr5hqQ"
+  ]
+ },
+ "372": {
+  "label": "warning--pedestrians-crossing--g4",
+  "evidence": [
+   "HK4aWWLZqH1acb_hy2mrTg",
+   "jdlYmwo1tv_PPmj5z1qbdw",
+   "zaZHSuNp_Rwyhx_OzQe6Ow",
+   "_-5fzPuuGg5amLCFOi_X_A",
+   "g2UOLleCYEUdp97wttxFVQ",
+   "xQ25lSaRYSqr7UyYV2ROpA",
+   "R5y9ZwvSpK6LiS2bvBmvGw",
+   "XbbP3dY9GObIHco62hi5og",
+   "X-OzAsqoT78S1tzWUq3Bpw",
+   "J3YyZyk18FmEiuZjSw0vhA",
+   "eij9bSqNrSUyuKr99-52ew",
+   "eI0xkONzmVsFzEBTmu6YZQ",
+   "SRGHmy5hdxYksmtIJGK4fQ"
+  ]
+ },
+ "363": {
+  "label": "complementary--keep-right--g1",
+  "evidence": [
+   "HK4aWWLZqH1acb_hy2mrTg",
+   "jdlYmwo1tv_PPmj5z1qbdw"
+  ]
+ },
+ "105": {
+  "label": "information--airport--g1",
+  "evidence": [
+   "e7c0rMWk4bEJeO_Bmb_Oag"
+  ]
+ },
+ "39": {
+  "label": "regulatory--no-right-turn--g2",
+  "evidence": [
+   "1wEniZQpn6bBPNpmT3Aoxg",
+   "n-C2XKBn2dlvf-L9uq64ug",
+   "vHAXKKU9NHOUpSKfTYscOA"
+  ]
+ },
+ "70": {
+  "label": "complementary--turn-right--g2",
+  "evidence": [
+   "_VN5K3fdBURuhWp4FcwE8w",
+   "G4Ht_uxMHuQlKzNFVR4Mnw"
+  ]
+ },
+ "137": {
+  "label": "regulatory--no-motorcycles--g1",
+  "evidence": [
+   "EUBm1j-sqCSC-aYA9P3W7g",
+   "E6Rh5BUxb1Dc249D6FBu4Q"
+  ]
+ },
+ "351": {
+  "label": "complementary--chevron-left--g2",
+  "evidence": [
+   "EUBm1j-sqCSC-aYA9P3W7g",
+   "MpWCclLaacvZNo6u3Tg97g"
+  ]
+ },
+ "254": {
+  "label": "regulatory--maximum-speed-limit-45--g1",
+  "evidence": [
+   "l9u_ieO9UrdrC7sQM5gaUQ",
+   "e0oTg5Mpa-zlklhAA_brPA"
+  ]
+ },
+ "198": {
+  "label": "regulatory--no-u-turn--g3",
+  "evidence": [
+   "n-C2XKBn2dlvf-L9uq64ug",
+   "vF7prubhsTd2TH4hkhue9A"
+  ]
+ },
+ "365": {
+  "label": "regulatory--keep-left--g2",
+  "evidence": [
+   "n-C2XKBn2dlvf-L9uq64ug",
+   "CGVH2gc3hYfRbpzQHe906g"
+  ]
+ },
+ "346": {
+  "label": "regulatory--no-stopping--g5",
+  "evidence": [
+   "n-C2XKBn2dlvf-L9uq64ug",
+   "AyFgP79d7ctTkBu3Ww_DDw",
+   "52yMtAvUmumS2VHPd74wjw",
+   "cslSvhTkkvMBh-bH7kSK8Q"
+  ]
+ },
+ "142": {
+  "label": "regulatory--shared-path-pedestrians-and-bicycles--g1",
+  "evidence": [
+   "85vI3_44lxSucromgf9K6Q",
+   "IeJ-xPUn1HcznwopSMwL_w",
+   "pjh5_WdUQHEcEFA-Q5YEIg"
+  ]
+ },
+ "178": {
+  "label": "information--bike-route--g1",
+  "evidence": [
+   "85vI3_44lxSucromgf9K6Q",
+   "W5pt_B4b_rh8fEpB-MPYbg"
+  ]
+ },
+ "382": {
+  "label": "information--food--g2",
+  "evidence": [
+   "85vI3_44lxSucromgf9K6Q",
+   "KrQb_uFS2xTdKLaycpWqRQ"
+  ]
+ },
+ "99": {
+  "label": "regulatory--no-stopping--g8",
+  "evidence": [
+   "-p22WRuoxLLtw-8UW8rJMQ",
+   "varmu9BAJbLFfMzDLsbuKg"
+  ]
+ },
+ "234": {
+  "label": "information--parking--g45",
+  "evidence": [
+   "QVOPokCQ7PLaaYuRAn3c6w"
+  ]
+ },
+ "342": {
+  "label": "regulatory--buses-only--g1",
+  "evidence": [
+   "QVOPokCQ7PLaaYuRAn3c6w",
+   "XIodSA-WvPf_gVRs7oK-sA"
+  ]
+ },
+ "34": {
+  "label": "regulatory--one-way-left--g2",
+  "evidence": [
+   "ObSvR0NoqqJGzYlipzN6fg",
+   "F0Mu9lgFtDjjABJAoyv5TA"
+  ]
+ },
+ "138": {
+  "label": "warning--road-narrows-left--g2",
+  "evidence": [
+   "ObSvR0NoqqJGzYlipzN6fg",
+   "MMNi2Zje3LCzE1O9cESMqg"
+  ]
+ },
+ "100": {
+  "label": "warning--road-narrows-right--g2",
+  "evidence": [
+   "lfEnqAbtKwz6W8fOM67P8A",
+   "_5qMgv0KV9yJj_cxTGUcvA",
+   "fw-0Ipw6nhtxIQithQwcTw"
+  ]
+ },
+ "386": {
+  "label": "regulatory--keep-right--g6",
+  "evidence": [
+   "lfEnqAbtKwz6W8fOM67P8A",
+   "p1UPwgzaDHps07Q06eLPyw"
+  ]
+ },
+ "263": {
+  "label": "regulatory--turn-left--g3",
+  "evidence": [
+   "lfEnqAbtKwz6W8fOM67P8A",
+   "W7swkRvaX3DDR3STdRkBbw"
+  ]
+ },
+ "296": {
+  "label": "complementary--priority-route-at-intersection--g1",
+  "evidence": [
+   "-plT-QlD2MdIIbEnN0RnNg",
+   "eYe1UTUD1pByQPpyw362eg"
+  ]
+ },
+ "398": {
+  "label": "complementary--extent-of-prohibition-area-both-direction--g1",
+  "evidence": [
+   "jbIiemmKiB3B9MU0Pkm4-g",
+   "VlOnzJVUmQltrMob38i8gw"
+  ]
+ },
+ "364": {
+  "label": "warning--dual-lanes-right-turn-or-go-straight--g1",
+  "evidence": [
+   "SlXLdmE-tR0N0ic2N_qYtQ"
+  ]
+ },
+ "399": {
+  "label": "regulatory--maximum-speed-limit-100--g3",
+  "evidence": [
+   "SlXLdmE-tR0N0ic2N_qYtQ",
+   "uADYvI04o1sM26D9QhC6QA"
+  ]
+ },
+ "17": {
+  "label": "regulatory--no-right-turn--g1",
+  "evidence": [
+   "2PGxMGj3khquZwlIeWicEA",
+   "MRmxSdtzKHEw4lgHbFHBMg",
+   "GeF_KMa9nRVGHlQirklWvg",
+   "XbbP3dY9GObIHco62hi5og",
+   "zDLfP14QYut5-bVPkBgqnA",
+   "IEMJ962t14NY7dWzKupX9A",
+   "ecbb9I_-mH-Nr1KCd71V3g"
+  ]
+ },
+ "328": {
+  "label": "complementary--go-right--g1",
+  "evidence": [
+   "2PGxMGj3khquZwlIeWicEA",
+   "lw9aZz-8aC8mY29n3iV7WA",
+   "1vzkPzPheD6Lz4pOHmMt_Q",
+   "tQEuHAeyTJi7BRwgXBZvdQ",
+   "TXEH_OzeKG5cWIfXCAjpuw"
+  ]
+ },
+ "289": {
+  "label": "regulatory--no-bicycles--g3",
+  "evidence": [
+   "BBP5QkBqPfZHslwMBKVGSA",
+   "JDUGwxF3FA0LOG5cukTzXA"
+  ]
+ },
+ "32": {
+  "label": "regulatory--no-pedestrians--g2",
+  "evidence": [
+   "VgOWEqOwzuZUSm78coBQ7Q",
+   "zaZHSuNp_Rwyhx_OzQe6Ow",
+   "1V8bxnVcrdDWg_1urqVTJA",
+   "P4fZ_8wzlsjROVcO1TpsqA"
+  ]
+ },
+ "353": {
+  "label": "regulatory--left-turn-yield-on-green--g1",
+  "evidence": [
+   "VgOWEqOwzuZUSm78coBQ7Q",
+   "O9EbzVtGttnS08lDDuqmbw"
+  ]
+ },
+ "356": {
+  "label": "information--emergency-facility--g2",
+  "evidence": [
+   "kDluEgGaTeY0pUarwexEog",
+   "-0c_X2o4E_Q38fWHFWAvqg"
+  ]
+ },
+ "19": {
+  "label": "regulatory--road-closed--g1",
+  "evidence": [
+   "MMNi2Zje3LCzE1O9cESMqg",
+   "Vpm0yiQ0r-NMROvgTApv2A"
+  ]
+ },
+ "211": {
+  "label": "regulatory--maximum-speed-limit-80--g1",
+  "evidence": [
+   "MMNi2Zje3LCzE1O9cESMqg",
+   "KdJYoxfetgGdk9q7oiqXAw",
+   "dPrqpg-48a6EbviI_oakxw",
+   "g2UOLleCYEUdp97wttxFVQ",
+   "RraSBQQdQldFdWwduSZL4w",
+   "RJsO7TipCyjYsV0b6lptjQ"
+  ]
+ },
+ "212": {
+  "label": "warning--curve-right--g2",
+  "evidence": [
+   "MMNi2Zje3LCzE1O9cESMqg",
+   "dacVnfAU7HatqWaGF1XtHg",
+   "hMZPoAv3RNB4ZBYdF3op4w",
+   "p1UPwgzaDHps07Q06eLPyw",
+   "ho74fA5PGGKlG865g8VKSw"
+  ]
+ },
+ "278": {
+  "label": "complementary--trucks-turn-right--g1",
+  "evidence": [
+   "05bV-y1qKJVHUiHUbNYqng",
+   "6kSr4DMHtd9bN1CI7NjVLA"
+  ]
+ },
+ "67": {
+  "label": "information--end-of-limited-access-road--g1",
+  "evidence": [
+   "05bV-y1qKJVHUiHUbNYqng"
+  ]
+ },
+ "73": {
+  "label": "regulatory--turn-left--g1",
+  "evidence": [
+   "STsYzHAYzOBdeDvm6VWSmA",
+   "PesuZ84mPpwhWWosEu2Njw",
+   "GGcHU7xAjUJWkVmgFJkQ_g"
+  ]
+ },
+ "290": {
+  "label": "regulatory--no-heavy-goods-vehicles--g5",
+  "evidence": [
+   "DGapqLI88e4S3PhabAITcw",
+   "E6Rh5BUxb1Dc249D6FBu4Q"
+  ]
+ },
+ "190": {
+  "label": "regulatory--stop--g2",
+  "evidence": [
+   "5gak-Nw7quDIPHVGURBV_A",
+   "1V8bxnVcrdDWg_1urqVTJA",
+   "Zl2QRNe9uhCFYuev62EhlA"
+  ]
+ },
+ "44": {
+  "label": "information--pedestrians-crossing--g2",
+  "evidence": [
+   "5gak-Nw7quDIPHVGURBV_A",
+   "74GPla4PSbHjYgDfKmDhxA"
+  ]
+ },
+ "377": {
+  "label": "regulatory--reversible-lanes--g2",
+  "evidence": [
+   "_5qMgv0KV9yJj_cxTGUcvA",
+   "TtvkiedsWlvs38PpJ8_GKA"
+  ]
+ },
+ "242": {
+  "label": "information--hospital--g1",
+  "evidence": [
+   "vWYOHx4MFlBGICsodNjFGg",
+   "mpGFGdR5TKRxCssELA-mWg"
+  ]
+ },
+ "38": {
+  "label": "regulatory--maximum-speed-limit-70--g1",
+  "evidence": [
+   "NqIRKd1yUSmuVr_Q8xa3Jw",
+   "zoUMSZg6ygzt649q3GM_5Q",
+   "1pg9iLh9nq5Tdi_6RVeCog"
+  ]
+ },
+ "280": {
+  "label": "regulatory--maximum-speed-limit-40--g1",
+  "evidence": [
+   "ilOUxuy9DN0ci1pC1B_HFg",
+   "vqfm6OtdO5GzixfbtyM-WQ",
+   "1V8bxnVcrdDWg_1urqVTJA",
+   "74GPla4PSbHjYgDfKmDhxA",
+   "pxPXxilz3Rer6HUQtNroHg",
+   "Q9oErRjp5Aat93ZKxCxpYg",
+   "ELh6r1P_9Bl6dImYt1ev3Q"
+  ]
+ },
+ "54": {
+  "label": "regulatory--go-straight-or-turn-right--g3",
+  "evidence": [
+   "JBX_i0qsnM_IE5Ej3J-eUg",
+   "R5y9ZwvSpK6LiS2bvBmvGw"
+  ]
+ },
+ "200": {
+  "label": "regulatory--end-of-no-parking--g1",
+  "evidence": [
+   "IeJ-xPUn1HcznwopSMwL_w"
+  ]
+ },
+ "48": {
+  "label": "complementary--distance--g3",
+  "evidence": [
+   "IeJ-xPUn1HcznwopSMwL_w",
+   "XyWyQ5WTq2-0Tw3CprQRvg",
+   "P4fZ_8wzlsjROVcO1TpsqA"
+  ]
+ },
+ "199": {
+  "label": "regulatory--pass-on-either-side--g2",
+  "evidence": [
+   "W5pt_B4b_rh8fEpB-MPYbg",
+   "RP9AmeL1y-6prqwOR-v0dg"
+  ]
+ },
+ "285": {
+  "label": "complementary--chevron-right--g4",
+  "evidence": [
+   "tyzzbUbmUhe0DNZl3bGwNA",
+   "_rVJxDw07Ye-PdgTkYogdw"
+  ]
+ },
+ "42": {
+  "label": "information--road-bump--g1",
+  "evidence": [
+   "PesuZ84mPpwhWWosEu2Njw",
+   "pX7EA-6-mRtUDiSsRihwJA"
+  ]
+ },
+ "246": {
+  "label": "regulatory--do-not-stop-on-tracks--g1",
+  "evidence": [
+   "lw9aZz-8aC8mY29n3iV7WA"
+  ]
+ },
+ "360": {
+  "label": "regulatory--keep-right--g2",
+  "evidence": [
+   "jdlYmwo1tv_PPmj5z1qbdw",
+   "Mv4vcBxRgd5XQshFyl0VHA"
+  ]
+ },
+ "226": {
+  "label": "information--parking--g3",
+  "evidence": [
+   "jdlYmwo1tv_PPmj5z1qbdw",
+   "GeF_KMa9nRVGHlQirklWvg",
+   "gIoiTo3C-_xfJhfz6QrtVA"
+  ]
+ },
+ "36": {
+  "label": "regulatory--go-straight-or-turn-left--g3",
+  "evidence": [
+   "W7swkRvaX3DDR3STdRkBbw",
+   "xQ25lSaRYSqr7UyYV2ROpA",
+   "2Jiqk5mEH-UNzW2zxD_jOA"
+  ]
+ },
+ "195": {
+  "label": "regulatory--no-parking--g5",
+  "evidence": [
+   "W7swkRvaX3DDR3STdRkBbw",
+   "zaZHSuNp_Rwyhx_OzQe6Ow",
+   "q1u4Vauh3yl-yXqHuHss_A",
+   "83lTGQSBXkbzdzypu6DGhw"
+  ]
+ },
+ "322": {
+  "label": "regulatory--no-bicycles--g1",
+  "evidence": [
+   "W7swkRvaX3DDR3STdRkBbw",
+   "V2RQYyOcnWAwZFyUtWE-Mw"
+  ]
+ },
+ "107": {
+  "label": "warning--railroad-crossing--g1",
+  "evidence": [
+   "MRmxSdtzKHEw4lgHbFHBMg",
+   "kF0dJOroLxcRNiABi8bHWg"
+  ]
+ },
+ "161": {
+  "label": "warning--slippery-road-surface--g2",
+  "evidence": [
+   "-T-QH1EPfwEkJqW2EnPzFA",
+   "XyWyQ5WTq2-0Tw3CprQRvg",
+   "mn4Xc3lHgTuCPqUNYAzOyA"
+  ]
+ },
+ "381": {
+  "label": "regulatory--maximum-speed-limit-55--g2",
+  "evidence": [
+   "-T-QH1EPfwEkJqW2EnPzFA",
+   "Krw9J_xtMijTguGt97jRAA"
+  ]
+ },
+ "207": {
+  "label": "regulatory--no-overtaking--g1",
+  "evidence": [
+   "B4It6Q3HQAtJH03RpFEA3g",
+   "KdJYoxfetgGdk9q7oiqXAw",
+   "oJ1IC-tB_cyrT85xtM-W5g"
+  ]
+ },
+ "80": {
+  "label": "warning--railroad-crossing--g4",
+  "evidence": [
+   "B4It6Q3HQAtJH03RpFEA3g"
+  ]
+ },
+ "52": {
+  "label": "regulatory--radar-enforced--g1",
+  "evidence": [
+   "UvcNMQnXNLimAQZYUr9JQg",
+   "BIuOGqNrBaOGLIDFsidtTg"
+  ]
+ },
+ "65": {
+  "label": "regulatory--maximum-speed-limit-30--g3",
+  "evidence": [
+   "VlOnzJVUmQltrMob38i8gw",
+   "bnNnyDS3rBNoLlVB2I7Y0A"
+  ]
+ },
+ "123": {
+  "label": "warning--junction-with-a-side-road-perpendicular-left--g3",
+  "evidence": [
+   "XyWyQ5WTq2-0Tw3CprQRvg",
+   "_-5fzPuuGg5amLCFOi_X_A",
+   "AJzWYvGE3veCfvvGj1jt1g"
+  ]
+ },
+ "174": {
+  "label": "regulatory--give-way-to-oncoming-traffic--g1",
+  "evidence": [
+   "GEDwEL5v9Ero1AQZ1NkwdQ",
+   "bkmlNXHmSbH-ZiuR7B33Xg"
+  ]
+ },
+ "151": {
+  "label": "warning--school-zone--g2",
+  "evidence": [
+   "Rwjf55oKZ0hM0U8OkU8OOA",
+   "mI1IN4DiSq-QZjOiF_SQ1g"
+  ]
+ },
+ "310": {
+  "label": "regulatory--stop--g10",
+  "evidence": [
+   "okt6OJTTyzpuWTyba1nW-w"
+  ]
+ },
+ "179": {
+  "label": "warning--crossroads--g3",
+  "evidence": [
+   "vqfm6OtdO5GzixfbtyM-WQ",
+   "SbqucsyKmv1qjfm6MkLN9Q",
+   "GPvA9n41dIF6hbriUaFmgA",
+   "szhFNTf7XqPEiWqsV1zqcg"
+  ]
+ },
+ "370": {
+  "label": "warning--divided-highway-ends--g2",
+  "evidence": [
+   "vqfm6OtdO5GzixfbtyM-WQ",
+   "MpWCclLaacvZNo6u3Tg97g"
+  ]
+ },
+ "307": {
+  "label": "warning--traffic-merges-left--g1",
+  "evidence": [
+   "1XCl12PVgq5T4uNPghr7Bg",
+   "Ksh644jJ5c1jXdwN4an6jg"
+  ]
+ },
+ "323": {
+  "label": "warning--wild-animals--g1",
+  "evidence": [
+   "KdJYoxfetgGdk9q7oiqXAw",
+   "k_faObPmlYxIYKhVtIYavw"
+  ]
+ },
+ "308": {
+  "label": "regulatory--no-overtaking-by-heavy-goods-vehicles--g1",
+  "evidence": [
+   "zoUMSZg6ygzt649q3GM_5Q",
+   "ecbb9I_-mH-Nr1KCd71V3g"
+  ]
+ },
+ "293": {
+  "label": "regulatory--turn-right-ahead--g1",
+  "evidence": [
+   "T1oUmczUqvX4ougJukIqsg",
+   "cmPPtyBT_mlbazwRnkmIxQ",
+   "r41kCam07qb8X4U_gHv5cA"
+  ]
+ },
+ "47": {
+  "label": "regulatory--end-of-speed-limit-zone--g1",
+  "evidence": [
+   "T1oUmczUqvX4ougJukIqsg",
+   "SlEL2jxMjRKyaPnAievtqQ"
+  ]
+ },
+ "184": {
+  "label": "warning--railroad-intersection--g4",
+  "evidence": [
+   "_-5fzPuuGg5amLCFOi_X_A",
+   "nKnB1XslPrM0jf-zYX8nQw"
+  ]
+ },
+ "49": {
+  "label": "warning--road-bump--g2",
+  "evidence": [
+   "CGVH2gc3hYfRbpzQHe906g",
+   "5EQRRn03_jzmkwc3QSggDQ",
+   "UizlThzWxyk9SB839LGhOQ",
+   "qjHjiLOORiudpMw_cLrMdw"
+  ]
+ },
+ "152": {
+  "label": "warning--children--g2",
+  "evidence": [
+   "CGVH2gc3hYfRbpzQHe906g",
+   "AyFgP79d7ctTkBu3Ww_DDw",
+   "jz9ydBI3G46OM_DSDxRI2Q"
+  ]
+ },
+ "232": {
+  "label": "warning--turn-left--g1",
+  "evidence": [
+   "dPrqpg-48a6EbviI_oakxw",
+   "4dlBQZ-mab5Om1hjwJqbLw"
+  ]
+ },
+ "20": {
+  "label": "warning--accidental-area-unsure--g2",
+  "evidence": [
+   "dPrqpg-48a6EbviI_oakxw"
+  ]
+ },
+ "241": {
+  "label": "warning--uneven-road--g6",
+  "evidence": [
+   "Ebr3VvM3DDYgwpJjcTENnA",
+   "mnZRM39jvRtal9jNXWPZlw"
+  ]
+ },
+ "223": {
+  "label": "regulatory--maximum-speed-limit-90--g1",
+  "evidence": [
+   "KrQb_uFS2xTdKLaycpWqRQ",
+   "u8DkdaQH03MFMUI16HMKNA",
+   "mHlOllAsheTdpHTPpwaSww",
+   "t-7R_EWFsIYDCEL8GUA3PQ",
+   "e0oTg5Mpa-zlklhAA_brPA",
+   "ecbb9I_-mH-Nr1KCd71V3g"
+  ]
+ },
+ "97": {
+  "label": "complementary--tow-away-zone--g1",
+  "evidence": [
+   "QD59pSgakGJW971DAyczYQ",
+   "keyhs1BEIbv95p4KA22NOQ"
+  ]
+ },
+ "24": {
+  "label": "complementary--except-bicycles--g1",
+  "evidence": [
+   "krLEQ44x2fhXXBX73I0q-g"
+  ]
+ },
+ "175": {
+  "label": "complementary--maximum-speed-limit-25--g1",
+  "evidence": [
+   "_4k5T-etCvv0YHrTKDPWkA",
+   "UizlThzWxyk9SB839LGhOQ",
+   "nUCiGWfxIUhAtSftE_10Lw"
+  ]
+ },
+ "139": {
+  "label": "warning--hairpin-curve-right--g1",
+  "evidence": [
+   "_4k5T-etCvv0YHrTKDPWkA",
+   "2NVkqzIUk9OvenTLM4BN4w"
+  ]
+ },
+ "340": {
+  "label": "complementary--distance--g1",
+  "evidence": [
+   "bp-7mg9UTFcEAdoNToJ-hw",
+   "jQi48ElTaGpuxCbj6xW_Mg",
+   "OafdEDCinyTIB-LfSIIE_Q"
+  ]
+ },
+ "92": {
+  "label": "regulatory--maximum-speed-limit-60--g1",
+  "evidence": [
+   "7yqz8KpXRo4vayxrWRPFaA",
+   "XbbP3dY9GObIHco62hi5og"
+  ]
+ },
+ "176": {
+  "label": "information--end-of-motorway--g1",
+  "evidence": [
+   "7yqz8KpXRo4vayxrWRPFaA",
+   "yEIIZyVp1ydBign4S-51sQ"
+  ]
+ },
+ "1": {
+  "label": "warning--bicycles-crossing--g3",
+  "evidence": [
+   "g2UOLleCYEUdp97wttxFVQ"
+  ]
+ },
+ "292": {
+  "label": "warning--traffic-signals--g2",
+  "evidence": [
+   "xQ25lSaRYSqr7UyYV2ROpA",
+   "F0Mu9lgFtDjjABJAoyv5TA",
+   "4KXEPB-rT2e8wbBmgTS88w"
+  ]
+ },
+ "344": {
+  "label": "information--airport--g2",
+  "evidence": [
+   "mpGFGdR5TKRxCssELA-mWg",
+   "LwvFFaviw1j2fGFjrqA5Qw"
+  ]
+ },
+ "0": {
+  "label": "regulatory--no-stopping--g2",
+  "evidence": [
+   "GeF_KMa9nRVGHlQirklWvg",
+   "pxPXxilz3Rer6HUQtNroHg"
+  ]
+ },
+ "326": {
+  "label": "warning--curve-right--g1",
+  "evidence": [
+   "X0IkHf4hyDyWv9jdL25uXQ",
+   "zsK-ebAUdv1nDg7mrKtG4g"
+  ]
+ },
+ "257": {
+  "label": "warning--slippery-road-surface--g1",
+  "evidence": [
+   "X0IkHf4hyDyWv9jdL25uXQ",
+   "JtSmemMyWi2ZrOLgI4Fqcg"
+  ]
+ },
+ "283": {
+  "label": "warning--crossroads-with-priority-to-the-right--g1",
+  "evidence": [
+   "pmavaw1IR8TXNsoMiDHVaQ"
+  ]
+ },
+ "358": {
+  "label": "warning--railroad-crossing-without-barriers--g4",
+  "evidence": [
+   "SbqucsyKmv1qjfm6MkLN9Q",
+   "k-l4lwY5MJBS-kVtk6Uaiw"
+  ]
+ },
+ "28": {
+  "label": "complementary--chevron-left--g4",
+  "evidence": [
+   "xPQ9t33w7gtvCvw_NjES-g",
+   "_rVJxDw07Ye-PdgTkYogdw"
+  ]
+ },
+ "46": {
+  "label": "warning--turn-right--g1",
+  "evidence": [
+   "i9_n-nilMNrT9zwwhOpiXQ",
+   "hFBvMT4u4N_xkM7Ij3gqSA",
+   "WzcUIP48nSqy-7Lxz8n42Q",
+   "F7AmQs94gOu5bj7q6r1usA"
+  ]
+ },
+ "396": {
+  "label": "complementary--maximum-speed-limit-20--g1",
+  "evidence": [
+   "i9_n-nilMNrT9zwwhOpiXQ",
+   "A_YcbQl2c5oANht1KcDrfA"
+  ]
+ },
+ "227": {
+  "label": "complementary--both-directions--g1",
+  "evidence": [
+   "1vzkPzPheD6Lz4pOHmMt_Q",
+   "TGoqii8gRewDLM8ZgpCBnQ"
+  ]
+ },
+ "248": {
+  "label": "regulatory--maximum-speed-limit-45--g3",
+  "evidence": [
+   "LwvFFaviw1j2fGFjrqA5Qw",
+   "K3pFJsnk0c62P407yyUd0g"
+  ]
+ },
+ "57": {
+  "label": "regulatory--do-not-block-intersection--g1",
+  "evidence": [
+   "xBR6-ofMY-i0BU7rcO4Iwg",
+   "TXEH_OzeKG5cWIfXCAjpuw",
+   "SRGHmy5hdxYksmtIJGK4fQ"
+  ]
+ },
+ "72": {
+  "label": "regulatory--end-of-prohibition--g1",
+  "evidence": [
+   "SKcW2OTDpm9U65oPb63irw",
+   "4FOBsRTOHSYxlM9mjAmUHw"
+  ]
+ },
+ "120": {
+  "label": "warning--junction-with-a-side-road-perpendicular-left--g1",
+  "evidence": [
+   "oJ1IC-tB_cyrT85xtM-W5g",
+   "blDYU3QJjSpX6Q8NgWxoFA"
+  ]
+ },
+ "252": {
+  "label": "regulatory--priority-over-oncoming-vehicles--g1",
+  "evidence": [
+   "XoMKxX2YujTqXPLcSTB6-Q"
+  ]
+ },
+ "243": {
+  "label": "regulatory--no-parking-or-no-stopping--g1",
+  "evidence": [
+   "zDLfP14QYut5-bVPkBgqnA",
+   "zNQtmfJq8TIOU1uFKv86og"
+  ]
+ },
+ "91": {
+  "label": "warning--texts--g2",
+  "evidence": [
+   "X-OzAsqoT78S1tzWUq3Bpw",
+   "zqPbfoP06Pq4vYXyTO-XLA"
+  ]
+ },
+ "141": {
+  "label": "warning--roundabout--g1",
+  "evidence": [
+   "O8_vXtkrVg3Y_ysXhpFYcQ",
+   "_Txh-lJrxkapjY6rv5CPYw"
+  ]
+ },
+ "255": {
+  "label": "complementary--obstacle-delineator--g1",
+  "evidence": [
+   "RraSBQQdQldFdWwduSZL4w",
+   "0y4K4tmQ7-3kFCx9dmky8A"
+  ]
+ },
+ "37": {
+  "label": "warning--curve-left--g2",
+  "evidence": [
+   "Et7LdSzGRb22VXlWWD1Bog",
+   "XciCtDF9gPrbPQ8LNTPkmQ",
+   "9PeO_PnYTegIozVuQsgUcA",
+   "N8T4RJt_dSjiOeiFRxGPxg",
+   "2uTjeyyyke3C2LTJbxWWjw",
+   "7lViCQ36Sj4dqigMc5dMTw",
+   "ituIRsKZMkNJu5FjJVoo2Q",
+   "xStiaQ1OskThKPLjsE3N4Q"
+  ]
+ },
+ "392": {
+  "label": "complementary--maximum-speed-limit-50--g1",
+  "evidence": [
+   "Et7LdSzGRb22VXlWWD1Bog"
+  ]
+ },
+ "379": {
+  "label": "regulatory--no-left-turn--g2",
+  "evidence": [
+   "xR1I_6IrKs9SvwGNofo0_w",
+   "-nJvN0qv_YvfdxP2Vk-T0A"
+  ]
+ },
+ "316": {
+  "label": "regulatory--maximum-speed-limit-110--g1",
+  "evidence": [
+   "u8DkdaQH03MFMUI16HMKNA",
+   "t-7R_EWFsIYDCEL8GUA3PQ",
+   "f0VnOoABmXCNSJz1NquPFw",
+   "ecbb9I_-mH-Nr1KCd71V3g"
+  ]
+ },
+ "238": {
+  "label": "information--children--g1",
+  "evidence": [
+   "Zl2QRNe9uhCFYuev62EhlA",
+   "8NVYED-0LVuJtgLjTT34cg"
+  ]
+ },
+ "271": {
+  "label": "complementary--keep-left--g1",
+  "evidence": [
+   "J3YyZyk18FmEiuZjSw0vhA",
+   "uTb256-HZqiXEKz_xGlihQ",
+   "mI1IN4DiSq-QZjOiF_SQ1g",
+   "6ruEi2QO1hESXRYN32XcFg"
+  ]
+ },
+ "53": {
+  "label": "regulatory--no-motorcycles--g2",
+  "evidence": [
+   "eu41Q3GwQVpJrJXCCZxAwg",
+   "2Jiqk5mEH-UNzW2zxD_jOA"
+  ]
+ },
+ "209": {
+  "label": "information--bus-stop--g1",
+  "evidence": [
+   "pjh5_WdUQHEcEFA-Q5YEIg",
+   "1fsMKVlYg-nOYtsYUcpRuQ"
+  ]
+ },
+ "149": {
+  "label": "warning--road-widens-right--g1",
+  "evidence": [
+   "kBVg8XIdz505xShZNrTJWw",
+   "4dlBQZ-mab5Om1hjwJqbLw"
+  ]
+ },
+ "333": {
+  "label": "complementary--maximum-speed-limit-35--g1",
+  "evidence": [
+   "VmBsqaKQ_5uOciD3dNIsbw",
+   "ku_zZRccWnkjEfs64eXjkA"
+  ]
+ },
+ "225": {
+  "label": "warning--winding-road-first-right--g1",
+  "evidence": [
+   "VmBsqaKQ_5uOciD3dNIsbw",
+   "mn4Xc3lHgTuCPqUNYAzOyA",
+   "ku_zZRccWnkjEfs64eXjkA"
+  ]
+ },
+ "250": {
+  "label": "warning--double-curve-first-left--g1",
+  "evidence": [
+   "qa9mDfhNVuWxNnORc2lVNQ",
+   "A9vkOef0Ld83Ed-ZxmRhIg"
+  ]
+ },
+ "373": {
+  "label": "regulatory--no-overtaking--g2",
+  "evidence": [
+   "rqdqHsHQbeRxcSeHwrBmeA",
+   "GPvA9n41dIF6hbriUaFmgA"
+  ]
+ },
+ "5": {
+  "label": "complementary--maximum-speed-limit-30--g1",
+  "evidence": [
+   "hFBvMT4u4N_xkM7Ij3gqSA",
+   "yJqqf9nZSe6Nsp1LLlmSBw"
+  ]
+ },
+ "94": {
+  "label": "information--safety-area--g2",
+  "evidence": [
+   "dacVnfAU7HatqWaGF1XtHg",
+   "HmXcvR-_iEbAd7f0npq2MA"
+  ]
+ },
+ "268": {
+  "label": "complementary--maximum-speed-limit-70--g1",
+  "evidence": [
+   "hMZPoAv3RNB4ZBYdF3op4w",
+   "mx2UPPlixh9t9dCJeTD-5Q"
+  ]
+ },
+ "274": {
+  "label": "complementary--chevron-left--g3",
+  "evidence": [
+   "Nib0aEaSwWNMHnZbdhW07Q",
+   "GGcHU7xAjUJWkVmgFJkQ_g",
+   "k_faObPmlYxIYKhVtIYavw"
+  ]
+ },
+ "144": {
+  "label": "information--disabled-persons--g1",
+  "evidence": [
+   "q1u4Vauh3yl-yXqHuHss_A",
+   "qjHjiLOORiudpMw_cLrMdw"
+  ]
+ },
+ "275": {
+  "label": "complementary--maximum-speed-limit-55--g1",
+  "evidence": [
+   "8PxZYAKNUZ-TM4CSl6jubw",
+   "Xt9n18szTQ1j_7bEDZmr_g"
+  ]
+ },
+ "2": {
+  "label": "warning--double-curve-first-left--g2",
+  "evidence": [
+   "8PxZYAKNUZ-TM4CSl6jubw",
+   "vze6Eanz9oyh1_inoSmX8A"
+  ]
+ },
+ "3": {
+  "label": "complementary--maximum-speed-limit-15--g1",
+  "evidence": [
+   "WzcUIP48nSqy-7Lxz8n42Q",
+   "F7AmQs94gOu5bj7q6r1usA"
+  ]
+ },
+ "244": {
+  "label": "regulatory--end-of-bicycles-only--g1",
+  "evidence": [
+   "CpRew4r2no9DQXySBSzvUw",
+   "8NXN21n9ClVZnRQ25L0u4A"
+  ]
+ },
+ "119": {
+  "label": "warning--junction-with-a-side-road-acute-left--g1",
+  "evidence": [
+   "SBaS3xzritlx77dDw6g8TQ",
+   "LKdKNZYwZz0Pp2z3hDoL2g"
+  ]
+ },
+ "171": {
+  "label": "complementary--one-direction-right--g1",
+  "evidence": [
+   "SBaS3xzritlx77dDw6g8TQ",
+   "LEP1wvo4CKbw5XsJO1iDBw"
+  ]
+ },
+ "157": {
+  "label": "regulatory--go-straight--g3",
+  "evidence": [
+   "ZF2CvU1Ywndz58iNRF6avg"
+  ]
+ },
+ "224": {
+  "label": "regulatory--maximum-speed-limit-led-80--g1",
+  "evidence": [
+   "Xruc7IhjE42Facs0E5-8Fg",
+   "xStiaQ1OskThKPLjsE3N4Q"
+  ]
+ },
+ "371": {
+  "label": "warning--winding-road-first-left--g1",
+  "evidence": [
+   "Xt9n18szTQ1j_7bEDZmr_g",
+   "LAVXoG1HuMhaCksTeLhQAQ"
+  ]
+ },
+ "177": {
+  "label": "warning--playground--g1",
+  "evidence": [
+   "RoElinr-LF0e9WOWRmJxTw",
+   "M6_VAgMZTn6jy4QVYtZ-8Q"
+  ]
+ },
+ "298": {
+  "label": "information--trailer-camping--g1",
+  "evidence": [
+   "AJzWYvGE3veCfvvGj1jt1g",
+   "ICDO5cCqgi069G-IZevDrQ"
+  ]
+ },
+ "397": {
+  "label": "warning--kangaloo-crossing--g1",
+  "evidence": [
+   "QFHtgru9zNjUgTbOue3eBA",
+   "iB5CoyUJL0IuxDjL2gNYMg"
+  ]
+ },
+ "126": {
+  "label": "warning--wombat-crossing--g1",
+  "evidence": [
+   "QFHtgru9zNjUgTbOue3eBA"
+  ]
+ },
+ "173": {
+  "label": "warning--junction-with-a-side-road-perpendicular-right--g1",
+  "evidence": [
+   "-rl1GJIbQtCoL46KeX1WcQ",
+   "hrqoOjVfGti6tlJy2ItBBA"
+  ]
+ },
+ "220": {
+  "label": "warning--road-widens--g1",
+  "evidence": [
+   "w67Ea5rdd0sO-sMOiw8vwg",
+   "p91y_8p2nKtE0t1bt0AgFA"
+  ]
+ },
+ "208": {
+  "label": "complementary--maximum-speed-limit-75--g1",
+  "evidence": [
+   "XciCtDF9gPrbPQ8LNTPkmQ",
+   "9PeO_PnYTegIozVuQsgUcA"
+  ]
+ },
+ "288": {
+  "label": "warning--falling-rocks-or-debris-right--g2",
+  "evidence": [
+   "lMC-joCZ-5tfoTUiAVKmHg",
+   "2uTjeyyyke3C2LTJbxWWjw"
+  ]
+ },
+ "385": {
+  "label": "information--end-of-built-up-area--g1",
+  "evidence": [
+   "1pg9iLh9nq5Tdi_6RVeCog",
+   "eV_8Ul79nGytAOKSafe5xg"
+  ]
+ },
+ "218": {
+  "label": "complementary--pass-right--g1",
+  "evidence": [
+   "mHlOllAsheTdpHTPpwaSww",
+   "EHj2Jsgp6uHabLz7hFugNg"
+  ]
+ },
+ "110": {
+  "label": "warning--t-roads--g1",
+  "evidence": [
+   "mKrs6GIir7VWGzxRb8wvBg",
+   "oaxBBdXRgB79KhUHrGSRag"
+  ]
+ },
+ "150": {
+  "label": "regulatory--no-right-turn--g3",
+  "evidence": [
+   "SpmVUciv-zMqCAUxihb1NQ"
+  ]
+ },
+ "21": {
+  "label": "warning--roadworks--g4",
+  "evidence": [
+   "kazYrJbBh1aompYD5TVbJw",
+   "83lTGQSBXkbzdzypu6DGhw"
+  ]
+ },
+ "40": {
+  "label": "warning--railroad-crossing-without-barriers--g3",
+  "evidence": [
+   "fjFJlCAUVZDKZtVIDVt-eg",
+   "tQEuHAeyTJi7BRwgXBZvdQ"
+  ]
+ },
+ "96": {
+  "label": "regulatory--dual-path-pedestrians-and-bicycles--g1",
+  "evidence": [
+   "fjFJlCAUVZDKZtVIDVt-eg"
+  ]
+ },
+ "311": {
+  "label": "warning--divided-highway-ends--g1",
+  "evidence": [
+   "QuAzllRjzBmDU_eqh_M2pw",
+   "OGz96xNIRO8ahm9As_hoAA"
+  ]
+ },
+ "102": {
+  "label": "regulatory--maximum-speed-limit-100--g1",
+  "evidence": [
+   "I4Ahh3JT0XDaq6JWFkYi-w",
+   "vHAXKKU9NHOUpSKfTYscOA"
+  ]
+ },
+ "85": {
+  "label": "regulatory--no-overtaking--g5",
+  "evidence": [
+   "N8T4RJt_dSjiOeiFRxGPxg",
+   "ituIRsKZMkNJu5FjJVoo2Q"
+  ]
+ },
+ "77": {
+  "label": "regulatory--turn-right-ahead--g2",
+  "evidence": [
+   "fw-0Ipw6nhtxIQithQwcTw",
+   "2Jiqk5mEH-UNzW2zxD_jOA"
+  ]
+ },
+ "266": {
+  "label": "warning--roadworks--g3",
+  "evidence": [
+   "f0VnOoABmXCNSJz1NquPFw",
+   "1SYhdhjY4eja4AqhxsXrAw"
+  ]
+ },
+ "391": {
+  "label": "warning--falling-rocks-or-debris-right--g1",
+  "evidence": [
+   "jQi48ElTaGpuxCbj6xW_Mg",
+   "cAnB0pm7L1f7MckPhL0FNg"
+  ]
+ },
+ "352": {
+  "label": "regulatory--no-pedestrians--g3",
+  "evidence": [
+   "ZeQiNei74mJfCgeYZhaj_Q"
+  ]
+ },
+ "194": {
+  "label": "warning--trail-crossing--g2",
+  "evidence": [
+   "uTb256-HZqiXEKz_xGlihQ",
+   "6ruEi2QO1hESXRYN32XcFg"
+  ]
+ },
+ "354": {
+  "label": "regulatory--text-four-lines--g1",
+  "evidence": [
+   "bPMQph18mm3Y1RFaON6RlA",
+   "iY6mMIzamXk041CyfqpcTQ"
+  ]
+ },
+ "95": {
+  "label": "warning--texts--g1",
+  "evidence": [
+   "zqPbfoP06Pq4vYXyTO-XLA",
+   "nUCiGWfxIUhAtSftE_10Lw"
+  ]
+ },
+ "4": {
+  "label": "warning--double-curve-first-right--g1",
+  "evidence": [
+   "OafdEDCinyTIB-LfSIIE_Q",
+   "SzRcKKr-gZHxGZQWRJbnkQ"
+  ]
+ },
+ "76": {
+  "label": "regulatory--no-overtaking--g4",
+  "evidence": [
+   "Mv4vcBxRgd5XQshFyl0VHA",
+   "Q9oErRjp5Aat93ZKxCxpYg"
+  ]
+ },
+ "23": {
+  "label": "complementary--maximum-speed-limit-45--g1",
+  "evidence": [
+   "7lViCQ36Sj4dqigMc5dMTw",
+   "LAVXoG1HuMhaCksTeLhQAQ"
+  ]
+ },
+ "287": {
+  "label": "warning--t-roads--g2",
+  "evidence": [
+   "C0P2uRY3s0Y2sMSh3eCP9Q"
+  ]
+ },
+ "29": {
+  "label": "warning--pedestrians-crossing--g5",
+  "evidence": [
+   "pjuGGQLEjML1zdvL0k-DNQ",
+   "GeRu9HhUle87c0J4MvkOTw"
+  ]
+ },
+ "187": {
+  "label": "warning--hairpin-curve-left--g1",
+  "evidence": [
+   "2NVkqzIUk9OvenTLM4BN4w",
+   "ul0f3i3nk_wvEPNSv6zUOQ"
+  ]
+ },
+ "13": {
+  "label": "complementary--chevron-left--g5",
+  "evidence": [
+   "os243QER4KZJpvtVkAShMA",
+   "TpbI-FWYNczvMqTWdQCmug"
+  ]
+ },
+ "112": {
+  "label": "warning--traffic-signals--g3",
+  "evidence": [
+   "Pl68vbyHgNiXFZVvuPxtGQ",
+   "6XaHi0B1sTY8yAVwHmDJOg"
+  ]
+ },
+ "205": {
+  "label": "warning--railroad-crossing-with-barriers--g2",
+  "evidence": [
+   "52yMtAvUmumS2VHPd74wjw",
+   "az_RsevIRAZ0C5pJGdS3Ow"
+  ]
+ },
+ "165": {
+  "label": "warning--double-turn-first-right--g1",
+  "evidence": [
+   "yJqqf9nZSe6Nsp1LLlmSBw",
+   "A_YcbQl2c5oANht1KcDrfA"
+  ]
+ },
+ "89": {
+  "label": "warning--railroad-intersection--g3",
+  "evidence": [
+   "k-l4lwY5MJBS-kVtk6Uaiw",
+   "Wb5bqiWcAAKdjZ-vQWOOMw"
+  ]
+ },
+ "58": {
+  "label": "warning--junction-with-a-side-road-perpendicular-right--g3",
+  "evidence": [
+   "blDYU3QJjSpX6Q8NgWxoFA",
+   "YSaa7mHEeup-89iO2JZorg"
+  ]
+ },
+ "347": {
+  "label": "regulatory--no-turn-on-red--g1",
+  "evidence": [
+   "O9EbzVtGttnS08lDDuqmbw",
+   "_kCIkKTWrJZLNpew_n51Aw"
+  ]
+ },
+ "167": {
+  "label": "warning--roadworks--g2",
+  "evidence": [
+   "RJsO7TipCyjYsV0b6lptjQ",
+   "BXfTUPpi3TDR9PXPs_47jA"
+  ]
+ },
+ "335": {
+  "label": "warning--other-danger--g3",
+  "evidence": [
+   "szhFNTf7XqPEiWqsV1zqcg"
+  ]
+ },
+ "221": {
+  "label": "warning--narrow-bridge--g1",
+  "evidence": [
+   "eij9bSqNrSUyuKr99-52ew",
+   "A4gMfLuwqzwVFi04zCZpUA"
+  ]
+ },
+ "160": {
+  "label": "regulatory--no-motor-vehicles-except-motorcycles--g2",
+  "evidence": [
+   "4KT5w4vaRjw__633P9jG1w",
+   "JxSUGpZuZVoGvqe62e-nCQ"
+  ]
+ },
+ "314": {
+  "label": "warning--trams-crossing--g1",
+  "evidence": [
+   "3QVD-S1_0RtZ2CS13hkH8A"
+  ]
+ },
+ "43": {
+  "label": "warning--hairpin-curve-left--g3",
+  "evidence": [
+   "4XBvYtD-aLkc2VTgh9ru7Q"
+  ]
+ },
+ "357": {
+  "label": "warning--trucks-crossing--g1",
+  "evidence": [
+   "nKnB1XslPrM0jf-zYX8nQw",
+   "GDXgkx2ps-obamzyNZoi1A"
+  ]
+ },
+ "156": {
+  "label": "regulatory--no-straight-through--g2",
+  "evidence": [
+   "IEMJ962t14NY7dWzKupX9A"
+  ]
+ },
+ "217": {
+  "label": "warning--flaggers-in-road--g1",
+  "evidence": [
+   "3bE0sIS6DP-Y4Lo9SThVbA",
+   "nCx9Vf4SSf_8TXJaZcDwrA"
+  ]
+ },
+ "389": {
+  "label": "information--parking--g6",
+  "evidence": [
+   "eI0xkONzmVsFzEBTmu6YZQ",
+   "dEcb_j2rX7f9gmdLaeE1Ng"
+  ]
+ },
+ "387": {
+  "label": "warning--domestic-animals--g3",
+  "evidence": [
+   "ELh6r1P_9Bl6dImYt1ev3Q",
+   "1qfSh0XTjMBv6QvgE9aSaw"
+  ]
+ },
+ "59": {
+  "label": "regulatory--no-motor-vehicles--g4",
+  "evidence": [
+   "YeRoiyk3J_mTtpsYu07FnA"
+  ]
+ },
+ "168": {
+  "label": "warning--steep-ascent--g7",
+  "evidence": [
+   "rYjPp4N_qRm8CCYjf0kdVg",
+   "2FP4eIPvdA5XeHDxYw-0Uw"
+  ]
+ },
+ "256": {
+  "label": "warning--junction-with-a-side-road-perpendicular-left--g4",
+  "evidence": [
+   "-CfrqDFWc36stirhsXVMVw"
+  ]
+ },
+ "284": {
+  "label": "warning--traffic-signals--g4",
+  "evidence": [
+   "Zzsqe80_H1AH7jVuwoe7yQ"
+  ]
+ },
+ "281": {
+  "label": "warning--narrow-bridge--g3",
+  "evidence": [
+   "i0CcqQI1dFY0feaivIiONA",
+   "cEnRsvvbfmDldxUveKlVOw"
+  ]
+ },
+ "101": {
+  "label": "warning--texts--g3",
+  "evidence": [
+   "tu6gjZP_umtXf5QDnoNXFw",
+   "GVW19bRTEk5Uo9_NVBLQZg"
+  ]
+ },
+ "260": {
+  "label": "regulatory--u-turn--g1",
+  "evidence": [
+   "wYMv9dTxrITJ8lFVop05sQ",
+   "pvIAqH_FRcz6J_U2ShY14w",
+   "1qfSh0XTjMBv6QvgE9aSaw"
+  ]
+ },
+ "31": {
+  "label": "regulatory--stop-here-on-red-or-flashing-light--g1",
+  "evidence": [
+   "xaXnXqfteuk6zUkNKIHZsA",
+   "oVxq0NNaLShovukf6O_WRg",
+   "0cgh7Qt3MQ3EFd_pRUYikA"
+  ]
+ },
+ "121": {
+  "label": "regulatory--maximum-speed-limit-40--g6",
+  "evidence": [
+   "EbD0KE8x1jn29A9OUPssag"
+  ]
+ },
+ "279": {
+  "label": "warning--pedestrians-crossing--g12",
+  "evidence": [
+   "Gp4SsIL9L_sYy98JqKLxxA"
+  ]
+ },
+ "153": {
+  "label": "warning--horizontal-alignment-right--g1",
+  "evidence": [
+   "tcx77XjmEs92PweO9caI-g",
+   "8zSA4WJQYwPvwnfU6T_18w",
+   "LEP1wvo4CKbw5XsJO1iDBw"
+  ]
+ },
+ "134": {
+  "label": "regulatory--no-u-turn--g2",
+  "evidence": [
+   "54-znSZC7SDvAFK6AW2tgw"
+  ]
+ },
+ "299": {
+  "label": "regulatory--maximum-speed-limit-120--g1",
+  "evidence": [
+   "4Wwzo8VQ-_-Lmgkcyx5K7A",
+   "511TgZHgG4rE0Isz_-9t7A"
+  ]
+ },
+ "12": {
+  "label": "information--highway-exit--g1",
+  "evidence": [
+   "FkN1bt8ISXYewzNoeX-hbg",
+   "E4Fy3L5-MtBG3cXqDtpx6A"
+  ]
+ },
+ "196": {
+  "label": "regulatory--turn-right--g2",
+  "evidence": [
+   "MVVvYbPL14--6UBxV6RMsA"
+  ]
+ },
+ "30": {
+  "label": "regulatory--parking-restrictions--g2",
+  "evidence": [
+   "8o7Hh1ID4VV6tBsTfjB0zg"
+  ]
+ },
+ "122": {
+  "label": "regulatory--end-of-maximum-speed-limit-30--g2",
+  "evidence": [
+   "-2Hnw2nSUbYDcXRw_xQbjQ"
+  ]
+ },
+ "183": {
+  "label": "warning--domestic-animals--g1",
+  "evidence": [
+   "lnG9-kHsuHuifeX8XgDPMg",
+   "kFn9BekMxRp-a1IepNxBiQ"
+  ]
+ },
+ "83": {
+  "label": "warning--traffic-merges-left--g2",
+  "evidence": [
+   "v7pXyCSxheu3GqfcfMrPmg"
+  ]
+ },
+ "191": {
+  "label": "warning--railroad-crossing--g3",
+  "evidence": [
+   "W5FgZXHPl4C0bRPFC3gaQQ"
+  ]
+ },
+ "329": {
+  "label": "warning--horizontal-alignment-right--g3",
+  "evidence": [
+   "4bJR1OgQvi9M3oh3Oc8ywA"
+  ]
+ },
+ "348": {
+  "label": "warning--double-reverse-curve-right--g1",
+  "evidence": [
+   "6BNjjZPPaSTQJVX09K_FDg",
+   "XT2SnssS3by3FYqaZufCQA"
+  ]
+ },
+ "305": {
+  "label": "warning--pedestrians-crossing--g11",
+  "evidence": [
+   "TPryWNC4wBrtTy80Z5eG8w"
+  ]
+ },
+ "180": {
+  "label": "warning--road-narrows-right--g1",
+  "evidence": [
+   "VrVtqvZLVhl-3-NQJXRlNw"
+  ]
+ },
+ "133": {
+  "label": "regulatory--no-straight-through--g1",
+  "evidence": [
+   "3agipTLldLEBe7JIvhnv9g",
+   "dJEhLNHhuDiCunoqRcn4PA"
+  ]
+ },
+ "383": {
+  "label": "regulatory--no-vehicles-carrying-dangerous-goods--g1",
+  "evidence": [
+   "tmlrIXQabcmDZYwV0m3gHQ",
+   "dqkOomxPmxgbWMom5t_8qA"
+  ]
+ },
+ "74": {
+  "label": "warning--double-curve-first-right--g2",
+  "evidence": [
+   "i7COgAm4K7R5qw6S0KYpZw",
+   "YMKQBj3SpXTUsRm4oui5bA"
+  ]
+ },
+ "117": {
+  "label": "regulatory--maximum-speed-limit-25--g1",
+  "evidence": [
+   "x1fz_5lF5_SAdfW9Hc2xZA"
+  ]
+ },
+ "33": {
+  "label": "warning--railroad-crossing-with-barriers--g1",
+  "evidence": [
+   "J9sFZ8UGWWGk-V6URhSP2Q",
+   "fYxxTI6Dq6XFTSRt_-ZGkg"
+  ]
+ },
+ "302": {
+  "label": "warning--emergency-vehicles--g1",
+  "evidence": [
+   "k5-8oPdlX8BhmsCZqu4yYQ"
+  ]
+ },
+ "216": {
+  "label": "regulatory--no-bicycles--g2",
+  "evidence": [
+   "P4fZ_8wzlsjROVcO1TpsqA"
+  ]
+ },
+ "62": {
+  "label": "warning--pedestrian-stumble-train--g1",
+  "evidence": [
+   "r41kCam07qb8X4U_gHv5cA"
+  ]
+ },
+ "140": {
+  "label": "information--living-street--g1",
+  "evidence": [
+   "8JuzmHt--oio_MurUB7euA"
+  ]
+ },
+ "61": {
+  "label": "regulatory--no-turn-on-red--g2",
+  "evidence": [
+   "TXEH_OzeKG5cWIfXCAjpuw"
+  ]
+ },
+ "132": {
+  "label": "regulatory--no-turns--g1",
+  "evidence": [
+   "SRGHmy5hdxYksmtIJGK4fQ"
+  ]
+ },
+ "84": {
+  "label": "regulatory--turning-vehicles-yield-to-pedestrians--g1",
+  "evidence": [
+   "Yoc4sFeMJjEbVvRKe9_RQg"
+  ]
+ },
+ "166": {
+  "label": "regulatory--roundabout--g2",
+  "evidence": [
+   "dJEhLNHhuDiCunoqRcn4PA"
+  ]
+ },
+ "192": {
+  "label": "complementary--one-direction-left--g1",
+  "evidence": [
+   "jz9ydBI3G46OM_DSDxRI2Q",
+   "w4WroKRDIUoeD3pgTQ9Ghw"
+  ]
+ },
+ "277": {
+  "label": "regulatory--no-hawkers--g1",
+  "evidence": [
+   "cslSvhTkkvMBh-bH7kSK8Q"
+  ]
+ },
+ "245": {
+  "label": "warning--bicycles-crossing--g2",
+  "evidence": [
+   "ho74fA5PGGKlG865g8VKSw"
+  ]
+ },
+ "341": {
+  "label": "information--telephone--g1",
+  "evidence": [
+   "fWPqgNcjLk7abttCERtF2A"
+  ]
+ },
+ "25": {
+  "label": "warning--falling-rocks-or-debris-right--g4",
+  "evidence": [
+   "LuTJIzDYgbXC-Q5MEBZ7zw"
+  ]
+ },
+ "380": {
+  "label": "warning--pedestrians-crossing--g9",
+  "evidence": [
+   "gIoiTo3C-_xfJhfz6QrtVA"
+  ]
+ },
+ "146": {
+  "label": "warning--junction-with-a-side-road-acute-right--g1",
+  "evidence": [
+   "4-bEQ-G3h2mph2t4LmqrUg",
+   "vZicAhFODM_Tcq9zOUZMoA"
+  ]
+ },
+ "129": {
+  "label": "regulatory--end-of-maximum-speed-limit-70--g2",
+  "evidence": [
+   "ksuyhsxxQls0b0rXEsGaag"
+  ]
+ },
+ "186": {
+  "label": "complementary--maximum-speed-limit-40--g1",
+  "evidence": [
+   "_y38hC4HcwWCiTul14snAA"
+  ]
+ },
+ "374": {
+  "label": "warning--horizontal-alignment-left--g1",
+  "evidence": [
+   "sAWDM2nOYJ6TyVvCDd362A"
+  ]
+ },
+ "228": {
+  "label": "warning--slippery-motorcycles--g1",
+  "evidence": [
+   "VyYwQrZc9YNw2vrALbCPEQ"
+  ]
+ },
+ "306": {
+  "label": "warning--winding-road-first-right--g3",
+  "evidence": [
+   "zMDv05jbpEQLTGBPBqptzw"
+  ]
+ },
+ "215": {
+  "label": "warning--bus-stop-ahead--g3",
+  "evidence": [
+   "aRe71WwLBlmoyXnCgMobRQ"
+  ]
+ },
+ "82": {
+  "label": "regulatory--dual-lanes-go-straight-on-right--g1",
+  "evidence": [
+   "ugOl0IBqJFHocMN8P1J7AA"
+  ]
+ },
+ "394": {
+  "label": "warning--winding-road-first-left--g2",
+  "evidence": [
+   "iFynqsEa7vxLR14OFlFCrA"
+  ]
+ },
+ "86": {
+  "label": "warning--two-way-traffic--g1",
+  "evidence": [
+   "VbMRX-xFVZL-9VfGnmIb2w"
+  ]
+ },
+ "253": {
+  "label": "information--gas-station--g1",
+  "evidence": [
+   "fWPqgNcjLk7abttCERtF2A"
+  ]
+ }
+}

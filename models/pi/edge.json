@@ -1,0 +1,27 @@
+{
+  "checkpoint": "d5d0750d540221fc500eab6dfb9b590baf4215515bc121681c99128cd81710f6",
+  "param": "e6f5b9d901bc537f2dab5bc8bcc647dac30c414248b8c6407f15343333e1813d",
+  "bin": "8b8d78745648f369d6e815b0eeed99d20f99e15ab69a45d78a6bfa9b4a67d61e",
+  "pnnx": "20261020",
+  "classes": [
+    "road",
+    "sidewalk",
+    "building",
+    "wall",
+    "fence",
+    "pole",
+    "traffic light",
+    "traffic sign",
+    "vegetation",
+    "terrain",
+    "sky",
+    "person",
+    "rider",
+    "car",
+    "truck",
+    "bus",
+    "train",
+    "motorcycle",
+    "bicycle"
+  ]
+}

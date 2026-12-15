@@ -1,0 +1,16 @@
+{
+  "names": [
+    "STOP",
+    "YIELD",
+    "SPEED LIMIT",
+    "NO ENTRY",
+    "PEDESTRIAN CROSSING",
+    "VEHICLE"
+  ],
+  "checkpoint": "6d7615254409805911b4635bd8f51850e2ab7fcf13c72616efa2e23a9b230cc1",
+  "model": "ec3ab4f07237c1ad62426cb89cea3e70374c474d535df033e20712ab0877efa9",
+  "param": "1cf270bbfda4740127def420a345a6a3c7c423679e2924cf6ad7b6cefa148170",
+  "bin": "fdae433a4f4a666c9f936fd5a09a0e554128bde7ba0db92a4f46131b7a2a550b",
+  "pnnx": "20261020",
+  "precision": "FP16 storage"
+}

@@ -1,0 +1,4012 @@
+{
+  "model_sha256": "527be9d40187d7ace17eb4a6affa0361d77250aabd7b7c60d753c0eb2b091c16",
+  "device": "Raspberry Pi 3 Model B CPU",
+  "runtime": "NCNN",
+  "input_wh": [
+    320,
+    192
+  ],
+  "source": "signs.mp4",
+  "source_sample_hz": 10,
+  "outputs": 101,
+  "updates": [
+    {
+      "n": 1,
+      "ms": 273.7,
+      "regions": [
+        {
+          "kind": 0,
+          "box": [
+            346,
+            118,
+            91,
+            86
+          ],
+          "confidence": 0.9841872453689575,
+          "track": 1,
+          "hits": 1,
+          "missed": 0,
+          "lead": false,
+          "name": "STOP"
+        }
+      ],
+      "display_s": 0.0
+    },
+    {
+      "n": 4,
+      "ms": 300.8,
+      "regions": [
+        {
+          "kind": 0,
+          "box": [
+            346,
+            118,
+            91,
+            86
+          ],
+          "confidence": 0.9841930270195007,
+          "track": 1,
+          "hits": 2,
+          "missed": 0,
+          "lead": false,
+          "name": "STOP"
+        }
+      ],
+      "display_s": 0.32916
+    },
+    {
+      "n": 7,
+      "ms": 259.2,
+      "regions": [
+        {
+          "kind": 0,
+          "box": [
+            346,
+            118,
+            91,
+            86
+          ],
+          "confidence": 0.9841832518577576,
+          "track": 1,
+          "hits": 3,
+          "missed": 0,
+          "lead": false,
+          "name": "STOP"
+        }
+      ],
+      "display_s": 0.61723
+    },
+    {
+      "n": 10,
+      "ms": 254.9,
+      "regions": [
+        {
+          "kind": 0,
+          "box": [
+            346,
+            118,
+            91,
+            86
+          ],
+          "confidence": 0.9842454791069031,
+          "track": 1,
+          "hits": 4,
+          "missed": 0,
+          "lead": false,
+          "name": "STOP"
+        }
+      ],
+      "display_s": 0.90588
+    },
+    {
+      "n": 13,
+      "ms": 265.3,
+      "regions": [
+        {
+          "kind": 0,
+          "box": [
+            346,
+            118,
+            91,
+            86
+          ],
+          "confidence": 0.9843093156814575,
+          "track": 1,
+          "hits": 5,
+          "missed": 0,
+          "lead": false,
+          "name": "STOP"
+        }
+      ],
+      "display_s": 1.19967
+    },
+    {
+      "n": 16,
+      "ms": 264.7,
+      "regions": [
+        {
+          "kind": 0,
+          "box": [
+            346,
+            118,
+            91,
+            86
+          ],
+          "confidence": 0.9843176603317261,
+          "track": 1,
+          "hits": 6,
+          "missed": 0,
+          "lead": false,
+          "name": "STOP"
+        }
+      ],
+      "display_s": 1.49279
+    },
+    {
+      "n": 19,
+      "ms": 255.3,
+      "regions": [
+        {
+          "kind": 0,
+          "box": [
+            346,
+            118,
+            91,
+            86
+          ],
+          "confidence": 0.9843175411224365,
+          "track": 1,
+          "hits": 7,
+          "missed": 0,
+          "lead": false,
+          "name": "STOP"
+        }
+      ],
+      "display_s": 1.77903
+    },
+    {
+      "n": 22,
+      "ms": 245.6,
+      "regions": [
+        {
+          "kind": 0,
+          "box": [
+            346,
+            118,
+            91,
+            86
+          ],
+          "confidence": 0.9843144416809082,
+          "track": 1,
+          "hits": 8,
+          "missed": 0,
+          "lead": false,
+          "name": "STOP"
+        }
+      ],
+      "display_s": 2.0736
+    },
+    {
+      "n": 25,
+      "ms": 275.9,
+      "regions": [
+        {
+          "kind": 0,
+          "box": [
+            346,
+            118,
+            91,
+            86
+          ],
+          "confidence": 0.9843165874481201,
+          "track": 1,
+          "hits": 9,
+          "missed": 0,
+          "lead": false,
+          "name": "STOP"
+        }
+      ],
+      "display_s": 2.37979
+    },
+    {
+      "n": 28,
+      "ms": 261.7,
+      "regions": [
+        {
+          "kind": 0,
+          "box": [
+            346,
+            118,
+            91,
+            86
+          ],
+          "confidence": 0.9843144416809082,
+          "track": 1,
+          "hits": 10,
+          "missed": 0,
+          "lead": false,
+          "name": "STOP"
+        }
+      ],
+      "display_s": 2.6704
+    },
+    {
+      "n": 31,
+      "ms": 246.2,
+      "regions": [
+        {
+          "kind": 0,
+          "box": [
+            346,
+            118,
+            91,
+            86
+          ],
+          "confidence": 0.9843145608901978,
+          "track": 1,
+          "hits": 11,
+          "missed": 0,
+          "lead": false,
+          "name": "STOP"
+        }
+      ],
+      "display_s": 2.94541
+    },
+    {
+      "n": 34,
+      "ms": 258.2,
+      "regions": [
+        {
+          "kind": 0,
+          "box": [
+            346,
+            118,
+            91,
+            86
+          ],
+          "confidence": 0.9843189120292664,
+          "track": 1,
+          "hits": 12,
+          "missed": 0,
+          "lead": false,
+          "name": "STOP"
+        }
+      ],
+      "display_s": 3.2324
+    },
+    {
+      "n": 36,
+      "ms": 249.8,
+      "regions": [
+        {
+          "kind": 0,
+          "box": [
+            346,
+            118,
+            91,
+            86
+          ],
+          "confidence": 0.984319269657135,
+          "track": 1,
+          "hits": 13,
+          "missed": 0,
+          "lead": false,
+          "name": "STOP"
+        }
+      ],
+      "display_s": 3.51373
+    },
+    {
+      "n": 39,
+      "ms": 329.8,
+      "regions": [
+        {
+          "kind": 0,
+          "box": [
+            346,
+            118,
+            91,
+            86
+          ],
+          "confidence": 0.9843160510063171,
+          "track": 1,
+          "hits": 14,
+          "missed": 0,
+          "lead": false,
+          "name": "STOP"
+        }
+      ],
+      "display_s": 3.87228
+    },
+    {
+      "n": 43,
+      "ms": 249.6,
+      "regions": [
+        {
+          "kind": 0,
+          "box": [
+            346,
+            118,
+            91,
+            86
+          ],
+          "confidence": 0.9843162894248962,
+          "track": 1,
+          "hits": 15,
+          "missed": 0,
+          "lead": false,
+          "name": "STOP"
+        }
+      ],
+      "display_s": 4.15511
+    },
+    {
+      "n": 46,
+      "ms": 252.6,
+      "regions": [
+        {
+          "kind": 0,
+          "box": [
+            346,
+            118,
+            91,
+            86
+          ],
+          "confidence": 0.9843160510063171,
+          "track": 1,
+          "hits": 16,
+          "missed": 0,
+          "lead": false,
+          "name": "STOP"
+        }
+      ],
+      "display_s": 4.44659
+    },
+    {
+      "n": 49,
+      "ms": 279.5,
+      "regions": [
+        {
+          "kind": 0,
+          "box": [
+            346,
+            118,
+            91,
+            86
+          ],
+          "confidence": 0.9843178987503052,
+          "track": 1,
+          "hits": 17,
+          "missed": 0,
+          "lead": false,
+          "name": "STOP"
+        }
+      ],
+      "display_s": 4.75705
+    },
+    {
+      "n": 52,
+      "ms": 306.8,
+      "regions": [
+        {
+          "kind": 0,
+          "box": [
+            346,
+            118,
+            91,
+            86
+          ],
+          "confidence": 0.9843160510063171,
+          "track": 1,
+          "hits": 18,
+          "missed": 0,
+          "lead": false,
+          "name": "STOP"
+        }
+      ],
+      "display_s": 5.09454
+    },
+    {
+      "n": 55,
+      "ms": 302.8,
+      "regions": [
+        {
+          "kind": 0,
+          "box": [
+            346,
+            118,
+            91,
+            86
+          ],
+          "confidence": 0.9843100309371948,
+          "track": 1,
+          "hits": 19,
+          "missed": 0,
+          "lead": false,
+          "name": "STOP"
+        }
+      ],
+      "display_s": 5.42929
+    },
+    {
+      "n": 58,
+      "ms": 241.1,
+      "regions": [
+        {
+          "kind": 0,
+          "box": [
+            346,
+            118,
+            91,
+            86
+          ],
+          "confidence": 0.9843430519104004,
+          "track": 1,
+          "hits": 20,
+          "missed": 0,
+          "lead": false,
+          "name": "STOP"
+        }
+      ],
+      "display_s": 5.70893
+    },
+    {
+      "n": 61,
+      "ms": 287.1,
+      "regions": [
+        {
+          "kind": 1,
+          "box": [
+            350,
+            119,
+            87,
+            79
+          ],
+          "confidence": 0.9324483871459961,
+          "track": 2,
+          "hits": 1,
+          "missed": 0,
+          "lead": false,
+          "name": "YIELD"
+        }
+      ],
+      "display_s": 6.0245
+    },
+    {
+      "n": 64,
+      "ms": 265.0,
+      "regions": [
+        {
+          "kind": 1,
+          "box": [
+            350,
+            119,
+            87,
+            79
+          ],
+          "confidence": 0.9324501752853394,
+          "track": 2,
+          "hits": 2,
+          "missed": 0,
+          "lead": false,
+          "name": "YIELD"
+        }
+      ],
+      "display_s": 6.31973
+    },
+    {
+      "n": 67,
+      "ms": 273.1,
+      "regions": [
+        {
+          "kind": 1,
+          "box": [
+            350,
+            119,
+            87,
+            79
+          ],
+          "confidence": 0.9324504733085632,
+          "track": 2,
+          "hits": 3,
+          "missed": 0,
+          "lead": false,
+          "name": "YIELD"
+        }
+      ],
+      "display_s": 6.6218
+    },
+    {
+      "n": 70,
+      "ms": 279.5,
+      "regions": [
+        {
+          "kind": 1,
+          "box": [
+            350,
+            119,
+            87,
+            79
+          ],
+          "confidence": 0.9324504733085632,
+          "track": 2,
+          "hits": 4,
+          "missed": 0,
+          "lead": false,
+          "name": "YIELD"
+        }
+      ],
+      "display_s": 6.93019
+    },
+    {
+      "n": 73,
+      "ms": 278.4,
+      "regions": [
+        {
+          "kind": 1,
+          "box": [
+            350,
+            119,
+            87,
+            79
+          ],
+          "confidence": 0.9324349164962769,
+          "track": 2,
+          "hits": 5,
+          "missed": 0,
+          "lead": false,
+          "name": "YIELD"
+        }
+      ],
+      "display_s": 7.24999
+    },
+    {
+      "n": 77,
+      "ms": 248.2,
+      "regions": [
+        {
+          "kind": 1,
+          "box": [
+            350,
+            119,
+            87,
+            79
+          ],
+          "confidence": 0.9324496388435364,
+          "track": 2,
+          "hits": 6,
+          "missed": 0,
+          "lead": false,
+          "name": "YIELD"
+        }
+      ],
+      "display_s": 7.52743
+    },
+    {
+      "n": 79,
+      "ms": 248.4,
+      "regions": [
+        {
+          "kind": 1,
+          "box": [
+            350,
+            119,
+            87,
+            79
+          ],
+          "confidence": 0.9324504733085632,
+          "track": 2,
+          "hits": 7,
+          "missed": 0,
+          "lead": false,
+          "name": "YIELD"
+        }
+      ],
+      "display_s": 7.82318
+    },
+    {
+      "n": 82,
+      "ms": 268.7,
+      "regions": [
+        {
+          "kind": 1,
+          "box": [
+            350,
+            119,
+            87,
+            79
+          ],
+          "confidence": 0.9324504733085632,
+          "track": 2,
+          "hits": 8,
+          "missed": 0,
+          "lead": false,
+          "name": "YIELD"
+        }
+      ],
+      "display_s": 8.1288
+    },
+    {
+      "n": 85,
+      "ms": 268.7,
+      "regions": [
+        {
+          "kind": 1,
+          "box": [
+            350,
+            119,
+            87,
+            79
+          ],
+          "confidence": 0.9324496388435364,
+          "track": 2,
+          "hits": 9,
+          "missed": 0,
+          "lead": false,
+          "name": "YIELD"
+        }
+      ],
+      "display_s": 8.43513
+    },
+    {
+      "n": 88,
+      "ms": 309.7,
+      "regions": [
+        {
+          "kind": 1,
+          "box": [
+            350,
+            119,
+            87,
+            79
+          ],
+          "confidence": 0.9324504733085632,
+          "track": 2,
+          "hits": 10,
+          "missed": 0,
+          "lead": false,
+          "name": "YIELD"
+        }
+      ],
+      "display_s": 8.77471
+    },
+    {
+      "n": 92,
+      "ms": 302.7,
+      "regions": [
+        {
+          "kind": 1,
+          "box": [
+            350,
+            119,
+            87,
+            79
+          ],
+          "confidence": 0.9324504733085632,
+          "track": 2,
+          "hits": 11,
+          "missed": 0,
+          "lead": false,
+          "name": "YIELD"
+        }
+      ],
+      "display_s": 9.10575
+    },
+    {
+      "n": 95,
+      "ms": 276.5,
+      "regions": [
+        {
+          "kind": 1,
+          "box": [
+            350,
+            119,
+            87,
+            79
+          ],
+          "confidence": 0.9324504733085632,
+          "track": 2,
+          "hits": 12,
+          "missed": 0,
+          "lead": false,
+          "name": "YIELD"
+        }
+      ],
+      "display_s": 9.41071
+    },
+    {
+      "n": 98,
+      "ms": 249.8,
+      "regions": [
+        {
+          "kind": 1,
+          "box": [
+            350,
+            119,
+            87,
+            79
+          ],
+          "confidence": 0.9324504733085632,
+          "track": 2,
+          "hits": 13,
+          "missed": 0,
+          "lead": false,
+          "name": "YIELD"
+        }
+      ],
+      "display_s": 9.68918
+    },
+    {
+      "n": 101,
+      "ms": 307.0,
+      "regions": [
+        {
+          "kind": 1,
+          "box": [
+            350,
+            119,
+            87,
+            79
+          ],
+          "confidence": 0.9324496388435364,
+          "track": 2,
+          "hits": 14,
+          "missed": 0,
+          "lead": false,
+          "name": "YIELD"
+        }
+      ],
+      "display_s": 10.02469
+    },
+    {
+      "n": 104,
+      "ms": 287.5,
+      "regions": [
+        {
+          "kind": 1,
+          "box": [
+            350,
+            119,
+            87,
+            79
+          ],
+          "confidence": 0.9324504733085632,
+          "track": 2,
+          "hits": 15,
+          "missed": 0,
+          "lead": false,
+          "name": "YIELD"
+        }
+      ],
+      "display_s": 10.36242
+    },
+    {
+      "n": 108,
+      "ms": 258.7,
+      "regions": [
+        {
+          "kind": 1,
+          "box": [
+            350,
+            119,
+            87,
+            79
+          ],
+          "confidence": 0.9324504733085632,
+          "track": 2,
+          "hits": 16,
+          "missed": 0,
+          "lead": false,
+          "name": "YIELD"
+        }
+      ],
+      "display_s": 10.65023
+    },
+    {
+      "n": 111,
+      "ms": 292.1,
+      "regions": [
+        {
+          "kind": 1,
+          "box": [
+            350,
+            119,
+            87,
+            79
+          ],
+          "confidence": 0.9324504733085632,
+          "track": 2,
+          "hits": 17,
+          "missed": 0,
+          "lead": false,
+          "name": "YIELD"
+        }
+      ],
+      "display_s": 10.9718
+    },
+    {
+      "n": 114,
+      "ms": 257.3,
+      "regions": [
+        {
+          "kind": 1,
+          "box": [
+            350,
+            119,
+            87,
+            79
+          ],
+          "confidence": 0.9324349164962769,
+          "track": 2,
+          "hits": 18,
+          "missed": 0,
+          "lead": false,
+          "name": "YIELD"
+        }
+      ],
+      "display_s": 11.25836
+    },
+    {
+      "n": 117,
+      "ms": 256.7,
+      "regions": [
+        {
+          "kind": 1,
+          "box": [
+            350,
+            119,
+            87,
+            79
+          ],
+          "confidence": 0.9324404001235962,
+          "track": 2,
+          "hits": 19,
+          "missed": 0,
+          "lead": false,
+          "name": "YIELD"
+        }
+      ],
+      "display_s": 11.54472
+    },
+    {
+      "n": 120,
+      "ms": 269.2,
+      "regions": [
+        {
+          "kind": 1,
+          "box": [
+            350,
+            119,
+            87,
+            79
+          ],
+          "confidence": 0.9324404001235962,
+          "track": 2,
+          "hits": 20,
+          "missed": 0,
+          "lead": false,
+          "name": "YIELD"
+        }
+      ],
+      "display_s": 11.84376
+    },
+    {
+      "n": 123,
+      "ms": 266.3,
+      "regions": [
+        {
+          "kind": 2,
+          "box": [
+            351,
+            116,
+            85,
+            82
+          ],
+          "confidence": 0.9220845699310303,
+          "track": 3,
+          "hits": 1,
+          "missed": 0,
+          "lead": false,
+          "name": "SPEED LIMIT"
+        }
+      ],
+      "display_s": 12.13677
+    },
+    {
+      "n": 125,
+      "ms": 253.6,
+      "regions": [
+        {
+          "kind": 2,
+          "box": [
+            351,
+            116,
+            85,
+            82
+          ],
+          "confidence": 0.9220861792564392,
+          "track": 3,
+          "hits": 2,
+          "missed": 0,
+          "lead": false,
+          "name": "SPEED LIMIT"
+        },
+        {
+          "kind": 2,
+          "box": [
+            539,
+            111,
+            101,
+            129
+          ],
+          "confidence": 0.4355163276195526,
+          "track": 4,
+          "hits": 2,
+          "missed": 0,
+          "lead": false,
+          "name": "SPEED LIMIT"
+        }
+      ],
+      "display_s": 12.41263
+    },
+    {
+      "n": 128,
+      "ms": 239.1,
+      "regions": [
+        {
+          "kind": 2,
+          "box": [
+            351,
+            116,
+            85,
+            82
+          ],
+          "confidence": 0.9220861792564392,
+          "track": 3,
+          "hits": 3,
+          "missed": 0,
+          "lead": false,
+          "name": "SPEED LIMIT"
+        },
+        {
+          "kind": 2,
+          "box": [
+            539,
+            111,
+            101,
+            129
+          ],
+          "confidence": 0.4355163276195526,
+          "track": 4,
+          "hits": 3,
+          "missed": 0,
+          "lead": false,
+          "name": "SPEED LIMIT"
+        }
+      ],
+      "display_s": 12.67383
+    },
+    {
+      "n": 131,
+      "ms": 244.9,
+      "regions": [
+        {
+          "kind": 2,
+          "box": [
+            351,
+            116,
+            85,
+            82
+          ],
+          "confidence": 0.9220861792564392,
+          "track": 3,
+          "hits": 4,
+          "missed": 0,
+          "lead": false,
+          "name": "SPEED LIMIT"
+        },
+        {
+          "kind": 2,
+          "box": [
+            539,
+            111,
+            101,
+            129
+          ],
+          "confidence": 0.4355163276195526,
+          "track": 4,
+          "hits": 4,
+          "missed": 0,
+          "lead": false,
+          "name": "SPEED LIMIT"
+        }
+      ],
+      "display_s": 12.94114
+    },
+    {
+      "n": 134,
+      "ms": 258.8,
+      "regions": [
+        {
+          "kind": 2,
+          "box": [
+            351,
+            116,
+            85,
+            82
+          ],
+          "confidence": 0.9220861792564392,
+          "track": 3,
+          "hits": 5,
+          "missed": 0,
+          "lead": false,
+          "name": "SPEED LIMIT"
+        },
+        {
+          "kind": 2,
+          "box": [
+            539,
+            111,
+            101,
+            129
+          ],
+          "confidence": 0.4355163276195526,
+          "track": 4,
+          "hits": 5,
+          "missed": 0,
+          "lead": false,
+          "name": "SPEED LIMIT"
+        }
+      ],
+      "display_s": 13.23294
+    },
+    {
+      "n": 136,
+      "ms": 253.8,
+      "regions": [
+        {
+          "kind": 2,
+          "box": [
+            351,
+            116,
+            85,
+            82
+          ],
+          "confidence": 0.9220861792564392,
+          "track": 3,
+          "hits": 6,
+          "missed": 0,
+          "lead": false,
+          "name": "SPEED LIMIT"
+        },
+        {
+          "kind": 2,
+          "box": [
+            539,
+            111,
+            101,
+            129
+          ],
+          "confidence": 0.4355163276195526,
+          "track": 4,
+          "hits": 6,
+          "missed": 0,
+          "lead": false,
+          "name": "SPEED LIMIT"
+        }
+      ],
+      "display_s": 13.50883
+    },
+    {
+      "n": 139,
+      "ms": 259.9,
+      "regions": [
+        {
+          "kind": 2,
+          "box": [
+            351,
+            116,
+            85,
+            82
+          ],
+          "confidence": 0.9220861792564392,
+          "track": 3,
+          "hits": 7,
+          "missed": 0,
+          "lead": false,
+          "name": "SPEED LIMIT"
+        },
+        {
+          "kind": 2,
+          "box": [
+            539,
+            111,
+            101,
+            129
+          ],
+          "confidence": 0.4355163276195526,
+          "track": 4,
+          "hits": 7,
+          "missed": 0,
+          "lead": false,
+          "name": "SPEED LIMIT"
+        }
+      ],
+      "display_s": 13.79093
+    },
+    {
+      "n": 142,
+      "ms": 268.7,
+      "regions": [
+        {
+          "kind": 2,
+          "box": [
+            351,
+            116,
+            85,
+            82
+          ],
+          "confidence": 0.9220861792564392,
+          "track": 3,
+          "hits": 8,
+          "missed": 0,
+          "lead": false,
+          "name": "SPEED LIMIT"
+        },
+        {
+          "kind": 2,
+          "box": [
+            539,
+            111,
+            101,
+            129
+          ],
+          "confidence": 0.4355163276195526,
+          "track": 4,
+          "hits": 8,
+          "missed": 0,
+          "lead": false,
+          "name": "SPEED LIMIT"
+        }
+      ],
+      "display_s": 14.0819
+    },
+    {
+      "n": 145,
+      "ms": 245.0,
+      "regions": [
+        {
+          "kind": 2,
+          "box": [
+            351,
+            116,
+            85,
+            82
+          ],
+          "confidence": 0.9220861792564392,
+          "track": 3,
+          "hits": 9,
+          "missed": 0,
+          "lead": false,
+          "name": "SPEED LIMIT"
+        },
+        {
+          "kind": 2,
+          "box": [
+            539,
+            111,
+            101,
+            129
+          ],
+          "confidence": 0.4355163276195526,
+          "track": 4,
+          "hits": 9,
+          "missed": 0,
+          "lead": false,
+          "name": "SPEED LIMIT"
+        }
+      ],
+      "display_s": 14.34992
+    },
+    {
+      "n": 148,
+      "ms": 241.0,
+      "regions": [
+        {
+          "kind": 2,
+          "box": [
+            351,
+            116,
+            85,
+            82
+          ],
+          "confidence": 0.9220861792564392,
+          "track": 3,
+          "hits": 10,
+          "missed": 0,
+          "lead": false,
+          "name": "SPEED LIMIT"
+        },
+        {
+          "kind": 2,
+          "box": [
+            539,
+            111,
+            101,
+            129
+          ],
+          "confidence": 0.4355163276195526,
+          "track": 4,
+          "hits": 10,
+          "missed": 0,
+          "lead": false,
+          "name": "SPEED LIMIT"
+        }
+      ],
+      "display_s": 14.61866
+    },
+    {
+      "n": 150,
+      "ms": 236.5,
+      "regions": [
+        {
+          "kind": 2,
+          "box": [
+            351,
+            116,
+            85,
+            82
+          ],
+          "confidence": 0.9220861792564392,
+          "track": 3,
+          "hits": 11,
+          "missed": 0,
+          "lead": false,
+          "name": "SPEED LIMIT"
+        },
+        {
+          "kind": 2,
+          "box": [
+            539,
+            111,
+            101,
+            129
+          ],
+          "confidence": 0.4355163276195526,
+          "track": 4,
+          "hits": 11,
+          "missed": 0,
+          "lead": false,
+          "name": "SPEED LIMIT"
+        }
+      ],
+      "display_s": 14.8773
+    },
+    {
+      "n": 153,
+      "ms": 240.0,
+      "regions": [
+        {
+          "kind": 2,
+          "box": [
+            351,
+            116,
+            85,
+            82
+          ],
+          "confidence": 0.9220861792564392,
+          "track": 3,
+          "hits": 12,
+          "missed": 0,
+          "lead": false,
+          "name": "SPEED LIMIT"
+        },
+        {
+          "kind": 2,
+          "box": [
+            539,
+            111,
+            101,
+            129
+          ],
+          "confidence": 0.4355163276195526,
+          "track": 4,
+          "hits": 12,
+          "missed": 0,
+          "lead": false,
+          "name": "SPEED LIMIT"
+        }
+      ],
+      "display_s": 15.14819
+    },
+    {
+      "n": 156,
+      "ms": 242.3,
+      "regions": [
+        {
+          "kind": 2,
+          "box": [
+            351,
+            116,
+            85,
+            82
+          ],
+          "confidence": 0.9220861792564392,
+          "track": 3,
+          "hits": 13,
+          "missed": 0,
+          "lead": false,
+          "name": "SPEED LIMIT"
+        },
+        {
+          "kind": 2,
+          "box": [
+            539,
+            111,
+            101,
+            129
+          ],
+          "confidence": 0.4355163276195526,
+          "track": 4,
+          "hits": 13,
+          "missed": 0,
+          "lead": false,
+          "name": "SPEED LIMIT"
+        }
+      ],
+      "display_s": 15.41296
+    },
+    {
+      "n": 158,
+      "ms": 264.2,
+      "regions": [
+        {
+          "kind": 2,
+          "box": [
+            351,
+            116,
+            85,
+            82
+          ],
+          "confidence": 0.9220861792564392,
+          "track": 3,
+          "hits": 14,
+          "missed": 0,
+          "lead": false,
+          "name": "SPEED LIMIT"
+        },
+        {
+          "kind": 2,
+          "box": [
+            539,
+            111,
+            101,
+            129
+          ],
+          "confidence": 0.4355163276195526,
+          "track": 4,
+          "hits": 14,
+          "missed": 0,
+          "lead": false,
+          "name": "SPEED LIMIT"
+        }
+      ],
+      "display_s": 15.69917
+    },
+    {
+      "n": 161,
+      "ms": 297.9,
+      "regions": [
+        {
+          "kind": 2,
+          "box": [
+            351,
+            116,
+            85,
+            82
+          ],
+          "confidence": 0.9220861792564392,
+          "track": 3,
+          "hits": 15,
+          "missed": 0,
+          "lead": false,
+          "name": "SPEED LIMIT"
+        },
+        {
+          "kind": 2,
+          "box": [
+            539,
+            111,
+            101,
+            129
+          ],
+          "confidence": 0.4355163276195526,
+          "track": 4,
+          "hits": 15,
+          "missed": 0,
+          "lead": false,
+          "name": "SPEED LIMIT"
+        }
+      ],
+      "display_s": 16.01898
+    },
+    {
+      "n": 164,
+      "ms": 251.3,
+      "regions": [
+        {
+          "kind": 2,
+          "box": [
+            351,
+            116,
+            85,
+            82
+          ],
+          "confidence": 0.9220861792564392,
+          "track": 3,
+          "hits": 16,
+          "missed": 0,
+          "lead": false,
+          "name": "SPEED LIMIT"
+        },
+        {
+          "kind": 2,
+          "box": [
+            539,
+            111,
+            101,
+            129
+          ],
+          "confidence": 0.4355163276195526,
+          "track": 4,
+          "hits": 16,
+          "missed": 0,
+          "lead": false,
+          "name": "SPEED LIMIT"
+        }
+      ],
+      "display_s": 16.29801
+    },
+    {
+      "n": 167,
+      "ms": 245.7,
+      "regions": [
+        {
+          "kind": 2,
+          "box": [
+            351,
+            116,
+            85,
+            82
+          ],
+          "confidence": 0.9220861792564392,
+          "track": 3,
+          "hits": 17,
+          "missed": 0,
+          "lead": false,
+          "name": "SPEED LIMIT"
+        },
+        {
+          "kind": 2,
+          "box": [
+            539,
+            111,
+            101,
+            129
+          ],
+          "confidence": 0.4355163276195526,
+          "track": 4,
+          "hits": 17,
+          "missed": 0,
+          "lead": false,
+          "name": "SPEED LIMIT"
+        }
+      ],
+      "display_s": 16.57121
+    },
+    {
+      "n": 170,
+      "ms": 242.9,
+      "regions": [
+        {
+          "kind": 2,
+          "box": [
+            351,
+            116,
+            85,
+            82
+          ],
+          "confidence": 0.9220861792564392,
+          "track": 3,
+          "hits": 18,
+          "missed": 0,
+          "lead": false,
+          "name": "SPEED LIMIT"
+        },
+        {
+          "kind": 2,
+          "box": [
+            539,
+            111,
+            101,
+            129
+          ],
+          "confidence": 0.4355163276195526,
+          "track": 4,
+          "hits": 18,
+          "missed": 0,
+          "lead": false,
+          "name": "SPEED LIMIT"
+        }
+      ],
+      "display_s": 16.83579
+    },
+    {
+      "n": 172,
+      "ms": 274.5,
+      "regions": [
+        {
+          "kind": 2,
+          "box": [
+            351,
+            116,
+            85,
+            82
+          ],
+          "confidence": 0.9220861792564392,
+          "track": 3,
+          "hits": 19,
+          "missed": 0,
+          "lead": false,
+          "name": "SPEED LIMIT"
+        },
+        {
+          "kind": 2,
+          "box": [
+            539,
+            111,
+            101,
+            129
+          ],
+          "confidence": 0.4355163276195526,
+          "track": 4,
+          "hits": 19,
+          "missed": 0,
+          "lead": false,
+          "name": "SPEED LIMIT"
+        }
+      ],
+      "display_s": 17.13322
+    },
+    {
+      "n": 176,
+      "ms": 259.2,
+      "regions": [
+        {
+          "kind": 2,
+          "box": [
+            351,
+            116,
+            85,
+            82
+          ],
+          "confidence": 0.9220861792564392,
+          "track": 3,
+          "hits": 20,
+          "missed": 0,
+          "lead": false,
+          "name": "SPEED LIMIT"
+        },
+        {
+          "kind": 2,
+          "box": [
+            539,
+            111,
+            101,
+            129
+          ],
+          "confidence": 0.4355163276195526,
+          "track": 4,
+          "hits": 20,
+          "missed": 0,
+          "lead": false,
+          "name": "SPEED LIMIT"
+        }
+      ],
+      "display_s": 17.42879
+    },
+    {
+      "n": 178,
+      "ms": 254.7,
+      "regions": [
+        {
+          "kind": 2,
+          "box": [
+            351,
+            116,
+            85,
+            82
+          ],
+          "confidence": 0.9220861792564392,
+          "track": 3,
+          "hits": 21,
+          "missed": 0,
+          "lead": false,
+          "name": "SPEED LIMIT"
+        },
+        {
+          "kind": 2,
+          "box": [
+            539,
+            111,
+            101,
+            129
+          ],
+          "confidence": 0.4355163276195526,
+          "track": 4,
+          "hits": 21,
+          "missed": 0,
+          "lead": false,
+          "name": "SPEED LIMIT"
+        }
+      ],
+      "display_s": 17.70636
+    },
+    {
+      "n": 181,
+      "ms": 268.3,
+      "regions": [
+        {
+          "kind": 3,
+          "box": [
+            349,
+            114,
+            86,
+            85
+          ],
+          "confidence": 0.9417932629585266,
+          "track": 5,
+          "hits": 1,
+          "missed": 0,
+          "lead": false,
+          "name": "NO ENTRY"
+        }
+      ],
+      "display_s": 17.99948
+    },
+    {
+      "n": 184,
+      "ms": 296.1,
+      "regions": [
+        {
+          "kind": 3,
+          "box": [
+            349,
+            114,
+            86,
+            85
+          ],
+          "confidence": 0.9418272972106934,
+          "track": 5,
+          "hits": 2,
+          "missed": 0,
+          "lead": false,
+          "name": "NO ENTRY"
+        }
+      ],
+      "display_s": 18.32761
+    },
+    {
+      "n": 187,
+      "ms": 254.9,
+      "regions": [
+        {
+          "kind": 3,
+          "box": [
+            349,
+            114,
+            86,
+            85
+          ],
+          "confidence": 0.9418036341667175,
+          "track": 5,
+          "hits": 3,
+          "missed": 0,
+          "lead": false,
+          "name": "NO ENTRY"
+        }
+      ],
+      "display_s": 18.61824
+    },
+    {
+      "n": 190,
+      "ms": 264.0,
+      "regions": [
+        {
+          "kind": 3,
+          "box": [
+            349,
+            114,
+            86,
+            85
+          ],
+          "confidence": 0.9418036341667175,
+          "track": 5,
+          "hits": 4,
+          "missed": 0,
+          "lead": false,
+          "name": "NO ENTRY"
+        }
+      ],
+      "display_s": 18.91429
+    },
+    {
+      "n": 193,
+      "ms": 290.3,
+      "regions": [
+        {
+          "kind": 3,
+          "box": [
+            349,
+            114,
+            86,
+            85
+          ],
+          "confidence": 0.9417920708656311,
+          "track": 5,
+          "hits": 5,
+          "missed": 0,
+          "lead": false,
+          "name": "NO ENTRY"
+        }
+      ],
+      "display_s": 19.23683
+    },
+    {
+      "n": 196,
+      "ms": 254.2,
+      "regions": [
+        {
+          "kind": 3,
+          "box": [
+            349,
+            114,
+            86,
+            85
+          ],
+          "confidence": 0.9418036341667175,
+          "track": 5,
+          "hits": 6,
+          "missed": 0,
+          "lead": false,
+          "name": "NO ENTRY"
+        }
+      ],
+      "display_s": 19.52466
+    },
+    {
+      "n": 199,
+      "ms": 267.5,
+      "regions": [
+        {
+          "kind": 3,
+          "box": [
+            349,
+            114,
+            86,
+            85
+          ],
+          "confidence": 0.9418036341667175,
+          "track": 5,
+          "hits": 7,
+          "missed": 0,
+          "lead": false,
+          "name": "NO ENTRY"
+        }
+      ],
+      "display_s": 19.8399
+    },
+    {
+      "n": 203,
+      "ms": 244.9,
+      "regions": [
+        {
+          "kind": 3,
+          "box": [
+            349,
+            114,
+            86,
+            85
+          ],
+          "confidence": 0.9418036341667175,
+          "track": 5,
+          "hits": 8,
+          "missed": 0,
+          "lead": false,
+          "name": "NO ENTRY"
+        }
+      ],
+      "display_s": 20.13001
+    },
+    {
+      "n": 205,
+      "ms": 240.0,
+      "regions": [
+        {
+          "kind": 3,
+          "box": [
+            349,
+            114,
+            86,
+            85
+          ],
+          "confidence": 0.9418036341667175,
+          "track": 5,
+          "hits": 9,
+          "missed": 0,
+          "lead": false,
+          "name": "NO ENTRY"
+        }
+      ],
+      "display_s": 20.40548
+    },
+    {
+      "n": 208,
+      "ms": 278.3,
+      "regions": [
+        {
+          "kind": 3,
+          "box": [
+            349,
+            114,
+            86,
+            85
+          ],
+          "confidence": 0.9418036341667175,
+          "track": 5,
+          "hits": 10,
+          "missed": 0,
+          "lead": false,
+          "name": "NO ENTRY"
+        }
+      ],
+      "display_s": 20.71422
+    },
+    {
+      "n": 211,
+      "ms": 279.2,
+      "regions": [
+        {
+          "kind": 3,
+          "box": [
+            349,
+            114,
+            86,
+            85
+          ],
+          "confidence": 0.9418036341667175,
+          "track": 5,
+          "hits": 11,
+          "missed": 0,
+          "lead": false,
+          "name": "NO ENTRY"
+        }
+      ],
+      "display_s": 21.0265
+    },
+    {
+      "n": 214,
+      "ms": 237.8,
+      "regions": [
+        {
+          "kind": 3,
+          "box": [
+            349,
+            114,
+            86,
+            85
+          ],
+          "confidence": 0.9418036341667175,
+          "track": 5,
+          "hits": 12,
+          "missed": 0,
+          "lead": false,
+          "name": "NO ENTRY"
+        }
+      ],
+      "display_s": 21.30334
+    },
+    {
+      "n": 217,
+      "ms": 256.4,
+      "regions": [
+        {
+          "kind": 3,
+          "box": [
+            349,
+            114,
+            86,
+            85
+          ],
+          "confidence": 0.9417920708656311,
+          "track": 5,
+          "hits": 13,
+          "missed": 0,
+          "lead": false,
+          "name": "NO ENTRY"
+        }
+      ],
+      "display_s": 21.58909
+    },
+    {
+      "n": 220,
+      "ms": 338.9,
+      "regions": [
+        {
+          "kind": 3,
+          "box": [
+            349,
+            114,
+            86,
+            85
+          ],
+          "confidence": 0.9418036341667175,
+          "track": 5,
+          "hits": 14,
+          "missed": 0,
+          "lead": false,
+          "name": "NO ENTRY"
+        }
+      ],
+      "display_s": 21.95981
+    },
+    {
+      "n": 224,
+      "ms": 297.6,
+      "regions": [
+        {
+          "kind": 3,
+          "box": [
+            349,
+            114,
+            86,
+            85
+          ],
+          "confidence": 0.9418036341667175,
+          "track": 5,
+          "hits": 15,
+          "missed": 0,
+          "lead": false,
+          "name": "NO ENTRY"
+        }
+      ],
+      "display_s": 22.29189
+    },
+    {
+      "n": 227,
+      "ms": 295.4,
+      "regions": [
+        {
+          "kind": 3,
+          "box": [
+            349,
+            114,
+            86,
+            85
+          ],
+          "confidence": 0.9418036341667175,
+          "track": 5,
+          "hits": 16,
+          "missed": 0,
+          "lead": false,
+          "name": "NO ENTRY"
+        }
+      ],
+      "display_s": 22.61854
+    },
+    {
+      "n": 230,
+      "ms": 289.4,
+      "regions": [
+        {
+          "kind": 3,
+          "box": [
+            349,
+            114,
+            86,
+            85
+          ],
+          "confidence": 0.9418036341667175,
+          "track": 5,
+          "hits": 17,
+          "missed": 0,
+          "lead": false,
+          "name": "NO ENTRY"
+        }
+      ],
+      "display_s": 22.94042
+    },
+    {
+      "n": 234,
+      "ms": 252.6,
+      "regions": [
+        {
+          "kind": 3,
+          "box": [
+            349,
+            114,
+            86,
+            85
+          ],
+          "confidence": 0.9417920708656311,
+          "track": 5,
+          "hits": 18,
+          "missed": 0,
+          "lead": false,
+          "name": "NO ENTRY"
+        }
+      ],
+      "display_s": 23.2455
+    },
+    {
+      "n": 237,
+      "ms": 279.4,
+      "regions": [
+        {
+          "kind": 3,
+          "box": [
+            349,
+            114,
+            86,
+            85
+          ],
+          "confidence": 0.9417822360992432,
+          "track": 5,
+          "hits": 19,
+          "missed": 0,
+          "lead": false,
+          "name": "NO ENTRY"
+        }
+      ],
+      "display_s": 23.55821
+    },
+    {
+      "n": 240,
+      "ms": 253.6,
+      "regions": [
+        {
+          "kind": 3,
+          "box": [
+            349,
+            114,
+            86,
+            85
+          ],
+          "confidence": 0.9417822360992432,
+          "track": 5,
+          "hits": 20,
+          "missed": 0,
+          "lead": false,
+          "name": "NO ENTRY"
+        }
+      ],
+      "display_s": 23.84451
+    },
+    {
+      "n": 243,
+      "ms": 257.7,
+      "regions": [
+        {
+          "kind": 4,
+          "box": [
+            180,
+            115,
+            86,
+            84
+          ],
+          "confidence": 0.9400134682655334,
+          "track": 6,
+          "hits": 1,
+          "missed": 0,
+          "lead": false,
+          "name": "PEDESTRIAN CROSSING"
+        },
+        {
+          "kind": 5,
+          "box": [
+            519,
+            318,
+            53,
+            41
+          ],
+          "confidence": 0.8038647174835205,
+          "track": 7,
+          "hits": 1,
+          "missed": 0,
+          "lead": false,
+          "name": "VEHICLE"
+        },
+        {
+          "kind": 5,
+          "box": [
+            593,
+            321,
+            47,
+            39
+          ],
+          "confidence": 0.7700288891792297,
+          "track": 8,
+          "hits": 1,
+          "missed": 0,
+          "lead": false,
+          "name": "VEHICLE"
+        },
+        {
+          "kind": 5,
+          "box": [
+            84,
+            303,
+            80,
+            44
+          ],
+          "confidence": 0.7534803152084351,
+          "track": 9,
+          "hits": 1,
+          "missed": 0,
+          "lead": false,
+          "name": "VEHICLE"
+        }
+      ],
+      "display_s": 24.13516
+    },
+    {
+      "n": 245,
+      "ms": 261.1,
+      "regions": [
+        {
+          "kind": 4,
+          "box": [
+            180,
+            115,
+            86,
+            84
+          ],
+          "confidence": 0.940014123916626,
+          "track": 6,
+          "hits": 2,
+          "missed": 0,
+          "lead": false,
+          "name": "PEDESTRIAN CROSSING"
+        },
+        {
+          "kind": 5,
+          "box": [
+            519,
+            318,
+            53,
+            41
+          ],
+          "confidence": 0.803848385810852,
+          "track": 7,
+          "hits": 2,
+          "missed": 0,
+          "lead": false,
+          "name": "VEHICLE"
+        },
+        {
+          "kind": 5,
+          "box": [
+            593,
+            321,
+            47,
+            39
+          ],
+          "confidence": 0.7700028419494629,
+          "track": 8,
+          "hits": 2,
+          "missed": 0,
+          "lead": false,
+          "name": "VEHICLE"
+        },
+        {
+          "kind": 5,
+          "box": [
+            84,
+            303,
+            80,
+            44
+          ],
+          "confidence": 0.7535235285758972,
+          "track": 9,
+          "hits": 2,
+          "missed": 0,
+          "lead": false,
+          "name": "VEHICLE"
+        },
+        {
+          "kind": 5,
+          "box": [
+            449,
+            317,
+            40,
+            38
+          ],
+          "confidence": 0.5571284890174866,
+          "track": 10,
+          "hits": 2,
+          "missed": 0,
+          "lead": false,
+          "name": "VEHICLE"
+        },
+        {
+          "kind": 5,
+          "box": [
+            215,
+            302,
+            41,
+            39
+          ],
+          "confidence": 0.5469868779182434,
+          "track": 11,
+          "hits": 2,
+          "missed": 0,
+          "lead": true,
+          "name": "VEHICLE"
+        }
+      ],
+      "display_s": 24.42714
+    },
+    {
+      "n": 248,
+      "ms": 269.6,
+      "regions": [
+        {
+          "kind": 4,
+          "box": [
+            180,
+            115,
+            86,
+            84
+          ],
+          "confidence": 0.940022885799408,
+          "track": 6,
+          "hits": 3,
+          "missed": 0,
+          "lead": false,
+          "name": "PEDESTRIAN CROSSING"
+        },
+        {
+          "kind": 5,
+          "box": [
+            519,
+            318,
+            53,
+            41
+          ],
+          "confidence": 0.8039305806159973,
+          "track": 7,
+          "hits": 3,
+          "missed": 0,
+          "lead": false,
+          "name": "VEHICLE"
+        },
+        {
+          "kind": 5,
+          "box": [
+            593,
+            321,
+            47,
+            39
+          ],
+          "confidence": 0.7701025009155273,
+          "track": 8,
+          "hits": 3,
+          "missed": 0,
+          "lead": false,
+          "name": "VEHICLE"
+        },
+        {
+          "kind": 5,
+          "box": [
+            84,
+            303,
+            80,
+            44
+          ],
+          "confidence": 0.753546953201294,
+          "track": 9,
+          "hits": 3,
+          "missed": 0,
+          "lead": false,
+          "name": "VEHICLE"
+        },
+        {
+          "kind": 5,
+          "box": [
+            449,
+            317,
+            40,
+            38
+          ],
+          "confidence": 0.5571907758712769,
+          "track": 10,
+          "hits": 3,
+          "missed": 0,
+          "lead": false,
+          "name": "VEHICLE"
+        },
+        {
+          "kind": 5,
+          "box": [
+            215,
+            302,
+            41,
+            39
+          ],
+          "confidence": 0.5470415353775024,
+          "track": 11,
+          "hits": 3,
+          "missed": 0,
+          "lead": true,
+          "name": "VEHICLE"
+        }
+      ],
+      "display_s": 24.72606
+    },
+    {
+      "n": 251,
+      "ms": 258.9,
+      "regions": [
+        {
+          "kind": 4,
+          "box": [
+            180,
+            115,
+            86,
+            84
+          ],
+          "confidence": 0.940022885799408,
+          "track": 6,
+          "hits": 4,
+          "missed": 0,
+          "lead": false,
+          "name": "PEDESTRIAN CROSSING"
+        },
+        {
+          "kind": 5,
+          "box": [
+            519,
+            318,
+            53,
+            41
+          ],
+          "confidence": 0.8039305806159973,
+          "track": 7,
+          "hits": 4,
+          "missed": 0,
+          "lead": false,
+          "name": "VEHICLE"
+        },
+        {
+          "kind": 5,
+          "box": [
+            593,
+            321,
+            47,
+            39
+          ],
+          "confidence": 0.7701025009155273,
+          "track": 8,
+          "hits": 4,
+          "missed": 0,
+          "lead": false,
+          "name": "VEHICLE"
+        },
+        {
+          "kind": 5,
+          "box": [
+            84,
+            303,
+            80,
+            44
+          ],
+          "confidence": 0.753546953201294,
+          "track": 9,
+          "hits": 4,
+          "missed": 0,
+          "lead": false,
+          "name": "VEHICLE"
+        },
+        {
+          "kind": 5,
+          "box": [
+            449,
+            317,
+            40,
+            38
+          ],
+          "confidence": 0.5571907758712769,
+          "track": 10,
+          "hits": 4,
+          "missed": 0,
+          "lead": false,
+          "name": "VEHICLE"
+        },
+        {
+          "kind": 5,
+          "box": [
+            215,
+            302,
+            41,
+            39
+          ],
+          "confidence": 0.5470415353775024,
+          "track": 11,
+          "hits": 4,
+          "missed": 0,
+          "lead": true,
+          "name": "VEHICLE"
+        }
+      ],
+      "display_s": 25.02404
+    },
+    {
+      "n": 254,
+      "ms": 251.1,
+      "regions": [
+        {
+          "kind": 4,
+          "box": [
+            180,
+            115,
+            86,
+            84
+          ],
+          "confidence": 0.940022885799408,
+          "track": 6,
+          "hits": 5,
+          "missed": 0,
+          "lead": false,
+          "name": "PEDESTRIAN CROSSING"
+        },
+        {
+          "kind": 5,
+          "box": [
+            519,
+            318,
+            53,
+            41
+          ],
+          "confidence": 0.8039305806159973,
+          "track": 7,
+          "hits": 5,
+          "missed": 0,
+          "lead": false,
+          "name": "VEHICLE"
+        },
+        {
+          "kind": 5,
+          "box": [
+            593,
+            321,
+            47,
+            39
+          ],
+          "confidence": 0.7701025009155273,
+          "track": 8,
+          "hits": 5,
+          "missed": 0,
+          "lead": false,
+          "name": "VEHICLE"
+        },
+        {
+          "kind": 5,
+          "box": [
+            84,
+            303,
+            80,
+            44
+          ],
+          "confidence": 0.753546953201294,
+          "track": 9,
+          "hits": 5,
+          "missed": 0,
+          "lead": false,
+          "name": "VEHICLE"
+        },
+        {
+          "kind": 5,
+          "box": [
+            449,
+            317,
+            40,
+            38
+          ],
+          "confidence": 0.5571907758712769,
+          "track": 10,
+          "hits": 5,
+          "missed": 0,
+          "lead": false,
+          "name": "VEHICLE"
+        },
+        {
+          "kind": 5,
+          "box": [
+            215,
+            302,
+            41,
+            39
+          ],
+          "confidence": 0.5470415353775024,
+          "track": 11,
+          "hits": 5,
+          "missed": 0,
+          "lead": true,
+          "name": "VEHICLE"
+        }
+      ],
+      "display_s": 25.30458
+    },
+    {
+      "n": 257,
+      "ms": 295.6,
+      "regions": [
+        {
+          "kind": 4,
+          "box": [
+            180,
+            115,
+            86,
+            84
+          ],
+          "confidence": 0.9400292634963989,
+          "track": 6,
+          "hits": 6,
+          "missed": 0,
+          "lead": false,
+          "name": "PEDESTRIAN CROSSING"
+        },
+        {
+          "kind": 5,
+          "box": [
+            519,
+            318,
+            53,
+            41
+          ],
+          "confidence": 0.8039559125900269,
+          "track": 7,
+          "hits": 6,
+          "missed": 0,
+          "lead": false,
+          "name": "VEHICLE"
+        },
+        {
+          "kind": 5,
+          "box": [
+            593,
+            321,
+            47,
+            39
+          ],
+          "confidence": 0.7701164484024048,
+          "track": 8,
+          "hits": 6,
+          "missed": 0,
+          "lead": false,
+          "name": "VEHICLE"
+        },
+        {
+          "kind": 5,
+          "box": [
+            84,
+            303,
+            80,
+            44
+          ],
+          "confidence": 0.7533018589019775,
+          "track": 9,
+          "hits": 6,
+          "missed": 0,
+          "lead": false,
+          "name": "VEHICLE"
+        },
+        {
+          "kind": 5,
+          "box": [
+            449,
+            317,
+            40,
+            38
+          ],
+          "confidence": 0.5571403503417969,
+          "track": 10,
+          "hits": 6,
+          "missed": 0,
+          "lead": false,
+          "name": "VEHICLE"
+        },
+        {
+          "kind": 5,
+          "box": [
+            215,
+            302,
+            41,
+            39
+          ],
+          "confidence": 0.5467615127563477,
+          "track": 11,
+          "hits": 6,
+          "missed": 0,
+          "lead": true,
+          "name": "VEHICLE"
+        }
+      ],
+      "display_s": 25.62909
+    },
+    {
+      "n": 260,
+      "ms": 297.3,
+      "regions": [
+        {
+          "kind": 4,
+          "box": [
+            180,
+            115,
+            86,
+            84
+          ],
+          "confidence": 0.940022885799408,
+          "track": 6,
+          "hits": 7,
+          "missed": 0,
+          "lead": false,
+          "name": "PEDESTRIAN CROSSING"
+        },
+        {
+          "kind": 5,
+          "box": [
+            519,
+            318,
+            53,
+            41
+          ],
+          "confidence": 0.8039305806159973,
+          "track": 7,
+          "hits": 7,
+          "missed": 0,
+          "lead": false,
+          "name": "VEHICLE"
+        },
+        {
+          "kind": 5,
+          "box": [
+            593,
+            321,
+            47,
+            39
+          ],
+          "confidence": 0.7701025009155273,
+          "track": 8,
+          "hits": 7,
+          "missed": 0,
+          "lead": false,
+          "name": "VEHICLE"
+        },
+        {
+          "kind": 5,
+          "box": [
+            84,
+            303,
+            80,
+            44
+          ],
+          "confidence": 0.753546953201294,
+          "track": 9,
+          "hits": 7,
+          "missed": 0,
+          "lead": false,
+          "name": "VEHICLE"
+        },
+        {
+          "kind": 5,
+          "box": [
+            449,
+            317,
+            40,
+            38
+          ],
+          "confidence": 0.5571907758712769,
+          "track": 10,
+          "hits": 7,
+          "missed": 0,
+          "lead": false,
+          "name": "VEHICLE"
+        },
+        {
+          "kind": 5,
+          "box": [
+            215,
+            302,
+            41,
+            39
+          ],
+          "confidence": 0.5470415353775024,
+          "track": 11,
+          "hits": 7,
+          "missed": 0,
+          "lead": true,
+          "name": "VEHICLE"
+        }
+      ],
+      "display_s": 25.96036
+    },
+    {
+      "n": 264,
+      "ms": 270.1,
+      "regions": [
+        {
+          "kind": 4,
+          "box": [
+            180,
+            115,
+            86,
+            84
+          ],
+          "confidence": 0.940022885799408,
+          "track": 6,
+          "hits": 8,
+          "missed": 0,
+          "lead": false,
+          "name": "PEDESTRIAN CROSSING"
+        },
+        {
+          "kind": 5,
+          "box": [
+            519,
+            318,
+            53,
+            41
+          ],
+          "confidence": 0.8039305806159973,
+          "track": 7,
+          "hits": 8,
+          "missed": 0,
+          "lead": false,
+          "name": "VEHICLE"
+        },
+        {
+          "kind": 5,
+          "box": [
+            593,
+            321,
+            47,
+            39
+          ],
+          "confidence": 0.7701025009155273,
+          "track": 8,
+          "hits": 8,
+          "missed": 0,
+          "lead": false,
+          "name": "VEHICLE"
+        },
+        {
+          "kind": 5,
+          "box": [
+            84,
+            303,
+            80,
+            44
+          ],
+          "confidence": 0.753546953201294,
+          "track": 9,
+          "hits": 8,
+          "missed": 0,
+          "lead": false,
+          "name": "VEHICLE"
+        },
+        {
+          "kind": 5,
+          "box": [
+            449,
+            317,
+            40,
+            38
+          ],
+          "confidence": 0.5571907758712769,
+          "track": 10,
+          "hits": 8,
+          "missed": 0,
+          "lead": false,
+          "name": "VEHICLE"
+        },
+        {
+          "kind": 5,
+          "box": [
+            215,
+            302,
+            41,
+            39
+          ],
+          "confidence": 0.5470415353775024,
+          "track": 11,
+          "hits": 8,
+          "missed": 0,
+          "lead": true,
+          "name": "VEHICLE"
+        }
+      ],
+      "display_s": 26.26044
+    },
+    {
+      "n": 267,
+      "ms": 272.0,
+      "regions": [
+        {
+          "kind": 4,
+          "box": [
+            180,
+            115,
+            86,
+            84
+          ],
+          "confidence": 0.940022885799408,
+          "track": 6,
+          "hits": 9,
+          "missed": 0,
+          "lead": false,
+          "name": "PEDESTRIAN CROSSING"
+        },
+        {
+          "kind": 5,
+          "box": [
+            519,
+            318,
+            53,
+            41
+          ],
+          "confidence": 0.8039305806159973,
+          "track": 7,
+          "hits": 9,
+          "missed": 0,
+          "lead": false,
+          "name": "VEHICLE"
+        },
+        {
+          "kind": 5,
+          "box": [
+            593,
+            321,
+            47,
+            39
+          ],
+          "confidence": 0.7701025009155273,
+          "track": 8,
+          "hits": 9,
+          "missed": 0,
+          "lead": false,
+          "name": "VEHICLE"
+        },
+        {
+          "kind": 5,
+          "box": [
+            84,
+            303,
+            80,
+            44
+          ],
+          "confidence": 0.753546953201294,
+          "track": 9,
+          "hits": 9,
+          "missed": 0,
+          "lead": false,
+          "name": "VEHICLE"
+        },
+        {
+          "kind": 5,
+          "box": [
+            449,
+            317,
+            40,
+            38
+          ],
+          "confidence": 0.5571907758712769,
+          "track": 10,
+          "hits": 9,
+          "missed": 0,
+          "lead": false,
+          "name": "VEHICLE"
+        },
+        {
+          "kind": 5,
+          "box": [
+            215,
+            302,
+            41,
+            39
+          ],
+          "confidence": 0.5470415353775024,
+          "track": 11,
+          "hits": 9,
+          "missed": 0,
+          "lead": true,
+          "name": "VEHICLE"
+        }
+      ],
+      "display_s": 26.56189
+    },
+    {
+      "n": 270,
+      "ms": 258.5,
+      "regions": [
+        {
+          "kind": 4,
+          "box": [
+            180,
+            115,
+            86,
+            84
+          ],
+          "confidence": 0.940022885799408,
+          "track": 6,
+          "hits": 10,
+          "missed": 0,
+          "lead": false,
+          "name": "PEDESTRIAN CROSSING"
+        },
+        {
+          "kind": 5,
+          "box": [
+            519,
+            318,
+            53,
+            41
+          ],
+          "confidence": 0.8039305806159973,
+          "track": 7,
+          "hits": 10,
+          "missed": 0,
+          "lead": false,
+          "name": "VEHICLE"
+        },
+        {
+          "kind": 5,
+          "box": [
+            593,
+            321,
+            47,
+            39
+          ],
+          "confidence": 0.7701025009155273,
+          "track": 8,
+          "hits": 10,
+          "missed": 0,
+          "lead": false,
+          "name": "VEHICLE"
+        },
+        {
+          "kind": 5,
+          "box": [
+            84,
+            303,
+            80,
+            44
+          ],
+          "confidence": 0.753546953201294,
+          "track": 9,
+          "hits": 10,
+          "missed": 0,
+          "lead": false,
+          "name": "VEHICLE"
+        },
+        {
+          "kind": 5,
+          "box": [
+            449,
+            317,
+            40,
+            38
+          ],
+          "confidence": 0.5571907758712769,
+          "track": 10,
+          "hits": 10,
+          "missed": 0,
+          "lead": false,
+          "name": "VEHICLE"
+        },
+        {
+          "kind": 5,
+          "box": [
+            215,
+            302,
+            41,
+            39
+          ],
+          "confidence": 0.5470415353775024,
+          "track": 11,
+          "hits": 10,
+          "missed": 0,
+          "lead": true,
+          "name": "VEHICLE"
+        }
+      ],
+      "display_s": 26.85349
+    },
+    {
+      "n": 273,
+      "ms": 281.5,
+      "regions": [
+        {
+          "kind": 4,
+          "box": [
+            180,
+            115,
+            86,
+            84
+          ],
+          "confidence": 0.9400292634963989,
+          "track": 6,
+          "hits": 11,
+          "missed": 0,
+          "lead": false,
+          "name": "PEDESTRIAN CROSSING"
+        },
+        {
+          "kind": 5,
+          "box": [
+            519,
+            318,
+            53,
+            41
+          ],
+          "confidence": 0.8039559125900269,
+          "track": 7,
+          "hits": 11,
+          "missed": 0,
+          "lead": false,
+          "name": "VEHICLE"
+        },
+        {
+          "kind": 5,
+          "box": [
+            593,
+            321,
+            47,
+            39
+          ],
+          "confidence": 0.7701164484024048,
+          "track": 8,
+          "hits": 11,
+          "missed": 0,
+          "lead": false,
+          "name": "VEHICLE"
+        },
+        {
+          "kind": 5,
+          "box": [
+            84,
+            303,
+            80,
+            44
+          ],
+          "confidence": 0.7533018589019775,
+          "track": 9,
+          "hits": 11,
+          "missed": 0,
+          "lead": false,
+          "name": "VEHICLE"
+        },
+        {
+          "kind": 5,
+          "box": [
+            449,
+            317,
+            40,
+            38
+          ],
+          "confidence": 0.5571403503417969,
+          "track": 10,
+          "hits": 11,
+          "missed": 0,
+          "lead": false,
+          "name": "VEHICLE"
+        },
+        {
+          "kind": 5,
+          "box": [
+            215,
+            302,
+            41,
+            39
+          ],
+          "confidence": 0.5467615127563477,
+          "track": 11,
+          "hits": 11,
+          "missed": 0,
+          "lead": true,
+          "name": "VEHICLE"
+        }
+      ],
+      "display_s": 27.16438
+    },
+    {
+      "n": 276,
+      "ms": 318.0,
+      "regions": [
+        {
+          "kind": 4,
+          "box": [
+            180,
+            115,
+            86,
+            84
+          ],
+          "confidence": 0.940022885799408,
+          "track": 6,
+          "hits": 12,
+          "missed": 0,
+          "lead": false,
+          "name": "PEDESTRIAN CROSSING"
+        },
+        {
+          "kind": 5,
+          "box": [
+            519,
+            318,
+            53,
+            41
+          ],
+          "confidence": 0.8039305806159973,
+          "track": 7,
+          "hits": 12,
+          "missed": 0,
+          "lead": false,
+          "name": "VEHICLE"
+        },
+        {
+          "kind": 5,
+          "box": [
+            593,
+            321,
+            47,
+            39
+          ],
+          "confidence": 0.7701025009155273,
+          "track": 8,
+          "hits": 12,
+          "missed": 0,
+          "lead": false,
+          "name": "VEHICLE"
+        },
+        {
+          "kind": 5,
+          "box": [
+            84,
+            303,
+            80,
+            44
+          ],
+          "confidence": 0.753546953201294,
+          "track": 9,
+          "hits": 12,
+          "missed": 0,
+          "lead": false,
+          "name": "VEHICLE"
+        },
+        {
+          "kind": 5,
+          "box": [
+            449,
+            317,
+            40,
+            38
+          ],
+          "confidence": 0.5571907758712769,
+          "track": 10,
+          "hits": 12,
+          "missed": 0,
+          "lead": false,
+          "name": "VEHICLE"
+        },
+        {
+          "kind": 5,
+          "box": [
+            215,
+            302,
+            41,
+            39
+          ],
+          "confidence": 0.5470415353775024,
+          "track": 11,
+          "hits": 12,
+          "missed": 0,
+          "lead": true,
+          "name": "VEHICLE"
+        }
+      ],
+      "display_s": 27.51122
+    },
+    {
+      "n": 279,
+      "ms": 284.7,
+      "regions": [
+        {
+          "kind": 4,
+          "box": [
+            180,
+            115,
+            86,
+            84
+          ],
+          "confidence": 0.940022885799408,
+          "track": 6,
+          "hits": 13,
+          "missed": 0,
+          "lead": false,
+          "name": "PEDESTRIAN CROSSING"
+        },
+        {
+          "kind": 5,
+          "box": [
+            519,
+            318,
+            53,
+            41
+          ],
+          "confidence": 0.8039305806159973,
+          "track": 7,
+          "hits": 13,
+          "missed": 0,
+          "lead": false,
+          "name": "VEHICLE"
+        },
+        {
+          "kind": 5,
+          "box": [
+            593,
+            321,
+            47,
+            39
+          ],
+          "confidence": 0.7701025009155273,
+          "track": 8,
+          "hits": 13,
+          "missed": 0,
+          "lead": false,
+          "name": "VEHICLE"
+        },
+        {
+          "kind": 5,
+          "box": [
+            84,
+            303,
+            80,
+            44
+          ],
+          "confidence": 0.753546953201294,
+          "track": 9,
+          "hits": 13,
+          "missed": 0,
+          "lead": false,
+          "name": "VEHICLE"
+        },
+        {
+          "kind": 5,
+          "box": [
+            449,
+            317,
+            40,
+            38
+          ],
+          "confidence": 0.5571907758712769,
+          "track": 10,
+          "hits": 13,
+          "missed": 0,
+          "lead": false,
+          "name": "VEHICLE"
+        },
+        {
+          "kind": 5,
+          "box": [
+            215,
+            302,
+            41,
+            39
+          ],
+          "confidence": 0.5470415353775024,
+          "track": 11,
+          "hits": 13,
+          "missed": 0,
+          "lead": true,
+          "name": "VEHICLE"
+        }
+      ],
+      "display_s": 27.83194
+    },
+    {
+      "n": 282,
+      "ms": 268.3,
+      "regions": [
+        {
+          "kind": 4,
+          "box": [
+            180,
+            115,
+            86,
+            84
+          ],
+          "confidence": 0.940022885799408,
+          "track": 6,
+          "hits": 14,
+          "missed": 0,
+          "lead": false,
+          "name": "PEDESTRIAN CROSSING"
+        },
+        {
+          "kind": 5,
+          "box": [
+            519,
+            318,
+            53,
+            41
+          ],
+          "confidence": 0.8039305806159973,
+          "track": 7,
+          "hits": 14,
+          "missed": 0,
+          "lead": false,
+          "name": "VEHICLE"
+        },
+        {
+          "kind": 5,
+          "box": [
+            593,
+            321,
+            47,
+            39
+          ],
+          "confidence": 0.7701025009155273,
+          "track": 8,
+          "hits": 14,
+          "missed": 0,
+          "lead": false,
+          "name": "VEHICLE"
+        },
+        {
+          "kind": 5,
+          "box": [
+            84,
+            303,
+            80,
+            44
+          ],
+          "confidence": 0.753546953201294,
+          "track": 9,
+          "hits": 14,
+          "missed": 0,
+          "lead": false,
+          "name": "VEHICLE"
+        },
+        {
+          "kind": 5,
+          "box": [
+            449,
+            317,
+            40,
+            38
+          ],
+          "confidence": 0.5571907758712769,
+          "track": 10,
+          "hits": 14,
+          "missed": 0,
+          "lead": false,
+          "name": "VEHICLE"
+        },
+        {
+          "kind": 5,
+          "box": [
+            215,
+            302,
+            41,
+            39
+          ],
+          "confidence": 0.5470415353775024,
+          "track": 11,
+          "hits": 14,
+          "missed": 0,
+          "lead": true,
+          "name": "VEHICLE"
+        }
+      ],
+      "display_s": 28.13066
+    },
+    {
+      "n": 285,
+      "ms": 262.9,
+      "regions": [
+        {
+          "kind": 4,
+          "box": [
+            180,
+            115,
+            86,
+            84
+          ],
+          "confidence": 0.940014123916626,
+          "track": 6,
+          "hits": 15,
+          "missed": 0,
+          "lead": false,
+          "name": "PEDESTRIAN CROSSING"
+        },
+        {
+          "kind": 5,
+          "box": [
+            519,
+            318,
+            53,
+            41
+          ],
+          "confidence": 0.803848385810852,
+          "track": 7,
+          "hits": 15,
+          "missed": 0,
+          "lead": false,
+          "name": "VEHICLE"
+        },
+        {
+          "kind": 5,
+          "box": [
+            593,
+            321,
+            47,
+            39
+          ],
+          "confidence": 0.7700028419494629,
+          "track": 8,
+          "hits": 15,
+          "missed": 0,
+          "lead": false,
+          "name": "VEHICLE"
+        },
+        {
+          "kind": 5,
+          "box": [
+            84,
+            303,
+            80,
+            44
+          ],
+          "confidence": 0.7535235285758972,
+          "track": 9,
+          "hits": 15,
+          "missed": 0,
+          "lead": false,
+          "name": "VEHICLE"
+        },
+        {
+          "kind": 5,
+          "box": [
+            449,
+            317,
+            40,
+            38
+          ],
+          "confidence": 0.5571284890174866,
+          "track": 10,
+          "hits": 15,
+          "missed": 0,
+          "lead": false,
+          "name": "VEHICLE"
+        },
+        {
+          "kind": 5,
+          "box": [
+            215,
+            302,
+            41,
+            39
+          ],
+          "confidence": 0.5469868779182434,
+          "track": 11,
+          "hits": 15,
+          "missed": 0,
+          "lead": true,
+          "name": "VEHICLE"
+        }
+      ],
+      "display_s": 28.42526
+    },
+    {
+      "n": 288,
+      "ms": 261.2,
+      "regions": [
+        {
+          "kind": 4,
+          "box": [
+            180,
+            115,
+            86,
+            84
+          ],
+          "confidence": 0.940022885799408,
+          "track": 6,
+          "hits": 16,
+          "missed": 0,
+          "lead": false,
+          "name": "PEDESTRIAN CROSSING"
+        },
+        {
+          "kind": 5,
+          "box": [
+            519,
+            318,
+            53,
+            41
+          ],
+          "confidence": 0.8039305806159973,
+          "track": 7,
+          "hits": 16,
+          "missed": 0,
+          "lead": false,
+          "name": "VEHICLE"
+        },
+        {
+          "kind": 5,
+          "box": [
+            593,
+            321,
+            47,
+            39
+          ],
+          "confidence": 0.7701025009155273,
+          "track": 8,
+          "hits": 16,
+          "missed": 0,
+          "lead": false,
+          "name": "VEHICLE"
+        },
+        {
+          "kind": 5,
+          "box": [
+            84,
+            303,
+            80,
+            44
+          ],
+          "confidence": 0.753546953201294,
+          "track": 9,
+          "hits": 16,
+          "missed": 0,
+          "lead": false,
+          "name": "VEHICLE"
+        },
+        {
+          "kind": 5,
+          "box": [
+            449,
+            317,
+            40,
+            38
+          ],
+          "confidence": 0.5571907758712769,
+          "track": 10,
+          "hits": 16,
+          "missed": 0,
+          "lead": false,
+          "name": "VEHICLE"
+        },
+        {
+          "kind": 5,
+          "box": [
+            215,
+            302,
+            41,
+            39
+          ],
+          "confidence": 0.5470415353775024,
+          "track": 11,
+          "hits": 16,
+          "missed": 0,
+          "lead": true,
+          "name": "VEHICLE"
+        }
+      ],
+      "display_s": 28.71605
+    },
+    {
+      "n": 291,
+      "ms": 290.1,
+      "regions": [
+        {
+          "kind": 4,
+          "box": [
+            180,
+            115,
+            86,
+            84
+          ],
+          "confidence": 0.940022885799408,
+          "track": 6,
+          "hits": 17,
+          "missed": 0,
+          "lead": false,
+          "name": "PEDESTRIAN CROSSING"
+        },
+        {
+          "kind": 5,
+          "box": [
+            519,
+            318,
+            53,
+            41
+          ],
+          "confidence": 0.8039305806159973,
+          "track": 7,
+          "hits": 17,
+          "missed": 0,
+          "lead": false,
+          "name": "VEHICLE"
+        },
+        {
+          "kind": 5,
+          "box": [
+            593,
+            321,
+            47,
+            39
+          ],
+          "confidence": 0.7701025009155273,
+          "track": 8,
+          "hits": 17,
+          "missed": 0,
+          "lead": false,
+          "name": "VEHICLE"
+        },
+        {
+          "kind": 5,
+          "box": [
+            84,
+            303,
+            80,
+            44
+          ],
+          "confidence": 0.753546953201294,
+          "track": 9,
+          "hits": 17,
+          "missed": 0,
+          "lead": false,
+          "name": "VEHICLE"
+        },
+        {
+          "kind": 5,
+          "box": [
+            449,
+            317,
+            40,
+            38
+          ],
+          "confidence": 0.5571907758712769,
+          "track": 10,
+          "hits": 17,
+          "missed": 0,
+          "lead": false,
+          "name": "VEHICLE"
+        },
+        {
+          "kind": 5,
+          "box": [
+            215,
+            302,
+            41,
+            39
+          ],
+          "confidence": 0.5470415353775024,
+          "track": 11,
+          "hits": 17,
+          "missed": 0,
+          "lead": true,
+          "name": "VEHICLE"
+        }
+      ],
+      "display_s": 29.03511
+    },
+    {
+      "n": 295,
+      "ms": 253.3,
+      "regions": [
+        {
+          "kind": 4,
+          "box": [
+            180,
+            115,
+            86,
+            84
+          ],
+          "confidence": 0.9400154948234558,
+          "track": 6,
+          "hits": 18,
+          "missed": 0,
+          "lead": false,
+          "name": "PEDESTRIAN CROSSING"
+        },
+        {
+          "kind": 5,
+          "box": [
+            519,
+            318,
+            53,
+            41
+          ],
+          "confidence": 0.8038491606712341,
+          "track": 7,
+          "hits": 18,
+          "missed": 0,
+          "lead": false,
+          "name": "VEHICLE"
+        },
+        {
+          "kind": 5,
+          "box": [
+            593,
+            321,
+            47,
+            39
+          ],
+          "confidence": 0.7700043320655823,
+          "track": 8,
+          "hits": 18,
+          "missed": 0,
+          "lead": false,
+          "name": "VEHICLE"
+        },
+        {
+          "kind": 5,
+          "box": [
+            84,
+            303,
+            80,
+            44
+          ],
+          "confidence": 0.7535333037376404,
+          "track": 9,
+          "hits": 18,
+          "missed": 0,
+          "lead": false,
+          "name": "VEHICLE"
+        },
+        {
+          "kind": 5,
+          "box": [
+            449,
+            317,
+            40,
+            38
+          ],
+          "confidence": 0.5571277737617493,
+          "track": 10,
+          "hits": 18,
+          "missed": 0,
+          "lead": false,
+          "name": "VEHICLE"
+        },
+        {
+          "kind": 5,
+          "box": [
+            215,
+            302,
+            41,
+            39
+          ],
+          "confidence": 0.5469807386398315,
+          "track": 11,
+          "hits": 18,
+          "missed": 0,
+          "lead": true,
+          "name": "VEHICLE"
+        }
+      ],
+      "display_s": 29.32548
+    },
+    {
+      "n": 297,
+      "ms": 227.2,
+      "regions": [
+        {
+          "kind": 4,
+          "box": [
+            180,
+            115,
+            86,
+            84
+          ],
+          "confidence": 0.9400163292884827,
+          "track": 6,
+          "hits": 19,
+          "missed": 0,
+          "lead": false,
+          "name": "PEDESTRIAN CROSSING"
+        },
+        {
+          "kind": 5,
+          "box": [
+            519,
+            318,
+            53,
+            41
+          ],
+          "confidence": 0.8038491606712341,
+          "track": 7,
+          "hits": 19,
+          "missed": 0,
+          "lead": false,
+          "name": "VEHICLE"
+        },
+        {
+          "kind": 5,
+          "box": [
+            593,
+            321,
+            47,
+            39
+          ],
+          "confidence": 0.770003616809845,
+          "track": 8,
+          "hits": 19,
+          "missed": 0,
+          "lead": false,
+          "name": "VEHICLE"
+        },
+        {
+          "kind": 5,
+          "box": [
+            84,
+            303,
+            80,
+            44
+          ],
+          "confidence": 0.7535036206245422,
+          "track": 9,
+          "hits": 19,
+          "missed": 0,
+          "lead": false,
+          "name": "VEHICLE"
+        },
+        {
+          "kind": 5,
+          "box": [
+            449,
+            317,
+            40,
+            38
+          ],
+          "confidence": 0.5571281909942627,
+          "track": 10,
+          "hits": 19,
+          "missed": 0,
+          "lead": false,
+          "name": "VEHICLE"
+        },
+        {
+          "kind": 5,
+          "box": [
+            215,
+            302,
+            41,
+            39
+          ],
+          "confidence": 0.5469821691513062,
+          "track": 11,
+          "hits": 19,
+          "missed": 0,
+          "lead": true,
+          "name": "VEHICLE"
+        }
+      ],
+      "display_s": 29.58905
+    },
+    {
+      "n": 300,
+      "ms": 196.1,
+      "regions": [
+        {
+          "kind": 4,
+          "box": [
+            180,
+            115,
+            86,
+            84
+          ],
+          "confidence": 0.9400163292884827,
+          "track": 6,
+          "hits": 20,
+          "missed": 0,
+          "lead": false,
+          "name": "PEDESTRIAN CROSSING"
+        },
+        {
+          "kind": 5,
+          "box": [
+            519,
+            318,
+            53,
+            41
+          ],
+          "confidence": 0.8038491606712341,
+          "track": 7,
+          "hits": 20,
+          "missed": 0,
+          "lead": false,
+          "name": "VEHICLE"
+        },
+        {
+          "kind": 5,
+          "box": [
+            593,
+            321,
+            47,
+            39
+          ],
+          "confidence": 0.770003616809845,
+          "track": 8,
+          "hits": 20,
+          "missed": 0,
+          "lead": false,
+          "name": "VEHICLE"
+        },
+        {
+          "kind": 5,
+          "box": [
+            84,
+            303,
+            80,
+            44
+          ],
+          "confidence": 0.7535036206245422,
+          "track": 9,
+          "hits": 20,
+          "missed": 0,
+          "lead": false,
+          "name": "VEHICLE"
+        },
+        {
+          "kind": 5,
+          "box": [
+            449,
+            317,
+            40,
+            38
+          ],
+          "confidence": 0.5571281909942627,
+          "track": 10,
+          "hits": 20,
+          "missed": 0,
+          "lead": false,
+          "name": "VEHICLE"
+        },
+        {
+          "kind": 5,
+          "box": [
+            215,
+            302,
+            41,
+            39
+          ],
+          "confidence": 0.5469821691513062,
+          "track": 11,
+          "hits": 20,
+          "missed": 0,
+          "lead": true,
+          "name": "VEHICLE"
+        }
+      ],
+      "display_s": 29.81446
+    }
+  ],
+  "timing_origin": "first completed inference",
+  "last_hold_s": 1,
+  "video_sha256": "90b8fecdea4b548fa50be4795608fb96cc5879764445766fcc40f0300ff78dfd",
+  "encoded_frames": 462,
+  "encoded_fps": 15,
+  "distribution_sha256": "ec3ab4f07237c1ad62426cb89cea3e70374c474d535df033e20712ab0877efa9"
+}

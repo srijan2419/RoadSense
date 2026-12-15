@@ -1,0 +1,26 @@
+class,subset,ground_truth,true_positive
+STOP,small,8,1
+STOP,medium,20,16
+STOP,large,4,4
+STOP,low_luminance,0,0
+STOP,other_luminance,32,21
+YIELD,small,18,0
+YIELD,medium,61,53
+YIELD,large,4,4
+YIELD,low_luminance,0,0
+YIELD,other_luminance,83,57
+SPEED LIMIT,small,158,1
+SPEED LIMIT,medium,247,172
+SPEED LIMIT,large,8,8
+SPEED LIMIT,low_luminance,3,1
+SPEED LIMIT,other_luminance,410,180
+NO ENTRY,small,16,1
+NO ENTRY,medium,12,8
+NO ENTRY,large,1,1
+NO ENTRY,low_luminance,0,0
+NO ENTRY,other_luminance,29,10
+PEDESTRIAN CROSSING,small,1,0
+PEDESTRIAN CROSSING,medium,2,1
+PEDESTRIAN CROSSING,large,0,0
+PEDESTRIAN CROSSING,low_luminance,0,0
+PEDESTRIAN CROSSING,other_luminance,3,1
