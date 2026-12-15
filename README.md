@@ -2,9 +2,17 @@
 
 RoadSense recognizes **STOP**, **YIELD**, **SPEED LIMIT**, **NO ENTRY** and **PEDESTRIAN CROSSING** signs on a Raspberry Pi 3. It draws the sign boxes, displays confidence and tracks the lead vehicle in an RGB camera feed. This is a classroom project for COSC 41001 and INFT 41000.
 
-[Download everything (ZIP)](https://github.com/srijan2419/RoadSense/archive/refs/heads/full-demo.zip) · [Browse all files](https://github.com/srijan2419/RoadSense/tree/full-demo) · [Pi webcam vs. video results](docs/results/drive-comparison/) · [Team guide](docs/TEAM.md) · [Report](docs/RoadSense-report.pdf) · [Slides](docs/RoadSense-presentation.pptx)
+[Download everything (ZIP)](https://github.com/srijan2419/RoadSense/archive/refs/heads/full-demo.zip) · [Browse all files](https://github.com/srijan2419/RoadSense/tree/full-demo) · [Toronto results](docs/results/toronto-comparison/) · [Toronto video](https://raw.githubusercontent.com/srijan2419/RoadSense/full-demo/data/toronto-five.mp4) · [Team guide](docs/TEAM.md) · [Report](docs/RoadSense-report.pdf) · [Slides](docs/RoadSense-presentation.pptx)
 
 The **full-demo** branch includes the [trained models](https://github.com/srijan2419/RoadSense/tree/full-demo/models), [sample inputs](https://github.com/srijan2419/RoadSense/tree/full-demo/data) and [recordings and test results](https://github.com/srijan2419/RoadSense/tree/full-demo/output). The **main** branch is for development and team pull requests.
+
+## Toronto webcam and video comparison
+
+[See the measurements and sign timestamps](docs/results/toronto-comparison/). At 256 x 160, neither Pi run reported signs in the normal street views. On the slow close-ups, the Pi reported all five expected sign classes from the file and three through the webcam.
+
+![Direct-file detections during the Toronto close-up replays](docs/results/toronto-comparison/Pi-replay-detections.jpg)
+
+## Full-resolution still image
 
 ![The Raspberry Pi detects two No Entry signs and tracks a vehicle in GTSDB frame 00096](docs/results/full_scenes/frame4.jpg)
 
@@ -26,7 +34,7 @@ Once the services start, open [RoadSense](http://127.0.0.1:8514). Select **Five 
 
 Check [open issues](https://github.com/srijan2419/RoadSense/issues) before starting work. Open an issue for a change or test, identify the device and input, and link the results in a [pull request](https://github.com/srijan2419/RoadSense/pulls). Contributors without write access can fork the repo and submit a pull request from their fork. Keep SSH keys, local addresses, webcam recordings and private class materials out of issues and commits.
 
-The [recorded measurements](docs/results/) are a snapshot. The Pi at 320 × 192 recorded 0.032 mAP50 and 0.019 mean recall on 313 uncropped Mapillary images. The five selected photo crops used for the demonstration are separate. The 40-frame webcam check measured 5.74 warm FPS at 256 × 160 with a stationary camera. The [paired drive test](docs/results/drive-comparison/) measured 3.115 FPS from the file and 6.085 FPS through the webcam filming the laptop screen.
+The [recorded measurements](docs/results/) are a snapshot. The Pi at 320 × 192 recorded 0.032 mAP50 and 0.019 mean recall on 313 uncropped Mapillary images. The five selected photo crops used for the demonstration are separate. The 40-frame webcam check measured 5.74 warm FPS at 256 × 160 with a stationary camera. The [earlier paired drive test](docs/results/drive-comparison/) measured 3.115 FPS from the file and 6.085 FPS through the webcam filming the laptop screen.
 
 ## Start on the paired laptop
 
