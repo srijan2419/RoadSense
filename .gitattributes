@@ -6,6 +6,7 @@ docs/results/** text=auto eol=lf
 *.jpg binary
 *.png binary
 docs/demo-files.sha256 text eol=lf
+docs/full-demo.sha256 text eol=lf
 *.docx binary
 *.pptx binary
 *.pdf binary

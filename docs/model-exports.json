@@ -19,5 +19,21 @@
     "identical_storage_entries": 503,
     "metadata_entries_edited": 1,
     "exact_output_matches_on_five_images": 5
+  },
+  "scene_deeplabv3plus_traced.pt": {
+    "recorded_sha256": "2b905d3e97089fe3d14880c5944ca949fe531fd7c63f8fa955b050b86c2cf0e5",
+    "published_sha256": "83a01006ca4a4a35c08ae91cdb027f569f743089621ee36c506e96ac6787be59",
+    "identical_storage_entries": 277,
+    "metadata_entries_edited": 143,
+    "exact_output_matches_wh": [
+      [
+        160,
+        96
+      ],
+      [
+        320,
+        192
+      ]
+    ]
   }
 }
