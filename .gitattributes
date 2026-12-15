@@ -6,6 +6,7 @@ docs/results/** text=auto eol=lf
 *.jpg binary
 *.png binary
 docs/demo-files.sha256 text eol=lf
+docs/full-demo.sha256 text eol=lf
 *.docx binary
 *.pptx binary
 *.pdf binary
@@ -13,4 +14,3 @@ docs/demo-files.sha256 text eol=lf
 models/** binary
 data/** binary
 output/** -text whitespace=cr-at-eol
-docs/full-demo.sha256 text eol=lf

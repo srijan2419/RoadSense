@@ -2,28 +2,25 @@
 
 RoadSense recognizes **STOP**, **YIELD**, **SPEED LIMIT**, **NO ENTRY** and **PEDESTRIAN CROSSING** signs on a Raspberry Pi 3. It draws the sign boxes, displays confidence and tracks the lead vehicle in an RGB camera feed. This is a classroom project for COSC 41001 and INFT 41000.
 
-[Download the complete demo](https://github.com/srijan2419/RoadSense/releases/download/v1.0.0/RoadSense-demo.zip) · [Watch the Pi replay](https://github.com/srijan2419/RoadSense/releases/download/v1.0.0/RoadSense-Pi.mp4) · [Report](docs/RoadSense-report.pdf) · [Slides](docs/RoadSense-presentation.pptx)
+[Download everything (ZIP)](https://github.com/srijan2419/RoadSense/archive/refs/heads/full-demo.zip) · [Browse all files](https://github.com/srijan2419/RoadSense/tree/full-demo) · [Team guide](docs/TEAM.md) · [Report](docs/RoadSense-report.pdf) · [Slides](docs/RoadSense-presentation.pptx)
+
+The **full-demo** branch includes the [trained models](https://github.com/srijan2419/RoadSense/tree/full-demo/models), [sample inputs](https://github.com/srijan2419/RoadSense/tree/full-demo/data) and [recordings and test results](https://github.com/srijan2419/RoadSense/tree/full-demo/output). The **main** branch is for development and team pull requests.
 
 ![The Raspberry Pi detects two No Entry signs and tracks a vehicle in GTSDB frame 00096](docs/results/full_scenes/frame4.jpg)
 
 *Full-resolution still from the German Traffic Sign Detection Benchmark. The Pi scanned overlapping sections for this result. Live video uses one pass per frame.*
 
-## Run a copy
+## Run this copy
 
-The [v1.0.0 release](https://github.com/srijan2419/RoadSense/releases/tag/v1.0.0) contains the trained weights, Raspberry Pi exports, sample media, recordings, code and test records. The Git checkout keeps the large runtime files separate. Use either route below.
-
-- **Download the complete demo** from the link above, extract it and enter the `RoadSense` folder. Skip the download script.
-- **Work from Git** with Git and Python 3.11 or newer. Run these commands from the parent folder.
+This is the **full-demo** snapshot. Extract the ZIP, open the folder containing `compose.yaml` and run the following commands with Docker running. The model files and videos are already here.
 
 ```sh
-git clone https://github.com/srijan2419/RoadSense.git
-cd RoadSense
-python tools/download_demo.py
+docker compose up --build
 ```
 
-The script checks [SHA-256 hashes](docs/demo-files.sha256) before installing the files. It leaves existing files intact. For an offline checkout, use `python tools/download_demo.py --archive path/to/RoadSense-demo.zip`.
+[Runtime checksums](docs/full-demo.sha256) cover 116 files in [models](models/), [data](data/) and [output](output/). The separately traced DeepLabV3+ network is an optional export. See the [team guide](docs/TEAM.md) for the original proposal, reports, logs and hardware steps.
 
-For a CPU demo on a computer with Docker, run `docker compose up --build` and open [RoadSense](http://127.0.0.1:8514). Select **Five signs** and switch between Scenes 1–5. Stop the container with `docker compose down`. The desktop application supports the paired Pi, webcam and laptop GPU. See [Windows setup](#install-or-rebuild).
+Once the services start, open [RoadSense](http://127.0.0.1:8514). Select **Five signs** and switch between Scenes 1–5. Stop the container with `docker compose down`. The desktop application supports the paired Pi, webcam and laptop GPU. See [Windows setup](#install-or-rebuild).
 
 ## Team workflow
 
@@ -42,7 +39,7 @@ The [recorded measurements](docs/results/) are a snapshot. The Pi at 320 × 192 
 
 ### Course materials
 
-[Presentation](docs/RoadSense-presentation.pptx) · [Technical report](docs/RoadSense-report.pdf) · [Editable report](docs/RoadSense-report.docx). This public edition omits the private prompt appendix and team names. The course submission and personal reflections stay with the team.
+[Original proposal](docs/RoadSense-proposal.pdf) · [Presentation](docs/RoadSense-presentation.pptx) · [Technical report](docs/RoadSense-report.pdf) · [Editable report](docs/RoadSense-report.docx) · [Test session logs](docs/results/stream-sessions/). The proposal records the original depth-camera plan. The final system uses RGB only. The public copies omit student names and the private prompt appendix.
 
 [STOP](docs/results/full_scenes/frame1.jpg) · [YIELD](docs/results/full_scenes/frame2.jpg) · [SPEED LIMIT](docs/results/full_scenes/frame3.jpg) · [NO ENTRY](docs/results/full_scenes/frame4.jpg) · [PEDESTRIAN CROSSING](docs/results/full_scenes/frame5.jpg). These are the first full GTSDB street images in filename order bearing each annotation. The Pi made the overlays from the original 1360 × 800 pixels using overlapping tiles with no ground truth passed to the model. [Timing, predictions and reference boxes](docs/results/full_scenes/pi_examples.json) include additional detections. Each scan took 14–15.1 seconds. Keep this experiment separate from the camera timing and the photo replay.
 
@@ -75,7 +72,7 @@ The training set contains 2,383 cropped Mapillary scenes and 750 BDD100K backgro
 
 ## Install or rebuild
 
-Use Windows Python 3.12, FFmpeg and FFprobe on PATH, Microsoft Edge, and Windows OpenSSH. First download the complete demo or restore its files using the command above. The existing launcher checks `.venv` first, then the prepared laptop environment in `%LOCALAPPDATA%\RoadSense\training-venv`.
+Use Windows Python 3.12, FFmpeg and FFprobe on PATH, Microsoft Edge, and Windows OpenSSH. This branch already contains the demo assets. The existing launcher checks `.venv` first, then the prepared laptop environment in `%LOCALAPPDATA%\RoadSense\training-venv`.
 
 ```powershell
 py -3.12 -m venv .venv
