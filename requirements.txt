@@ -1,0 +1,12 @@
+torch==2.5.0
+torchvision==0.20.0
+segmentation-models-pytorch==0.5.0
+timm==0.9.16
+numpy==1.26.4
+opencv-python-headless==4.11.0.86
+pillow==12.1.0
+fastapi==0.136.0
+uvicorn==0.44.0
+requests==2.33.1
+streamlit==1.51.0
+pandas==2.2.3

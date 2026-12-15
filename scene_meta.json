@@ -1,0 +1,29 @@
+{
+ "encoder": "resnet34",
+ "classes": 19,
+ "names": [
+  "road",
+  "sidewalk",
+  "building",
+  "wall",
+  "fence",
+  "pole",
+  "traffic light",
+  "traffic sign",
+  "vegetation",
+  "terrain",
+  "sky",
+  "person",
+  "rider",
+  "car",
+  "truck",
+  "bus",
+  "train",
+  "motorcycle",
+  "bicycle"
+ ],
+ "eval_hw": [
+  736,
+  1280
+ ]
+}
